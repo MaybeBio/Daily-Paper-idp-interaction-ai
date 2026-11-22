@@ -1,0 +1,324 @@
+{
+  "identity": {
+    "pmid": "43053415",
+    "doi": "10.1021/jacs.6c13716",
+    "title": "Competing Effects Modulate the Rate of Poly(A) RNA Deadenylation in a Biomolecular Condensate."
+  },
+  "content": {
+    "abstract": "The unique solvent milieu found in biomolecular condensates can control cellular enzymatic reactions and shift reaction kinetics by modulating reactant concentrations, structural dynamics, and enzyme activities. Here, we explore the interplay of multiple regulatory factors within a condensate to control poly(A) RNA deadenylation, the first and rate-limiting step in mRNA turnover. The deadenylase CNOT7, a subunit of the CCR4-NOT deadenylation complex, localizes to protein- and RNA-rich granules and shows increased degradation activity in vitro in condensates formed by the C-terminal low-complexity disordered region of CAPRIN1, a component of many ribonucleoprotein (RNP) granules. We use a combination of enzymatic assays, kinetic modeling, microscopy, nuclear magnetic resonance (NMR) spectroscopy, and molecular dynamics simulations to deconvolute and define the components that underlie this enhancement. We found that enzyme and RNA are concentrated in condensates relative to buffer, which increases CNOT7 activity, while the equilibrium between CNOT7's active and inactive states remains unchanged. The concentration-dependent increase in enzymatic rates is counterbalanced by a decrease in the enzyme's catalytic efficiency, likely due to slower diffusion of CNOT7 and RNA within the condensates, which lessens the probability of enzyme-substrate complex formation. Molecular dynamics simulations reveal CNOT7-CAPRIN1 interactions that rely on conserved CAPRIN1 sequence features, hinting at an evolutionarily conserved role for CAPRIN1 condensation. With this quantitative kinetic analysis, we describe the multifaceted mechanism behind regulation of CNOT7 deadenylation by a condensate environment.",
+    "keywords": [],
+    "mesh_terms": [
+      "Kinetics",
+      "Molecular Dynamics Simulation",
+      "*Biomolecular Condensates/chemistry/metabolism",
+      "*Poly A/metabolism/chemistry",
+      "Humans",
+      "Cell Cycle Proteins"
+    ],
+    "pub_types": [
+      "Journal Article"
+    ]
+  },
+  "contributors": {
+    "medline": {
+      "full_names": [
+        "Irwin, Rose M",
+        "Harkness, Robert W",
+        "Tsang, Brian",
+        "Liu, Zi Hao",
+        "Sun, Kunyang",
+        "Huang, Tian Hao",
+        "Head-Gordon, Teresa",
+        "Kay, Lewis E",
+        "Forman-Kay, Julie D"
+      ],
+      "short_names": [
+        "Irwin RM",
+        "Harkness RW",
+        "Tsang B",
+        "Liu ZH",
+        "Sun K",
+        "Huang TH",
+        "Head-Gordon T",
+        "Kay LE",
+        "Forman-Kay JD"
+      ],
+      "auids": [
+        "ORCID: 0000-0002-8357-8507",
+        "ORCID: 0000-0001-6472-1665",
+        "ORCID: 0000-0003-0025-8987",
+        "ORCID: 0000-0001-8265-972X"
+      ],
+      "affiliations": [
+        "Program in Molecular Medicine, Hospital for Sick Children, Toronto, OntarioM5G 0A4, Canada.",
+        "Department of Biochemistry, University of Toronto, Toronto, OntarioM5R 0A3, Canada.",
+        "Program in Molecular Medicine, Hospital for Sick Children, Toronto, OntarioM5G 0A4, Canada.",
+        "Department of Molecular Genetics, University of Toronto, Toronto, OntarioM5R 0A3, Canada.",
+        "Program in Molecular Medicine, Hospital for Sick Children, Toronto, OntarioM5G 0A4, Canada.",
+        "Department of Biochemistry, University of Toronto, Toronto, OntarioM5R 0A3, Canada.",
+        "Program in Molecular Medicine, Hospital for Sick Children, Toronto, OntarioM5G 0A4, Canada.",
+        "Department of Biochemistry, University of Toronto, Toronto, OntarioM5R 0A3, Canada.",
+        "Department of Chemistry, Bioengineering, and Chemical and Biomolecular Engineering, University of California, Berkeley, Berkeley, California94720, United States.",
+        "Program in Molecular Medicine, Hospital for Sick Children, Toronto, OntarioM5G 0A4, Canada.",
+        "Department of Biochemistry, University of Toronto, Toronto, OntarioM5R 0A3, Canada.",
+        "Department of Chemistry, Bioengineering, and Chemical and Biomolecular Engineering, University of California, Berkeley, Berkeley, California94720, United States.",
+        "Chemical Sciences Division, Lawrence Berkeley National Laboratory, Berkeley, California94720, United States.",
+        "Program in Molecular Medicine, Hospital for Sick Children, Toronto, OntarioM5G 0A4, Canada.",
+        "Department of Biochemistry, University of Toronto, Toronto, OntarioM5R 0A3, Canada.",
+        "Department of Molecular Genetics, University of Toronto, Toronto, OntarioM5R 0A3, Canada.",
+        "Department of Chemistry, University of Toronto, Toronto, OntarioM5S 3H6, Canada.",
+        "Program in Molecular Medicine, Hospital for Sick Children, Toronto, OntarioM5G 0A4, Canada.",
+        "Department of Biochemistry, University of Toronto, Toronto, OntarioM5R 0A3, Canada."
+      ]
+    },
+    "xml": [
+      {
+        "full_name": "Irwin, Rose M",
+        "short_name": "Irwin RM",
+        "identifiers": [],
+        "affiliations": [
+          "Program in Molecular Medicine, Hospital for Sick Children, Toronto, OntarioM5G 0A4, Canada.",
+          "Department of Biochemistry, University of Toronto, Toronto, OntarioM5R 0A3, Canada."
+        ]
+      },
+      {
+        "full_name": "Harkness, Robert W",
+        "short_name": "Harkness RW",
+        "identifiers": [],
+        "affiliations": [
+          "Program in Molecular Medicine, Hospital for Sick Children, Toronto, OntarioM5G 0A4, Canada.",
+          "Department of Molecular Genetics, University of Toronto, Toronto, OntarioM5R 0A3, Canada."
+        ]
+      },
+      {
+        "full_name": "Tsang, Brian",
+        "short_name": "Tsang B",
+        "identifiers": [],
+        "affiliations": [
+          "Program in Molecular Medicine, Hospital for Sick Children, Toronto, OntarioM5G 0A4, Canada.",
+          "Department of Biochemistry, University of Toronto, Toronto, OntarioM5R 0A3, Canada."
+        ]
+      },
+      {
+        "full_name": "Liu, Zi Hao",
+        "short_name": "Liu ZH",
+        "identifiers": [
+          "0000-0002-8357-8507"
+        ],
+        "affiliations": [
+          "Program in Molecular Medicine, Hospital for Sick Children, Toronto, OntarioM5G 0A4, Canada.",
+          "Department of Biochemistry, University of Toronto, Toronto, OntarioM5R 0A3, Canada."
+        ]
+      },
+      {
+        "full_name": "Sun, Kunyang",
+        "short_name": "Sun K",
+        "identifiers": [
+          "0000-0001-6472-1665"
+        ],
+        "affiliations": [
+          "Department of Chemistry, Bioengineering, and Chemical and Biomolecular Engineering, University of California, Berkeley, Berkeley, California94720, United States."
+        ]
+      },
+      {
+        "full_name": "Huang, Tian Hao",
+        "short_name": "Huang TH",
+        "identifiers": [],
+        "affiliations": [
+          "Program in Molecular Medicine, Hospital for Sick Children, Toronto, OntarioM5G 0A4, Canada.",
+          "Department of Biochemistry, University of Toronto, Toronto, OntarioM5R 0A3, Canada."
+        ]
+      },
+      {
+        "full_name": "Head-Gordon, Teresa",
+        "short_name": "Head-Gordon T",
+        "identifiers": [
+          "0000-0003-0025-8987"
+        ],
+        "affiliations": [
+          "Department of Chemistry, Bioengineering, and Chemical and Biomolecular Engineering, University of California, Berkeley, Berkeley, California94720, United States.",
+          "Chemical Sciences Division, Lawrence Berkeley National Laboratory, Berkeley, California94720, United States."
+        ]
+      },
+      {
+        "full_name": "Kay, Lewis E",
+        "short_name": "Kay LE",
+        "identifiers": [],
+        "affiliations": [
+          "Program in Molecular Medicine, Hospital for Sick Children, Toronto, OntarioM5G 0A4, Canada.",
+          "Department of Biochemistry, University of Toronto, Toronto, OntarioM5R 0A3, Canada.",
+          "Department of Molecular Genetics, University of Toronto, Toronto, OntarioM5R 0A3, Canada.",
+          "Department of Chemistry, University of Toronto, Toronto, OntarioM5S 3H6, Canada."
+        ]
+      },
+      {
+        "full_name": "Forman-Kay, Julie D",
+        "short_name": "Forman-Kay JD",
+        "identifiers": [
+          "0000-0001-8265-972X"
+        ],
+        "affiliations": [
+          "Program in Molecular Medicine, Hospital for Sick Children, Toronto, OntarioM5G 0A4, Canada.",
+          "Department of Biochemistry, University of Toronto, Toronto, OntarioM5R 0A3, Canada."
+        ]
+      }
+    ]
+  },
+  "source": {
+    "journal_title": [
+      "Journal of the American Chemical Society"
+    ],
+    "journal_abbrev": [
+      "J Am Chem Soc"
+    ],
+    "pub_date": "2026 Nov 18",
+    "pub_year": "2026",
+    "pub_types": [
+      "Journal Article"
+    ]
+  },
+  "metadata": {
+    "entrez_date": "2026/11/19 05:30",
+    "fetched_at": "2026-11-22 09:30:01"
+  },
+  "links": {
+    "cites": [],
+    "refs": [],
+    "similar": [
+      "43053415",
+      "42465487",
+      "23912807",
+      "40521608",
+      "31439799",
+      "40794831",
+      "39172789",
+      "35640718",
+      "42788291",
+      "31924127",
+      "34074792",
+      "41667469",
+      "39699231",
+      "25944446",
+      "40028898",
+      "39637853",
+      "41850298",
+      "34772789",
+      "39366355",
+      "41933903",
+      "43043693",
+      "40588121",
+      "39636939",
+      "38637545",
+      "40441156",
+      "38991204",
+      "40653653",
+      "40857360",
+      "37480229",
+      "37131735",
+      "34090478",
+      "39303698",
+      "40730570",
+      "24391663",
+      "41524628",
+      "41337585",
+      "40640131",
+      "40954121",
+      "36883003",
+      "39591652",
+      "38832749",
+      "26134871",
+      "38374449",
+      "34767801",
+      "40102453",
+      "11889047",
+      "22955276",
+      "40203038",
+      "19605561",
+      "40972943",
+      "26807845",
+      "37824065",
+      "11359775",
+      "39059370",
+      "42634344",
+      "20435044",
+      "41415473",
+      "39826710",
+      "41017414",
+      "31320642",
+      "42963352",
+      "40682822",
+      "39400294",
+      "41481439",
+      "40195042",
+      "34862761",
+      "41629604",
+      "35727989",
+      "41094266",
+      "42065721",
+      "41662498",
+      "20065043",
+      "32404348",
+      "40804711",
+      "40962203",
+      "40009520",
+      "41131140",
+      "42081454",
+      "42425985",
+      "35248544",
+      "41760814",
+      "42497855",
+      "26471122",
+      "38472406",
+      "38987300",
+      "34706979",
+      "40903498",
+      "11889048",
+      "37468629",
+      "34772787",
+      "37194953",
+      "40751677",
+      "34772786",
+      "40603603",
+      "37558691",
+      "36993212",
+      "41187075",
+      "38383656",
+      "40411406",
+      "40172489"
+    ],
+    "review": [
+      "43053415",
+      "34772789",
+      "39366355",
+      "39303698",
+      "24391663",
+      "34767801",
+      "40195042",
+      "42065721",
+      "40804711",
+      "40962203",
+      "34706979",
+      "34772787",
+      "34772786"
+    ],
+    "pmc": [],
+    "entrez": {},
+    "external": [
+      {
+        "url": "https://assays.cancer.gov/CPTAC-37",
+        "provider": "NCI CPTAC Assay Portal",
+        "category": "Miscellaneous",
+        "attribute": "free resource",
+        "linkname": ""
+      },
+      {
+        "url": "https://pubs.acs.org/jacsat/article-lookup/doi/10.1021/jacs.6c13716",
+        "provider": "Silverchair Information Systems",
+        "category": "Full Text Sources",
+        "attribute": "subscription/membership/fee required",
+        "linkname": ""
+      }
+    ],
+    "text_mined": []
+  }
+}

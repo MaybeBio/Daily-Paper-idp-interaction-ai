@@ -1,0 +1,222 @@
+{
+  "identity": {
+    "pmid": "43039090",
+    "doi": "10.1016/j.bbapap.2026.141200",
+    "title": "Intrinsic disorder and phase separation propensity across diverse parasite proteomes."
+  },
+  "content": {
+    "abstract": "Intrinsic protein disorder and liquid-liquid phase separation (LLPS) propensity are associated with diverse protein functions, yet their distribution across parasite proteomes remains incompletely characterized. We compared predicted intrinsic disorder and LLPS propensity across 13 parasite/pathogen proteomes and two non-parasitic reference proteomes spanning six major eukaryotic lineages. Protein sequences were analyzed using RIDAO and ESpritz, with disorder further evaluated using CH-CDF analysis. Gene Ontology enrichment was assessed using protti R package, and Pfam domain enrichment using eggNOG-mapper annotations. Predicted disorder was widespread but varied substantially among proteomes, consistent with differences in evolutionary lineage and organismal biology rather than a uniform association with parasitism. Predicted highly disordered proteins without LLPS propensity were enriched for DNA-binding and transcriptional regulatory domains, including zinc-finger, homeobox, and helix-loop-helix domains, whereas proteins with predicted LLPS propensity alone were enriched for Ras, WD40, proteasome, dynein, and ABC transporter domains. Proteins classified as both disordered and LLPS-prone showed significant enrichment of the RRM_1 RNA-binding domain in 13 of 15 proteomes, whereas Duffy-binding, PfEMP1, and EBA-175 domains were enriched only in P. falciparum. Exported P. falciparum proteins also had a higher median disorder fraction than non-exported proteins. These comparative computational analyses indicate that predicted intrinsic disorder and LLPS propensity are widespread but variable features of the analyzed proteomes. The results identify functional patterns and candidate proteins for further investigation, while highlighting the need for experimental studies to establish the roles of individual proteins in parasite biology, host interactions, and phase separation.",
+    "keywords": [
+      "CH-CDF analysis",
+      "Espritz",
+      "Functional annotation",
+      "Intrinsically disordered proteins",
+      "Intrinsically disordered regions",
+      "Liquid-liquid phase separation",
+      "Parasite proteomes",
+      "Protein disorder prediction",
+      "RIDAO"
+    ],
+    "mesh_terms": [],
+    "pub_types": [
+      "Journal Article"
+    ]
+  },
+  "contributors": {
+    "medline": {
+      "full_names": [
+        "Lama, Vardhana",
+        "Uversky, Vladimir N",
+        "Tripathi, Timir"
+      ],
+      "short_names": [
+        "Lama V",
+        "Uversky VN",
+        "Tripathi T"
+      ],
+      "auids": [],
+      "affiliations": [
+        "Molecular and Structural Biophysics Laboratory, Department of Zoology, School of Life Sciences, North-Eastern Hill University, Shillong 793022, India.",
+        "Department of Molecular Medicine and USF Health Byrd Alzheimer's Research Institute, Morsani College of Medicine, University of South Florida, Tampa, FL 33612, USA.",
+        "Molecular and Structural Biophysics Laboratory, Department of Zoology, School of Life Sciences, North-Eastern Hill University, Shillong 793022, India. Electronic address: timir.tripathi@gmail.com."
+      ]
+    },
+    "xml": [
+      {
+        "full_name": "Lama, Vardhana",
+        "short_name": "Lama V",
+        "identifiers": [],
+        "affiliations": [
+          "Molecular and Structural Biophysics Laboratory, Department of Zoology, School of Life Sciences, North-Eastern Hill University, Shillong 793022, India."
+        ]
+      },
+      {
+        "full_name": "Uversky, Vladimir N",
+        "short_name": "Uversky VN",
+        "identifiers": [],
+        "affiliations": [
+          "Department of Molecular Medicine and USF Health Byrd Alzheimer's Research Institute, Morsani College of Medicine, University of South Florida, Tampa, FL 33612, USA."
+        ]
+      },
+      {
+        "full_name": "Tripathi, Timir",
+        "short_name": "Tripathi T",
+        "identifiers": [],
+        "affiliations": [
+          "Molecular and Structural Biophysics Laboratory, Department of Zoology, School of Life Sciences, North-Eastern Hill University, Shillong 793022, India. Electronic address: timir.tripathi@gmail.com."
+        ]
+      }
+    ]
+  },
+  "source": {
+    "journal_title": [
+      "Biochimica et biophysica acta. Proteins and proteomics"
+    ],
+    "journal_abbrev": [
+      "Biochim Biophys Acta Proteins Proteom"
+    ],
+    "pub_date": "2026 Nov 16",
+    "pub_year": "2026",
+    "pub_types": [
+      "Journal Article"
+    ]
+  },
+  "metadata": {
+    "entrez_date": "2026/11/16 23:29",
+    "fetched_at": "2026-11-22 09:30:01"
+  },
+  "links": {
+    "cites": [],
+    "refs": [],
+    "similar": [
+      "43039090",
+      "39979561",
+      "40799657",
+      "40481689",
+      "33719450",
+      "40407495",
+      "34179096",
+      "42585785",
+      "42647377",
+      "42190015",
+      "42305463",
+      "36430801",
+      "40792356",
+      "42290021",
+      "42106138",
+      "18831774",
+      "36768473",
+      "27037624",
+      "41077201",
+      "42278235",
+      "34029402",
+      "41363845",
+      "29511089",
+      "40383327",
+      "20522251",
+      "42475469",
+      "28924037",
+      "35142991",
+      "32371601",
+      "41362882",
+      "41988074",
+      "30441862",
+      "38526948",
+      "32721629",
+      "37634152",
+      "35883530",
+      "37446185",
+      "38356260",
+      "30198635",
+      "34487791",
+      "41272974",
+      "36575582",
+      "40706494",
+      "25496281",
+      "39342654",
+      "42883847",
+      "35481633",
+      "33260713",
+      "23942625",
+      "41074186",
+      "19067583",
+      "37796176",
+      "25545414",
+      "28934129",
+      "31653121",
+      "41457474",
+      "29712961",
+      "42336922",
+      "42845589",
+      "32615218",
+      "33799876",
+      "24939692",
+      "41092354",
+      "42842425",
+      "31911439",
+      "42276495",
+      "42231907",
+      "39843714",
+      "40319601",
+      "31299122",
+      "37812573",
+      "31941785",
+      "36321557",
+      "42295476",
+      "40463193",
+      "41053545",
+      "33744316",
+      "33866372",
+      "35290420",
+      "38982922",
+      "41235230",
+      "24096101",
+      "38747635",
+      "38511671",
+      "31329574",
+      "17010454",
+      "39718444",
+      "22702725",
+      "37290157",
+      "33982369",
+      "42790799",
+      "29526694",
+      "42383738",
+      "36671389",
+      "33076213",
+      "41524628",
+      "27326998",
+      "26096987",
+      "33139563",
+      "17391016"
+    ],
+    "review": [
+      "43039090",
+      "35142991",
+      "33260713",
+      "31653121",
+      "31911439",
+      "36321557",
+      "38982922"
+    ],
+    "pmc": [],
+    "entrez": {},
+    "external": [
+      {
+        "url": "https://linkinghub.elsevier.com/retrieve/pii/S1570-9639(26)00077-4",
+        "provider": "Elsevier Science",
+        "category": "Full Text Sources",
+        "attribute": "subscription/membership/fee required",
+        "linkname": ""
+      },
+      {
+        "url": "https://antibodies.cancer.gov/detail/CPTC-LBX1-2",
+        "provider": "NCI CPTC Antibody Characterization Program",
+        "category": "Research Materials",
+        "attribute": "free resource",
+        "linkname": ""
+      }
+    ],
+    "text_mined": []
+  }
+}

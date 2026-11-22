@@ -1,0 +1,211 @@
+{
+  "identity": {
+    "pmid": "43059803",
+    "doi": "10.64898/2026.11.05.764733",
+    "title": "Palindrome Presence, Location, and Structural Context Are Predictive of RNA Self-Association."
+  },
+  "content": {
+    "abstract": "RNA self-association is a key elementary event behind many cellular processes from ribosome assembly, to regulation of gene expression, to assembly of biomolecular condensates. While RNAs self-interact in many ways, one direct and unambiguous sequence-encoded pattern for RNA self-recognition is a palindrome, or palindromic motif. In isolation palindromic motifs tend to fold back on themselves, favoring stable stem-loop secondary structures. However, palindromes have been implicated in some cases of RNA self-recognition, segregation and phase separation, raising the question of which palindromes in a given RNA are actually available for intermolecular engagement. Toward answering this question, we define three classes of palindromic regions based on local secondary-structure context, and degree of availability for interactions via their nucleobases, sorting into three classes. We then apply this framework across known structures of RNA chains and find that the majority of palindromic regions are bound up in secondary structures. We then designed a minimal set of short stem-loop RNA sequences to evaluate the self-interaction stability of each defined palindrome class using coarse-grained molecular dynamics simulations. Overall, this work provides a residue-level, structure-aware framework that connects RNA sequence, secondary-structure context, and intermolecular self-association for two interacting RNA chains.",
+    "keywords": [],
+    "mesh_terms": [],
+    "pub_types": [
+      "Journal Article",
+      "Preprint"
+    ]
+  },
+  "contributors": {
+    "medline": {
+      "full_names": [
+        "Ahn, Changhwan",
+        "Park, Haebin",
+        "Rodrigues, Vailankanni L",
+        "Dignon, Gregory L"
+      ],
+      "short_names": [
+        "Ahn C",
+        "Park H",
+        "Rodrigues VL",
+        "Dignon GL"
+      ],
+      "auids": [
+        "ORCID: 0009-0009-0556-1329",
+        "ORCID: 0009-0005-4873-3785",
+        "ORCID: 0000-0001-8016-8652"
+      ],
+      "affiliations": []
+    },
+    "xml": [
+      {
+        "full_name": "Ahn, Changhwan",
+        "short_name": "Ahn C",
+        "identifiers": [
+          "0009-0009-0556-1329"
+        ],
+        "affiliations": []
+      },
+      {
+        "full_name": "Park, Haebin",
+        "short_name": "Park H",
+        "identifiers": [],
+        "affiliations": []
+      },
+      {
+        "full_name": "Rodrigues, Vailankanni L",
+        "short_name": "Rodrigues VL",
+        "identifiers": [
+          "0009-0005-4873-3785"
+        ],
+        "affiliations": []
+      },
+      {
+        "full_name": "Dignon, Gregory L",
+        "short_name": "Dignon GL",
+        "identifiers": [
+          "0000-0001-8016-8652"
+        ],
+        "affiliations": []
+      }
+    ]
+  },
+  "source": {
+    "journal_title": [
+      "bioRxiv : the preprint server for biology"
+    ],
+    "journal_abbrev": [
+      "bioRxiv"
+    ],
+    "pub_date": "2026 Nov 9",
+    "pub_year": "2026",
+    "pub_types": [
+      "Journal Article",
+      "Preprint"
+    ]
+  },
+  "metadata": {
+    "entrez_date": "2026/11/20 11:30",
+    "fetched_at": "2026-11-22 09:30:01"
+  },
+  "links": {
+    "cites": [],
+    "refs": [],
+    "similar": [
+      "43059803",
+      "42475469",
+      "23912807",
+      "18547401",
+      "41931517",
+      "21899297",
+      "39118324",
+      "40766493",
+      "42550103",
+      "15134450",
+      "17482512",
+      "39605385",
+      "15776233",
+      "20732330",
+      "34762868",
+      "27936513",
+      "18725951",
+      "34016706",
+      "24564983",
+      "41538979",
+      "36883003",
+      "12419254",
+      "16430131",
+      "35501484",
+      "12096903",
+      "14715920",
+      "14962926",
+      "41614414",
+      "39807887",
+      "41712661",
+      "22689763",
+      "7723040",
+      "40009520",
+      "41187075",
+      "39896463",
+      "42146506",
+      "40557590",
+      "40102453",
+      "25246655",
+      "27914481",
+      "39319382",
+      "40470224",
+      "40172489",
+      "42358691",
+      "42223083",
+      "11727705",
+      "38252962",
+      "41354934",
+      "28155712",
+      "15817128",
+      "9271431",
+      "19343219",
+      "36321557",
+      "25649229",
+      "18399704",
+      "19754142",
+      "37003469",
+      "29546840",
+      "41933903",
+      "22495308",
+      "21714483",
+      "27690405",
+      "19267927",
+      "23144887",
+      "27834201",
+      "21999672",
+      "9525645",
+      "10438813",
+      "21910449",
+      "11353083",
+      "12458088",
+      "28587636",
+      "29929424",
+      "31120344",
+      "26240378",
+      "42283756",
+      "41352986",
+      "40344697",
+      "3136295",
+      "40744708",
+      "33560836",
+      "15199174",
+      "35195290",
+      "19913556",
+      "24124096",
+      "19124276",
+      "43043693",
+      "9558346",
+      "20112671",
+      "41587321",
+      "24144333",
+      "8856076",
+      "12136011",
+      "16677380",
+      "12855464",
+      "32949490",
+      "12762017",
+      "41819849",
+      "23914307",
+      "10570946"
+    ],
+    "review": [
+      "43059803",
+      "16430131",
+      "40172489",
+      "11727705",
+      "36321557",
+      "29546840",
+      "35195290",
+      "24124096",
+      "12762017"
+    ],
+    "pmc": [
+      "13778833"
+    ],
+    "entrez": {},
+    "external": [],
+    "text_mined": []
+  }
+}

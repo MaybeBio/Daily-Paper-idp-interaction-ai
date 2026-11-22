@@ -1,0 +1,289 @@
+{
+  "identity": {
+    "pmid": "43060344",
+    "doi": "10.64898/2026.10.30.763187",
+    "title": "Nuclear speckles comprise hierarchical nanoscale interaction networks that shape molecular dynamics."
+  },
+  "content": {
+    "abstract": "Biomolecular condensates organize essential cellular processes, but how their internal architecture regulates molecular behavior in living cells remains poorly understood. Here, we use MINFLUX nanoscopy for quantitative single-molecule imaging and live-cell tracking to resolve the organization and dynamics of specific macromolecules within nuclear speckles. Rather than behaving as uniform liquid-like compartments, nuclear speckles are hierarchically organized into dynamic nanoscale interaction networks. Proteins and RNAs assemble into molecular clusters that generate transient interaction nanodomains, where individual molecules alternate between diffusion and confinement while exploring higher-order networks. Physiological and genetic perturbations selectively remodel molecular clustering and nanodomain organization, and these changes are not consistently coupled to changes in the abundance of the measured components. Together, these findings reveal a multiscale organization of nuclear speckles in which molecular clustering, transient confinement, and dynamic exchange represent distinct but interconnected features of condensate architecture in living cells.",
+    "keywords": [],
+    "mesh_terms": [],
+    "pub_types": [
+      "Journal Article",
+      "Preprint"
+    ]
+  },
+  "contributors": {
+    "medline": {
+      "full_names": [
+        "Liu, Minxue",
+        "Yao, Tianyou",
+        "Zahringer, Jonas",
+        "Song, You Jin",
+        "Meng, Qingcai",
+        "Futagi, Daiki",
+        "Haase, Astrid D",
+        "DeVries, Steven H",
+        "Freier, Susan M",
+        "Prasanth, Supriya G",
+        "Ha, Taekjip",
+        "Golding, Ido",
+        "Prasanth, Kannanganattu V"
+      ],
+      "short_names": [
+        "Liu M",
+        "Yao T",
+        "Zahringer J",
+        "Song YJ",
+        "Meng Q",
+        "Futagi D",
+        "Haase AD",
+        "DeVries SH",
+        "Freier SM",
+        "Prasanth SG",
+        "Ha T",
+        "Golding I",
+        "Prasanth KV"
+      ],
+      "auids": [
+        "ORCID: 0000-0003-2195-6258",
+        "ORCID: 0000-0002-4308-4959",
+        "ORCID: 0000-0003-4587-8362"
+      ],
+      "affiliations": []
+    },
+    "xml": [
+      {
+        "full_name": "Liu, Minxue",
+        "short_name": "Liu M",
+        "identifiers": [],
+        "affiliations": []
+      },
+      {
+        "full_name": "Yao, Tianyou",
+        "short_name": "Yao T",
+        "identifiers": [],
+        "affiliations": []
+      },
+      {
+        "full_name": "Zähringer, Jonas",
+        "short_name": "Zähringer J",
+        "identifiers": [],
+        "affiliations": []
+      },
+      {
+        "full_name": "Song, You Jin",
+        "short_name": "Song YJ",
+        "identifiers": [],
+        "affiliations": []
+      },
+      {
+        "full_name": "Meng, Qingcai",
+        "short_name": "Meng Q",
+        "identifiers": [],
+        "affiliations": []
+      },
+      {
+        "full_name": "Futagi, Daiki",
+        "short_name": "Futagi D",
+        "identifiers": [],
+        "affiliations": []
+      },
+      {
+        "full_name": "Haase, Astrid D",
+        "short_name": "Haase AD",
+        "identifiers": [],
+        "affiliations": []
+      },
+      {
+        "full_name": "DeVries, Steven H",
+        "short_name": "DeVries SH",
+        "identifiers": [],
+        "affiliations": []
+      },
+      {
+        "full_name": "Freier, Susan M",
+        "short_name": "Freier SM",
+        "identifiers": [],
+        "affiliations": []
+      },
+      {
+        "full_name": "Prasanth, Supriya G",
+        "short_name": "Prasanth SG",
+        "identifiers": [],
+        "affiliations": []
+      },
+      {
+        "full_name": "Ha, Taekjip",
+        "short_name": "Ha T",
+        "identifiers": [
+          "0000-0003-2195-6258"
+        ],
+        "affiliations": []
+      },
+      {
+        "full_name": "Golding, Ido",
+        "short_name": "Golding I",
+        "identifiers": [
+          "0000-0002-4308-4959"
+        ],
+        "affiliations": []
+      },
+      {
+        "full_name": "Prasanth, Kannanganattu V",
+        "short_name": "Prasanth KV",
+        "identifiers": [
+          "0000-0003-4587-8362"
+        ],
+        "affiliations": []
+      }
+    ]
+  },
+  "source": {
+    "journal_title": [
+      "bioRxiv : the preprint server for biology"
+    ],
+    "journal_abbrev": [
+      "bioRxiv"
+    ],
+    "pub_date": "2026 Nov 2",
+    "pub_year": "2026",
+    "pub_types": [
+      "Journal Article",
+      "Preprint"
+    ]
+  },
+  "metadata": {
+    "entrez_date": "2026/11/20 11:30",
+    "fetched_at": "2026-11-22 09:30:01"
+  },
+  "links": {
+    "cites": [],
+    "refs": [],
+    "similar": [
+      "43060344",
+      "23912807",
+      "42475469",
+      "42610615",
+      "35881789",
+      "41238911",
+      "41990454",
+      "40291709",
+      "40321778",
+      "42450221",
+      "40894708",
+      "40909547",
+      "21992025",
+      "41190219",
+      "38496241",
+      "40985078",
+      "42634344",
+      "40196628",
+      "42538985",
+      "42065721",
+      "40502052",
+      "42922462",
+      "41540001",
+      "32675239",
+      "40972943",
+      "37261897",
+      "40183356",
+      "40766493",
+      "38251748",
+      "40386802",
+      "42081454",
+      "41670285",
+      "42759629",
+      "42475937",
+      "36747818",
+      "41279444",
+      "40000755",
+      "20553227",
+      "42182309",
+      "40667293",
+      "31674905",
+      "42847104",
+      "39168125",
+      "26155309",
+      "39282413",
+      "35741072",
+      "40527409",
+      "40475453",
+      "35877853",
+      "37470705",
+      "35788677",
+      "41692248",
+      "41667469",
+      "41526500",
+      "42623922",
+      "42657183",
+      "42789225",
+      "42465321",
+      "34129784",
+      "37013374",
+      "37438363",
+      "41794640",
+      "38526948",
+      "40804711",
+      "40954121",
+      "42919805",
+      "41169543",
+      "37156794",
+      "25663367",
+      "38591689",
+      "40397744",
+      "33087563",
+      "41629604",
+      "15034145",
+      "42050111",
+      "33155082",
+      "38734927",
+      "42577707",
+      "36711853",
+      "35914133",
+      "37782826",
+      "38720076",
+      "36444977",
+      "42124614",
+      "42242225",
+      "15133128",
+      "42146392",
+      "40881393",
+      "41728087",
+      "42679927",
+      "40848932",
+      "36038550",
+      "41877182",
+      "41343645",
+      "39763716",
+      "40730570",
+      "33095160",
+      "42382991",
+      "42605572",
+      "37669232"
+    ],
+    "review": [
+      "43060344",
+      "41990454",
+      "42450221",
+      "21992025",
+      "42065721",
+      "42475937",
+      "40527409",
+      "35788677",
+      "41692248",
+      "42623922",
+      "34129784",
+      "41794640",
+      "40804711",
+      "42919805",
+      "41728087"
+    ],
+    "pmc": [
+      "13780549"
+    ],
+    "entrez": {},
+    "external": [],
+    "text_mined": []
+  }
+}

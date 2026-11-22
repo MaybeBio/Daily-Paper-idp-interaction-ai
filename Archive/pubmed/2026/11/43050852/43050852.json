@@ -1,0 +1,207 @@
+{
+  "identity": {
+    "pmid": "43050852",
+    "doi": "10.1016/j.jmgm.2026.109657",
+    "title": "Domain misannotation in BAG3: AlphaFold3 and molecular dynamics show the second WW domain is disordered."
+  },
+  "content": {
+    "abstract": "BAG3 is a 575-residue co-chaperone in chaperone-assisted selective autophagy. UniProt annotates three folded domains, including two WW domains, but no experimental structure of the full-length protein exists. We generated an AlphaFold3 model and assessed each region against five structural and dynamic measures, including predicted aligned error and contact persistence across three 100 ns molecular dynamics replicas, scored against two internal references: the BAG domain (folded) and the proline-rich region (disordered). The BAG domain scored as folded on every measure and the first WW domain on the structural measures, with inter-model spreads of 0.11 and 0.18 A and within-region predicted aligned errors of 1.88 and 1.96 A. The BAG domain agreed with the murine NMR structure 1UK5 to 1.32 +/- 0.29 A, about twice that ensemble's internal spread. The second WW domain failed every measure: an inter-model spread of 6.57 A, a predicted aligned error of 18.25 A, and 1.6 per cent persistent contacts, indistinguishable from the proline-rich region. The first WW domain retains its fold throughout, with a native-contact fraction of 0.94 against 0.97 for the BAG domain, but holds only 21.7 per cent persistent contacts at a 3.5 A cutoff against 51.5 per cent, a reading that moves to folded as the cutoff is widened, and its collective motions do not converge between replicas; its contact network turns over while the fold is retained. The two IPV motifs were locally well folded but dynamically unfixed, consistent with binding-induced folding. Chain dimensions contracted from 53.3 +/- 1.3 A in the predicted models to extrapolated asymptotic values of 28.8-30.3 A, within 12 per cent of the compact globular expectation, likely reflecting force-field and water-model limitations, not the protein.",
+    "keywords": [
+      "AlphaFold3",
+      "BAG3",
+      "Contact persistence",
+      "Domain annotation",
+      "Intrinsically disordered region",
+      "Molecular dynamics"
+    ],
+    "mesh_terms": [],
+    "pub_types": [
+      "Journal Article"
+    ]
+  },
+  "contributors": {
+    "medline": {
+      "full_names": [
+        "Ika, Mbateudi Danjuma",
+        "Akberova, Natalia Ivanovna"
+      ],
+      "short_names": [
+        "Ika MD",
+        "Akberova NI"
+      ],
+      "auids": [],
+      "affiliations": [
+        "Institute of Fundamental Medicine and Biology, Kazan Federal University, Kazan, Russian Federation. Electronic address: ikambateudi@gmail.com.",
+        "Institute of Fundamental Medicine and Biology, Kazan Federal University, Kazan, Russian Federation."
+      ]
+    },
+    "xml": [
+      {
+        "full_name": "Ika, Mbateudi Danjuma",
+        "short_name": "Ika MD",
+        "identifiers": [],
+        "affiliations": [
+          "Institute of Fundamental Medicine and Biology, Kazan Federal University, Kazan, Russian Federation. Electronic address: ikambateudi@gmail.com."
+        ]
+      },
+      {
+        "full_name": "Akberova, Natalia Ivanovna",
+        "short_name": "Akberova NI",
+        "identifiers": [],
+        "affiliations": [
+          "Institute of Fundamental Medicine and Biology, Kazan Federal University, Kazan, Russian Federation."
+        ]
+      }
+    ]
+  },
+  "source": {
+    "journal_title": [
+      "Journal of molecular graphics & modelling"
+    ],
+    "journal_abbrev": [
+      "J Mol Graph Model"
+    ],
+    "pub_date": "2026 Nov 18",
+    "pub_year": "2026",
+    "pub_types": [
+      "Journal Article"
+    ]
+  },
+  "metadata": {
+    "entrez_date": "2026/11/18 23:29",
+    "fetched_at": "2026-11-22 09:30:01"
+  },
+  "links": {
+    "cites": [],
+    "refs": [],
+    "similar": [
+      "43050852",
+      "36594740",
+      "33998043",
+      "31597702",
+      "28076420",
+      "42475469",
+      "36321557",
+      "23912807",
+      "26910732",
+      "30011814",
+      "12460579",
+      "39499823",
+      "42925763",
+      "25204229",
+      "33808352",
+      "25424044",
+      "20607728",
+      "38924608",
+      "15800888",
+      "35716775",
+      "18562638",
+      "42370432",
+      "18094623",
+      "42756412",
+      "39814164",
+      "42734269",
+      "8757138",
+      "41454828",
+      "40060049",
+      "17915251",
+      "9171351",
+      "40185744",
+      "32463238",
+      "29719201",
+      "17174309",
+      "29735687",
+      "16606443",
+      "43049322",
+      "40320752",
+      "15173166",
+      "42227953",
+      "11323714",
+      "27886109",
+      "33383033",
+      "37971402",
+      "40907012",
+      "11911877",
+      "14618241",
+      "32323533",
+      "31663524",
+      "28597880",
+      "15533451",
+      "42427316",
+      "12206784",
+      "35985611",
+      "32818927",
+      "32365661",
+      "21472004",
+      "21365688",
+      "32367806",
+      "34029402",
+      "32963105",
+      "17586778",
+      "41427739",
+      "7644498",
+      "30514761",
+      "14981252",
+      "25207671",
+      "25999310",
+      "9407065",
+      "9202023",
+      "14997488",
+      "32471245",
+      "41415459",
+      "39412378",
+      "30865832",
+      "38719828",
+      "25489078",
+      "21417403",
+      "41301496",
+      "42628684",
+      "17065151",
+      "38739602",
+      "32816485",
+      "9080197",
+      "29885328",
+      "37595014",
+      "20018251",
+      "18284208",
+      "23456038",
+      "9827993",
+      "38294935",
+      "33909430",
+      "33096080",
+      "34298994",
+      "29595969",
+      "36131545",
+      "29972812",
+      "24603188",
+      "10802733"
+    ],
+    "review": [
+      "43050852",
+      "36321557",
+      "38924608",
+      "18094623",
+      "11911877",
+      "35985611"
+    ],
+    "pmc": [],
+    "entrez": {},
+    "external": [
+      {
+        "url": "https://linkinghub.elsevier.com/retrieve/pii/S1093-3263(26)00383-9",
+        "provider": "Elsevier Science",
+        "category": "Full Text Sources",
+        "attribute": "subscription/membership/fee required",
+        "linkname": ""
+      },
+      {
+        "url": "https://assays.cancer.gov/CPTAC-76",
+        "provider": "NCI CPTAC Assay Portal",
+        "category": "Miscellaneous",
+        "attribute": "free resource",
+        "linkname": ""
+      }
+    ],
+    "text_mined": []
+  }
+}

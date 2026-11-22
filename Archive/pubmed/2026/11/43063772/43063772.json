@@ -1,0 +1,233 @@
+{
+  "identity": {
+    "pmid": "43063772",
+    "doi": "10.1016/j.compbiolchem.2026.109583",
+    "title": "Structural flexibility of Histatin 5 in urea and thiocyanate solutions: Insights from MD simulations."
+  },
+  "content": {
+    "abstract": "Intrinsically disordered proteins (IDPs) execute diverse physiological functions through highly dynamic structural ensembles rather than stable three-dimensional folds. Because the conformational landscape of an IDP is exquisitely sensitive to its environment, we used microsecond-scale all-atom molecular dynamics (MD) simulations to investigate the structural response of Histatin 5 (HST-5), a well-studied IDP model, to agents known to destabilize or unfold globular proteins. We show that urea and thiocyanate (SCN(-)) modulate the conformational dynamics of HST-5 through distinct chemical mechanisms: urea stabilizes expanded, solvent-exposed states, whereas thiocyanate promotes the persistence of compact conformations. Although these denaturants affect solvation and electrostatic interactions similarly to globular protein unfolding, they induce markedly different structural responses in HST-5. Our findings provide key molecular insights into cosolvent-IDP interactions and highlight that IDPs have distinct physico-chemical properties compared to the unfolded states of globular proteins, with significant implications for their use as surrogate models in folding studies.",
+    "keywords": [
+      "Denaturants",
+      "Histatin",
+      "IDP",
+      "MD simulations",
+      "Thiocyanate",
+      "Urea"
+    ],
+    "mesh_terms": [],
+    "pub_types": [
+      "Journal Article"
+    ]
+  },
+  "contributors": {
+    "medline": {
+      "full_names": [
+        "Franco, Jorge",
+        "Jabbari, Parnia",
+        "Vitagliano, Luigi",
+        "Graziano, Giuseppe",
+        "Paladino, Antonella"
+      ],
+      "short_names": [
+        "Franco J",
+        "Jabbari P",
+        "Vitagliano L",
+        "Graziano G",
+        "Paladino A"
+      ],
+      "auids": [],
+      "affiliations": [
+        "Institute of Biostructures and Bioimaging, CNR, Naples, Italy.",
+        "Institute of Biostructures and Bioimaging, CNR, Naples, Italy.",
+        "Institute of Biostructures and Bioimaging, CNR, Naples, Italy.",
+        "Department of Science and Technology, University of Sannio, via Francesco de Sanctis snc, Benevento, Italy.",
+        "Institute of Biostructures and Bioimaging, CNR, Naples, Italy. Electronic address: antonella.paladino@cnr.it."
+      ]
+    },
+    "xml": [
+      {
+        "full_name": "Franco, Jorge",
+        "short_name": "Franco J",
+        "identifiers": [],
+        "affiliations": [
+          "Institute of Biostructures and Bioimaging, CNR, Naples, Italy."
+        ]
+      },
+      {
+        "full_name": "Jabbari, Parnia",
+        "short_name": "Jabbari P",
+        "identifiers": [],
+        "affiliations": [
+          "Institute of Biostructures and Bioimaging, CNR, Naples, Italy."
+        ]
+      },
+      {
+        "full_name": "Vitagliano, Luigi",
+        "short_name": "Vitagliano L",
+        "identifiers": [],
+        "affiliations": [
+          "Institute of Biostructures and Bioimaging, CNR, Naples, Italy."
+        ]
+      },
+      {
+        "full_name": "Graziano, Giuseppe",
+        "short_name": "Graziano G",
+        "identifiers": [],
+        "affiliations": [
+          "Department of Science and Technology, University of Sannio, via Francesco de Sanctis snc, Benevento, Italy."
+        ]
+      },
+      {
+        "full_name": "Paladino, Antonella",
+        "short_name": "Paladino A",
+        "identifiers": [],
+        "affiliations": [
+          "Institute of Biostructures and Bioimaging, CNR, Naples, Italy. Electronic address: antonella.paladino@cnr.it."
+        ]
+      }
+    ]
+  },
+  "source": {
+    "journal_title": [
+      "Computational biology and chemistry"
+    ],
+    "journal_abbrev": [
+      "Comput Biol Chem"
+    ],
+    "pub_date": "2026 Nov 19",
+    "pub_year": "2026",
+    "pub_types": [
+      "Journal Article"
+    ]
+  },
+  "metadata": {
+    "entrez_date": "2026/11/20 23:38",
+    "fetched_at": "2026-11-22 09:30:01"
+  },
+  "links": {
+    "cites": [],
+    "refs": [],
+    "similar": [
+      "43063772",
+      "30840442",
+      "23912807",
+      "37237566",
+      "42475469",
+      "30730736",
+      "32579908",
+      "30865832",
+      "23189058",
+      "32859072",
+      "38018910",
+      "40907012",
+      "18481860",
+      "33337879",
+      "36674958",
+      "34845619",
+      "33355572",
+      "33382616",
+      "37108059",
+      "42359590",
+      "34656328",
+      "42756412",
+      "29990433",
+      "39163306",
+      "26575776",
+      "31809054",
+      "35944496",
+      "36641212",
+      "40264953",
+      "42802700",
+      "35044776",
+      "23189168",
+      "42917184",
+      "33945530",
+      "39651234",
+      "27844185",
+      "30250773",
+      "39977663",
+      "24127726",
+      "41073429",
+      "28448138",
+      "30066087",
+      "30909517",
+      "25691742",
+      "24329095",
+      "36084124",
+      "38713459",
+      "40128232",
+      "35725761",
+      "41082321",
+      "42299722",
+      "29270108",
+      "31441158",
+      "40095314",
+      "40172236",
+      "42093278",
+      "29548979",
+      "32816485",
+      "21766125",
+      "24446368",
+      "37106781",
+      "40727229",
+      "23057830",
+      "31714774",
+      "35762718",
+      "30933517",
+      "34504009",
+      "41259435",
+      "43046377",
+      "33876640",
+      "28975780",
+      "39983022",
+      "30813315",
+      "33747706",
+      "25664638",
+      "41174305",
+      "25897952",
+      "38512660",
+      "25544254",
+      "38739602",
+      "30204435",
+      "34357025",
+      "31021441",
+      "27328987",
+      "34546059",
+      "27583687",
+      "26735936",
+      "30979035",
+      "30913885",
+      "42332380",
+      "31794728",
+      "29573987",
+      "41053403",
+      "20404210",
+      "39980654",
+      "36346711",
+      "42014948",
+      "31918360",
+      "42309023",
+      "19768526"
+    ],
+    "review": [
+      "43063772",
+      "30840442",
+      "37237566",
+      "33355572",
+      "40264953",
+      "30066087",
+      "30909517",
+      "31441158",
+      "25544254",
+      "31021441",
+      "30979035",
+      "42014948",
+      "31918360",
+      "42309023"
+    ],
+    "pmc": [],
+    "entrez": {},
+    "external": [],
+    "text_mined": []
+  }
+}

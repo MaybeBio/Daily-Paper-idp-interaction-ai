@@ -1,0 +1,229 @@
+{
+  "identity": {
+    "pmid": "43049326",
+    "doi": "10.1063/5.0350655",
+    "title": "The exchange dynamics of client molecules in biomolecular condensates."
+  },
+  "content": {
+    "abstract": "Biomolecular condensates are dynamic assemblies whose functions depend on continuous exchange of molecular components with the surrounding environment. While scaffold molecules drive phase separation, many functional components are clients that are recruited through interactions with the scaffold-rich environment. Despite their prevalence, how client-scaffold interactions determine client exchange dynamics remains poorly understood. Here, we develop a reaction-diffusion model for client exchange in scaffold-driven condensates, in which clients switch between scaffold-bound and unbound states. Bound clients exchange through scaffold-mediated transport, whereas unbound clients diffuse through the pore space of the condensate. Using the fluorescence recovery of fully photobleached condensates as a measure of the exchange dynamics, we compare the timescales of client transport through these two pathways with that of bound-unbound conversion and identify three limiting regimes. In the slow-conversion regime, bound and unbound clients recover independently through distinct scaffold- and pore-mediated pathways. In the intermediate-conversion regime, recovery of bound clients gradually shifts from slow scaffold-mediated exchange to client unbinding followed by fast pore-mediated exchange. In the fast-conversion regime, bound and unbound clients become locally equilibrated, leading to an effective single-state recovery. To connect these regimes, we further propose a unifying description that captures the apparent recovery timescales extracted from numerical solutions of the two-state model across condensate sizes. Our results provide physical insights into component-specific exchange dynamics, and highlight client size, client-scaffold binding, scaffold mobility, and condensate porosity as key regulators of client turnover in multicomponent condensates.",
+    "keywords": [],
+    "mesh_terms": [
+      "*Biomolecular Condensates/chemistry",
+      "Diffusion",
+      "Phase Separation"
+    ],
+    "pub_types": [
+      "Journal Article"
+    ]
+  },
+  "contributors": {
+    "medline": {
+      "full_names": [
+        "Kliegman, Ross",
+        "Grigorev, Vladimir",
+        "Zhang, Yaojun"
+      ],
+      "short_names": [
+        "Kliegman R",
+        "Grigorev V",
+        "Zhang Y"
+      ],
+      "auids": [
+        "ORCID: 0009-0004-2176-7363",
+        "ORCID: 0009-0002-1041-0778",
+        "ORCID: 0000-0003-4587-6834"
+      ],
+      "affiliations": [
+        "Department of Physics and Astronomy, Johns Hopkins University, Baltimore, Maryland 21218, USA.",
+        "Department of Physics and Astronomy, Johns Hopkins University, Baltimore, Maryland 21218, USA.",
+        "Department of Physics and Astronomy, Johns Hopkins University, Baltimore, Maryland 21218, USA.",
+        "Department of Biophysics, Johns Hopkins University, Baltimore, Maryland 21218, USA."
+      ]
+    },
+    "xml": [
+      {
+        "full_name": "Kliegman, Ross",
+        "short_name": "Kliegman R",
+        "identifiers": [
+          "0009-0004-2176-7363"
+        ],
+        "affiliations": [
+          "Department of Physics and Astronomy, Johns Hopkins University, Baltimore, Maryland 21218, USA."
+        ]
+      },
+      {
+        "full_name": "Grigorev, Vladimir",
+        "short_name": "Grigorev V",
+        "identifiers": [
+          "0009-0002-1041-0778"
+        ],
+        "affiliations": [
+          "Department of Physics and Astronomy, Johns Hopkins University, Baltimore, Maryland 21218, USA."
+        ]
+      },
+      {
+        "full_name": "Zhang, Yaojun",
+        "short_name": "Zhang Y",
+        "identifiers": [
+          "0000-0003-4587-6834"
+        ],
+        "affiliations": [
+          "Department of Physics and Astronomy, Johns Hopkins University, Baltimore, Maryland 21218, USA.",
+          "Department of Biophysics, Johns Hopkins University, Baltimore, Maryland 21218, USA."
+        ]
+      }
+    ]
+  },
+  "source": {
+    "journal_title": [
+      "The Journal of chemical physics"
+    ],
+    "journal_abbrev": [
+      "J Chem Phys"
+    ],
+    "pub_date": "2026 Nov 21",
+    "pub_year": "2026",
+    "pub_types": [
+      "Journal Article"
+    ]
+  },
+  "metadata": {
+    "entrez_date": "2026/11/18 11:31",
+    "fetched_at": "2026-11-22 09:30:01"
+  },
+  "links": {
+    "cites": [],
+    "refs": [],
+    "similar": [
+      "43049326",
+      "42465321",
+      "38591689",
+      "42974986",
+      "42847104",
+      "43043693",
+      "40475453",
+      "42081454",
+      "40794831",
+      "32482873",
+      "23912807",
+      "42818310",
+      "42055532",
+      "35881789",
+      "41705673",
+      "40954121",
+      "40521608",
+      "33672806",
+      "40857360",
+      "42146575",
+      "41877182",
+      "40229261",
+      "41385797",
+      "41670285",
+      "40481268",
+      "42808041",
+      "40455990",
+      "34636323",
+      "37772963",
+      "36227474",
+      "33395293",
+      "42475937",
+      "42059155",
+      "39320949",
+      "42290133",
+      "42596546",
+      "41587927",
+      "40195119",
+      "40291420",
+      "42475469",
+      "40913895",
+      "40570844",
+      "39987501",
+      "41540001",
+      "42528131",
+      "34315935",
+      "37468629",
+      "38416758",
+      "40661423",
+      "43031504",
+      "41511470",
+      "41351266",
+      "42788291",
+      "37293933",
+      "39071308",
+      "42427709",
+      "41703914",
+      "43046224",
+      "40985078",
+      "41629604",
+      "42922462",
+      "40972943",
+      "42607901",
+      "42531022",
+      "40672301",
+      "33864415",
+      "30471685",
+      "41360394",
+      "39824169",
+      "38987300",
+      "37252985",
+      "38751116",
+      "34090478",
+      "42823825",
+      "34767801",
+      "39004265",
+      "42407334",
+      "37756159",
+      "35762716",
+      "42689411",
+      "39674888",
+      "39113361",
+      "38363841",
+      "38429263",
+      "41481439",
+      "33653957",
+      "40557772",
+      "42261607",
+      "38251748",
+      "41845050",
+      "39257779",
+      "40748104",
+      "37586369",
+      "41094266",
+      "40473633",
+      "34890409",
+      "31017394",
+      "41191214",
+      "40502052",
+      "41027866"
+    ],
+    "review": [
+      "43049326",
+      "41385797",
+      "37772963",
+      "42475937",
+      "42059155",
+      "41587927",
+      "40913895",
+      "43031504",
+      "43046224",
+      "39824169",
+      "34767801",
+      "42407334",
+      "42689411",
+      "40557772",
+      "41191214"
+    ],
+    "pmc": [],
+    "entrez": {},
+    "external": [
+      {
+        "url": "https://pubs.aip.org/aip/jcp/article-lookup/doi/10.1063/5.0350655",
+        "provider": "Silverchair Information Systems",
+        "category": "Full Text Sources",
+        "attribute": "subscription/membership/fee required",
+        "linkname": ""
+      }
+    ],
+    "text_mined": []
+  }
+}
