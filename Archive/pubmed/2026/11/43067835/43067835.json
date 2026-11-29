@@ -1,0 +1,231 @@
+{
+  "identity": {
+    "pmid": "43067835",
+    "doi": "10.64898/2026.08.25.747127",
+    "title": "Predictive all-atom simulations of disordered proteins and biomolecular condensates through osmometry-guided force-field optimization."
+  },
+  "content": {
+    "abstract": "All-atom simulations with explicit solvent can provide a detailed and accurate description of dynamics and mechanisms in biomolecular systems, including intrinsically disordered proteins (IDPs) and their condensates. However, interactions involving charged residues and ions remain a persistent source of systematic error. Here we introduce an osmometry-guided optimization strategy that directly targets residue-residue, residue-ion and ion-ion interactions. Osmotic pressure provides key experimental information on molecular interactions and can be calculated directly and rapidly from simulations, enabling iterative force-field optimization. The resulting parameters improve agreement with single-molecule FRET data for IDPs, NMR relaxation data for an IDP-folded-domain complex, and chain dynamics and dimensions in biomolecular condensates of charged IDPs. For such condensates, simulations with our osmometry-optimized force field provide the missing link for predicting condensate dynamics across length and time scales. The strategy is broadly extensible to other interaction classes, including those governing protein-nucleic-acid assemblies.",
+    "keywords": [],
+    "mesh_terms": [],
+    "pub_types": [
+      "Journal Article",
+      "Preprint"
+    ]
+  },
+  "contributors": {
+    "medline": {
+      "full_names": [
+        "Ivanovic, Milos T",
+        "von Roten, Valentin",
+        "Schuler, Benjamin",
+        "Best, Robert B"
+      ],
+      "short_names": [
+        "Ivanovic MT",
+        "von Roten V",
+        "Schuler B",
+        "Best RB"
+      ],
+      "auids": [
+        "ORCID: 0000-0003-3164-9411",
+        "ORCID: 0009-0002-9942-2854",
+        "ORCID: 0000-0002-5970-4251",
+        "ORCID: 0000-0002-7893-3543"
+      ],
+      "affiliations": []
+    },
+    "xml": [
+      {
+        "full_name": "Ivanović, Miloš T",
+        "short_name": "Ivanović MT",
+        "identifiers": [
+          "0000-0003-3164-9411"
+        ],
+        "affiliations": []
+      },
+      {
+        "full_name": "von Roten, Valentin",
+        "short_name": "von Roten V",
+        "identifiers": [
+          "0009-0002-9942-2854"
+        ],
+        "affiliations": []
+      },
+      {
+        "full_name": "Schuler, Benjamin",
+        "short_name": "Schuler B",
+        "identifiers": [
+          "0000-0002-5970-4251"
+        ],
+        "affiliations": []
+      },
+      {
+        "full_name": "Best, Robert B",
+        "short_name": "Best RB",
+        "identifiers": [
+          "0000-0002-7893-3543"
+        ],
+        "affiliations": []
+      }
+    ]
+  },
+  "source": {
+    "journal_title": [
+      "bioRxiv : the preprint server for biology"
+    ],
+    "journal_abbrev": [
+      "bioRxiv"
+    ],
+    "pub_date": "2026 Sep 15",
+    "pub_year": "2026",
+    "pub_types": [
+      "Journal Article",
+      "Preprint"
+    ]
+  },
+  "metadata": {
+    "entrez_date": "2026/11/22 05:49",
+    "fetched_at": "2026-11-29 09:59:28"
+  },
+  "links": {
+    "cites": [],
+    "refs": [],
+    "similar": [
+      "43067835",
+      "41566033",
+      "42917450",
+      "23912807",
+      "40128232",
+      "37468629",
+      "42949963",
+      "34716273",
+      "28448138",
+      "37470705",
+      "42327097",
+      "43049322",
+      "33302617",
+      "32859072",
+      "40060049",
+      "40028356",
+      "35126984",
+      "41481439",
+      "33078950",
+      "42350353",
+      "41670285",
+      "26910732",
+      "37134270",
+      "38252962",
+      "29808548",
+      "25207671",
+      "42922609",
+      "40791470",
+      "34656328",
+      "32816485",
+      "36798393",
+      "32282198",
+      "30250773",
+      "40907012",
+      "34285781",
+      "36346711",
+      "35053175",
+      "29735687",
+      "30876367",
+      "31657215",
+      "28805390",
+      "36533639",
+      "30840442",
+      "40172489",
+      "43043693",
+      "39499823",
+      "36131545",
+      "41279444",
+      "23204949",
+      "39908323",
+      "40420812",
+      "39225535",
+      "33945530",
+      "31241933",
+      "31877033",
+      "42370432",
+      "35179885",
+      "39980393",
+      "41088757",
+      "24589355",
+      "36674958",
+      "39257779",
+      "40172236",
+      "36353733",
+      "36468450",
+      "26574429",
+      "41662498",
+      "36827446",
+      "33382616",
+      "34598583",
+      "33591749",
+      "37645312",
+      "36750251",
+      "39042834",
+      "30979035",
+      "41073429",
+      "35377637",
+      "32367806",
+      "39475380",
+      "31613621",
+      "35920605",
+      "40455990",
+      "40009520",
+      "39163306",
+      "38260590",
+      "36083825",
+      "39987501",
+      "34390736",
+      "41993480",
+      "34680048",
+      "39554101",
+      "33890467",
+      "42299722",
+      "34546059",
+      "15959866",
+      "41909144",
+      "30277791",
+      "41342450",
+      "40185744",
+      "40068541"
+    ],
+    "review": [
+      "43067835",
+      "34285781",
+      "35053175",
+      "30840442",
+      "40172489",
+      "35179885",
+      "33591749",
+      "36750251",
+      "30979035",
+      "34390736",
+      "34680048"
+    ],
+    "pmc": [
+      "13787363"
+    ],
+    "entrez": {},
+    "external": [
+      {
+        "url": "https://pmc.ncbi.nlm.nih.gov/articles/pmid/43067835/",
+        "provider": "PubMed Central",
+        "category": "Full Text Sources",
+        "attribute": "free resource",
+        "linkname": ""
+      },
+      {
+        "url": "https://doi.org/10.64898/2026.08.25.747127",
+        "provider": "Cold Spring Harbor Laboratory",
+        "category": "Full Text Sources",
+        "attribute": "free resource",
+        "linkname": ""
+      }
+    ],
+    "text_mined": []
+  }
+}

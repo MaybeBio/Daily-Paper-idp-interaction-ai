@@ -1,0 +1,267 @@
+{
+  "identity": {
+    "pmid": "43096818",
+    "doi": "10.1021/acs.jpcb.6c04264",
+    "title": "Phosphorylation Alters Long-Range Intramolecular Interactions in Tau."
+  },
+  "content": {
+    "abstract": "Tau is an intrinsically disordered microtubule-associated protein with a role in modulating microtubule stability and growth in the axons of neurons. In Alzheimer's disease and other tauopathies, tau forms fibrillar aggregates. Phosphorylation within tau's proline rich region (PRR) is widely used as a biomarker in disease, but also has an important role in regulating tau's functional interactions with tubulin and microtubules. Here, we use a \"hyperphosphorylated\" tau phosphomimic to investigate how intramolecular electrostatic interactions between tau's N-terminal domain (NTD) and its PRR and microtubule binding region (MTBR) are impacted by phosphorylation. We use single-molecule Forster resonance energy transfer (smFRET) to characterize the interaction between the NTD and the PRR/MTBR in unmodified and 'hyperphosphorylated' tau. We find that phosphomimics in the PRR diminish long-range intramolecular electrostatic interactions between the NTD and PRR/MTBR. Donor lifetime analysis of smFRET bursts reveals fast (ns to mus) dynamics between the NTD and PRR/MTBR that are screened with increasing salt. Coarse-grained molecular dynamics simulations demonstrate that ionic screening shifts the NTD-PRR from compact to expanded conformational ensembles. Overall, our findings suggest that PRR phosphorylation may contribute to regulation of tau function by reshaping electrostatically driven interactions with the NTD.",
+    "keywords": [],
+    "mesh_terms": [
+      "*tau Proteins/chemistry/metabolism",
+      "Phosphorylation",
+      "Fluorescence Resonance Energy Transfer",
+      "Molecular Dynamics Simulation",
+      "Static Electricity",
+      "Humans",
+      "Protein Binding"
+    ],
+    "pub_types": [
+      "Journal Article"
+    ]
+  },
+  "contributors": {
+    "medline": {
+      "full_names": [
+        "Fan, Yujing",
+        "Schick, Sarah C",
+        "Brue, Christopher R",
+        "Venkatesh, Yarra",
+        "Petersson, E James",
+        "Rhoades, Elizabeth"
+      ],
+      "short_names": [
+        "Fan Y",
+        "Schick SC",
+        "Brue CR",
+        "Venkatesh Y",
+        "Petersson EJ",
+        "Rhoades E"
+      ],
+      "auids": [
+        "ORCID: 0009-0004-3575-2541",
+        "ORCID: 0000-0002-4478-1553",
+        "ORCID: 0000-0002-1741-0650"
+      ],
+      "affiliations": [
+        "Department of Chemistry, University of Pennsylvania, Philadelphia, Pennsylvania19104, United States.",
+        "Department of Chemistry, University of Pennsylvania, Philadelphia, Pennsylvania19104, United States.",
+        "Department of Chemistry, University of Pennsylvania, Philadelphia, Pennsylvania19104, United States.",
+        "Department of Biochemistry & Biophysics, Perelman School of Medicine, University of Pennsylvania, Philadelphia, Pennsylvania19104, United States.",
+        "Department of Chemistry, University of Pennsylvania, Philadelphia, Pennsylvania19104, United States.",
+        "Department of Chemistry, University of Pennsylvania, Philadelphia, Pennsylvania19104, United States.",
+        "Department of Biochemistry & Biophysics, Perelman School of Medicine, University of Pennsylvania, Philadelphia, Pennsylvania19104, United States.",
+        "Department of Chemistry, University of Pennsylvania, Philadelphia, Pennsylvania19104, United States.",
+        "Department of Biochemistry & Biophysics, Perelman School of Medicine, University of Pennsylvania, Philadelphia, Pennsylvania19104, United States."
+      ]
+    },
+    "xml": [
+      {
+        "full_name": "Fan, Yujing",
+        "short_name": "Fan Y",
+        "identifiers": [],
+        "affiliations": [
+          "Department of Chemistry, University of Pennsylvania, Philadelphia, Pennsylvania19104, United States."
+        ]
+      },
+      {
+        "full_name": "Schick, Sarah C",
+        "short_name": "Schick SC",
+        "identifiers": [
+          "0009-0004-3575-2541"
+        ],
+        "affiliations": [
+          "Department of Chemistry, University of Pennsylvania, Philadelphia, Pennsylvania19104, United States."
+        ]
+      },
+      {
+        "full_name": "Brue, Christopher R",
+        "short_name": "Brue CR",
+        "identifiers": [],
+        "affiliations": [
+          "Department of Chemistry, University of Pennsylvania, Philadelphia, Pennsylvania19104, United States.",
+          "Department of Biochemistry & Biophysics, Perelman School of Medicine, University of Pennsylvania, Philadelphia, Pennsylvania19104, United States."
+        ]
+      },
+      {
+        "full_name": "Venkatesh, Yarra",
+        "short_name": "Venkatesh Y",
+        "identifiers": [
+          "0000-0002-4478-1553"
+        ],
+        "affiliations": [
+          "Department of Chemistry, University of Pennsylvania, Philadelphia, Pennsylvania19104, United States."
+        ]
+      },
+      {
+        "full_name": "Petersson, E James",
+        "short_name": "Petersson EJ",
+        "identifiers": [],
+        "affiliations": [
+          "Department of Chemistry, University of Pennsylvania, Philadelphia, Pennsylvania19104, United States.",
+          "Department of Biochemistry & Biophysics, Perelman School of Medicine, University of Pennsylvania, Philadelphia, Pennsylvania19104, United States."
+        ]
+      },
+      {
+        "full_name": "Rhoades, Elizabeth",
+        "short_name": "Rhoades E",
+        "identifiers": [
+          "0000-0002-1741-0650"
+        ],
+        "affiliations": [
+          "Department of Chemistry, University of Pennsylvania, Philadelphia, Pennsylvania19104, United States.",
+          "Department of Biochemistry & Biophysics, Perelman School of Medicine, University of Pennsylvania, Philadelphia, Pennsylvania19104, United States."
+        ]
+      }
+    ]
+  },
+  "source": {
+    "journal_title": [
+      "The journal of physical chemistry. B"
+    ],
+    "journal_abbrev": [
+      "J Phys Chem B"
+    ],
+    "pub_date": "2026 Nov 26",
+    "pub_year": "2026",
+    "pub_types": [
+      "Journal Article"
+    ]
+  },
+  "metadata": {
+    "entrez_date": "2026/11/26 11:33",
+    "fetched_at": "2026-11-29 09:59:28"
+  },
+  "links": {
+    "cites": [],
+    "refs": [],
+    "similar": [
+      "43096818",
+      "31699899",
+      "39826549",
+      "39386529",
+      "27911791",
+      "41422841",
+      "22072628",
+      "11463346",
+      "36372288",
+      "43055457",
+      "24251416",
+      "27582388",
+      "24733915",
+      "25165145",
+      "41406720",
+      "40489183",
+      "24577753",
+      "28882307",
+      "36271678",
+      "30992364",
+      "38489841",
+      "8163474",
+      "32341125",
+      "33193056",
+      "9190213",
+      "17680984",
+      "10818091",
+      "7706316",
+      "42055333",
+      "8590813",
+      "31653529",
+      "29636414",
+      "39871444",
+      "25524218",
+      "40827069",
+      "18052981",
+      "23659998",
+      "38512658",
+      "31619983",
+      "33017094",
+      "10464280",
+      "28971440",
+      "31097543",
+      "30853336",
+      "26854860",
+      "41265727",
+      "25196605",
+      "8068626",
+      "29039655",
+      "30909607",
+      "28258221",
+      "37167199",
+      "41778964",
+      "41659508",
+      "42283695",
+      "32696388",
+      "36843330",
+      "42489236",
+      "41673684",
+      "28882299",
+      "39092904",
+      "26953146",
+      "38396035",
+      "31004638",
+      "38347594",
+      "17307736",
+      "29630971",
+      "12123840",
+      "22998648",
+      "38512690",
+      "31995742",
+      "17311412",
+      "27070645",
+      "14690523",
+      "33179922",
+      "40405333",
+      "42946777",
+      "25767879",
+      "35260870",
+      "17029411",
+      "22467876",
+      "34494046",
+      "26996940",
+      "26103986",
+      "25229151",
+      "27975243",
+      "18725412",
+      "40419040",
+      "30884818",
+      "39421885",
+      "40990631",
+      "40785029",
+      "41930927",
+      "22396417",
+      "26395440",
+      "33794133",
+      "19895707",
+      "42690079",
+      "35135879",
+      "25623359"
+    ],
+    "review": [
+      "43096818",
+      "33193056",
+      "42055333",
+      "31004638",
+      "30884818"
+    ],
+    "pmc": [],
+    "entrez": {},
+    "external": [
+      {
+        "url": "https://assays.cancer.gov/CPTAC-76",
+        "provider": "NCI CPTAC Assay Portal",
+        "category": "Miscellaneous",
+        "attribute": "free resource",
+        "linkname": ""
+      },
+      {
+        "url": "https://pubs.acs.org/jpcbfk/article-lookup/doi/10.1021/acs.jpcb.6c04264",
+        "provider": "Silverchair Information Systems",
+        "category": "Full Text Sources",
+        "attribute": "subscription/membership/fee required",
+        "linkname": ""
+      }
+    ],
+    "text_mined": []
+  }
+}

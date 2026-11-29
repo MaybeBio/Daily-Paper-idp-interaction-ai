@@ -1,0 +1,281 @@
+{
+  "identity": {
+    "pmid": "43080223",
+    "doi": "10.1039/d6tb01304j",
+    "title": "Ligand-triggered acceleration of anisotropic ordering within G-quadruplex-containing biomolecular condensates."
+  },
+  "content": {
+    "abstract": "Biomolecular condensates formed via liquid-liquid phase separation (LLPS) provide dense and fluid environments for assembling biomolecules, and most remain isotropic liquids. Introducing anisotropic organization into such condensates represents a promising route to achieving programmable soft materials. However, controlling the timing of the emergence of anisotropic ordered phases remains challenging. In this study, we report a ligand-triggered strategy to accelerate anisotropic ordering in a condensate formed from G-quadruplex (G4) DNA and a peptide. By integrating electrophoretic analysis, molecular dynamics (MD) simulations, X-ray structural analysis, and birefringence imaging, we investigated pyridostatin (PDS), a ligand that promotes G4 DNA folding, as a molecular trigger of anisotropic ordering within condensates. PDS shifted G4-forming DNA toward a folded conformation even under K(+)-free buffer conditions, consistent with partial stabilization of the folded state upon ligand binding. The resulting anisotropic ordering initiated at the solution-condensate interface and propagated toward the condensate interior within minutes. The PDS-induced anisotropic ordered phase retained the same hexagonal columnar organization as the phase formed spontaneously over several hours in the absence of PDS. These results indicate that PDS accelerates the formation of the same anisotropic phase that forms spontaneously in its absence. Collectively, this work establishes ligand-mediated control of G4 stabilization as a strategy for temporally regulating supramolecular ordering within biomolecular condensates, offering a route to programmable soft materials with hierarchically organized internal structures.",
+    "keywords": [],
+    "mesh_terms": [],
+    "pub_types": [
+      "Journal Article"
+    ]
+  },
+  "contributors": {
+    "medline": {
+      "full_names": [
+        "Yamazaki, Ayaka",
+        "Hamaguchi, Rei",
+        "Sugai, Hiroka",
+        "Toyoda, Mariko",
+        "Watanuki, Kota",
+        "Kajitani, Takashi",
+        "Kinbara, Kazushi"
+      ],
+      "short_names": [
+        "Yamazaki A",
+        "Hamaguchi R",
+        "Sugai H",
+        "Toyoda M",
+        "Watanuki K",
+        "Kajitani T",
+        "Kinbara K"
+      ],
+      "auids": [
+        "ORCID: 0009-0000-0648-3371",
+        "ORCID: 0000-0002-5757-2072",
+        "ORCID: 0000-0002-5957-0011",
+        "ORCID: 0000-0002-5945-9612"
+      ],
+      "affiliations": [
+        "School of Life Science and Technology, Institute of Science Tokyo, 4259, Nagatsuta-cho, Midori-ku, Yokohama, Kanagawa 226-8501, Japan. kkinbara@life.isct.ac.jp.",
+        "School of Life Science and Technology, Institute of Science Tokyo, 4259, Nagatsuta-cho, Midori-ku, Yokohama, Kanagawa 226-8501, Japan. kkinbara@life.isct.ac.jp.",
+        "Research Centre for Autonomous Systems Materialogy (ASMat), Institute of Integrated Research (IIR), Institute of Science Tokyo, Nagatsuta-cho, Midori-ku, Yokohama, Kanagawa 226-8501, Japan. sugai.h.b5b6@m.isct.ac.jp.",
+        "Research Centre for Autonomous Systems Materialogy (ASMat), Institute of Integrated Research (IIR), Institute of Science Tokyo, Nagatsuta-cho, Midori-ku, Yokohama, Kanagawa 226-8501, Japan. sugai.h.b5b6@m.isct.ac.jp.",
+        "School of Life Science and Technology, Institute of Science Tokyo, 4259, Nagatsuta-cho, Midori-ku, Yokohama, Kanagawa 226-8501, Japan. kkinbara@life.isct.ac.jp.",
+        "Core Facility Center, Research Infrastructure Management Center, Institute of Science Tokyo, Nagatsuta-cho, Midori-ku, Yokohama, Kanagawa 226-8501, Japan.",
+        "School of Life Science and Technology, Institute of Science Tokyo, 4259, Nagatsuta-cho, Midori-ku, Yokohama, Kanagawa 226-8501, Japan. kkinbara@life.isct.ac.jp.",
+        "Research Centre for Autonomous Systems Materialogy (ASMat), Institute of Integrated Research (IIR), Institute of Science Tokyo, Nagatsuta-cho, Midori-ku, Yokohama, Kanagawa 226-8501, Japan. sugai.h.b5b6@m.isct.ac.jp."
+      ]
+    },
+    "xml": [
+      {
+        "full_name": "Yamazaki, Ayaka",
+        "short_name": "Yamazaki A",
+        "identifiers": [
+          "0009-0000-0648-3371"
+        ],
+        "affiliations": [
+          "School of Life Science and Technology, Institute of Science Tokyo, 4259, Nagatsuta-cho, Midori-ku, Yokohama, Kanagawa 226-8501, Japan. kkinbara@life.isct.ac.jp."
+        ]
+      },
+      {
+        "full_name": "Hamaguchi, Rei",
+        "short_name": "Hamaguchi R",
+        "identifiers": [
+          "0000-0002-5757-2072"
+        ],
+        "affiliations": [
+          "School of Life Science and Technology, Institute of Science Tokyo, 4259, Nagatsuta-cho, Midori-ku, Yokohama, Kanagawa 226-8501, Japan. kkinbara@life.isct.ac.jp."
+        ]
+      },
+      {
+        "full_name": "Sugai, Hiroka",
+        "short_name": "Sugai H",
+        "identifiers": [
+          "0000-0002-5957-0011"
+        ],
+        "affiliations": [
+          "Research Centre for Autonomous Systems Materialogy (ASMat), Institute of Integrated Research (IIR), Institute of Science Tokyo, Nagatsuta-cho, Midori-ku, Yokohama, Kanagawa 226-8501, Japan. sugai.h.b5b6@m.isct.ac.jp."
+        ]
+      },
+      {
+        "full_name": "Toyoda, Mariko",
+        "short_name": "Toyoda M",
+        "identifiers": [],
+        "affiliations": [
+          "Research Centre for Autonomous Systems Materialogy (ASMat), Institute of Integrated Research (IIR), Institute of Science Tokyo, Nagatsuta-cho, Midori-ku, Yokohama, Kanagawa 226-8501, Japan. sugai.h.b5b6@m.isct.ac.jp."
+        ]
+      },
+      {
+        "full_name": "Watanuki, Kota",
+        "short_name": "Watanuki K",
+        "identifiers": [],
+        "affiliations": [
+          "School of Life Science and Technology, Institute of Science Tokyo, 4259, Nagatsuta-cho, Midori-ku, Yokohama, Kanagawa 226-8501, Japan. kkinbara@life.isct.ac.jp."
+        ]
+      },
+      {
+        "full_name": "Kajitani, Takashi",
+        "short_name": "Kajitani T",
+        "identifiers": [],
+        "affiliations": [
+          "Core Facility Center, Research Infrastructure Management Center, Institute of Science Tokyo, Nagatsuta-cho, Midori-ku, Yokohama, Kanagawa 226-8501, Japan."
+        ]
+      },
+      {
+        "full_name": "Kinbara, Kazushi",
+        "short_name": "Kinbara K",
+        "identifiers": [
+          "0000-0002-5945-9612"
+        ],
+        "affiliations": [
+          "School of Life Science and Technology, Institute of Science Tokyo, 4259, Nagatsuta-cho, Midori-ku, Yokohama, Kanagawa 226-8501, Japan. kkinbara@life.isct.ac.jp.",
+          "Research Centre for Autonomous Systems Materialogy (ASMat), Institute of Integrated Research (IIR), Institute of Science Tokyo, Nagatsuta-cho, Midori-ku, Yokohama, Kanagawa 226-8501, Japan. sugai.h.b5b6@m.isct.ac.jp."
+        ]
+      }
+    ]
+  },
+  "source": {
+    "journal_title": [
+      "Journal of materials chemistry. B"
+    ],
+    "journal_abbrev": [
+      "J Mater Chem B"
+    ],
+    "pub_date": "2026 Nov 25",
+    "pub_year": "2026",
+    "pub_types": [
+      "Journal Article"
+    ]
+  },
+  "metadata": {
+    "entrez_date": "2026/11/25 05:33",
+    "fetched_at": "2026-11-29 09:59:28"
+  },
+  "links": {
+    "cites": [],
+    "refs": [],
+    "similar": [
+      "43080223",
+      "41883062",
+      "40291420",
+      "42288240",
+      "42126444",
+      "42081454",
+      "42607901",
+      "39075031",
+      "23912807",
+      "40747076",
+      "40954121",
+      "37579947",
+      "41278651",
+      "41794289",
+      "42446172",
+      "40098319",
+      "41169547",
+      "42808041",
+      "42475469",
+      "41587927",
+      "40102453",
+      "42446225",
+      "35867936",
+      "40661423",
+      "33672806",
+      "40782375",
+      "41524628",
+      "42445108",
+      "42789225",
+      "40108179",
+      "34418485",
+      "28459507",
+      "43031504",
+      "15571664",
+      "35881789",
+      "43018158",
+      "36106018",
+      "32571937",
+      "42684262",
+      "39505696",
+      "41904139",
+      "42656802",
+      "40626470",
+      "42261607",
+      "41268679",
+      "37239436",
+      "40168179",
+      "37549257",
+      "33144560",
+      "42517612",
+      "34179888",
+      "33450114",
+      "40112030",
+      "34270902",
+      "34213273",
+      "28728523",
+      "41360394",
+      "36282946",
+      "35727989",
+      "37019112",
+      "41946638",
+      "33653957",
+      "42315359",
+      "37194953",
+      "42019899",
+      "40400303",
+      "40386802",
+      "42444402",
+      "41730411",
+      "41703914",
+      "41480717",
+      "42531026",
+      "41133888",
+      "41721403",
+      "41670285",
+      "37563335",
+      "34152774",
+      "42474060",
+      "41535729",
+      "41542481",
+      "42428990",
+      "41307542",
+      "37925283",
+      "39320949",
+      "40290937",
+      "41346115",
+      "42771898",
+      "37343188",
+      "41064885",
+      "40848932",
+      "42913489",
+      "39256186",
+      "34862761",
+      "41530973",
+      "39568893",
+      "36883003",
+      "42283756",
+      "35749293",
+      "42692763",
+      "39660932"
+    ],
+    "review": [
+      "43080223",
+      "41587927",
+      "43031504",
+      "15571664",
+      "36106018",
+      "37239436",
+      "34179888",
+      "41946638",
+      "42444402",
+      "41480717",
+      "41721403",
+      "42474060",
+      "41307542",
+      "37925283",
+      "41346115",
+      "42771898",
+      "42913489"
+    ],
+    "pmc": [],
+    "entrez": {},
+    "external": [
+      {
+        "url": "https://doi.org/10.1039/d6tb01304j",
+        "provider": "Royal Society of Chemistry",
+        "category": "Full Text Sources",
+        "attribute": "subscription/membership/fee required",
+        "linkname": ""
+      },
+      {
+        "url": "https://assays.cancer.gov/CPTAC-686",
+        "provider": "NCI CPTAC Assay Portal",
+        "category": "Miscellaneous",
+        "attribute": "free resource",
+        "linkname": ""
+      }
+    ],
+    "text_mined": []
+  }
+}

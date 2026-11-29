@@ -1,0 +1,201 @@
+{
+  "identity": {
+    "pmid": "43067452",
+    "doi": "10.1016/j.cstres.2026.100224",
+    "title": "Oligomerization of DNAJB6b involves the substrate binding domains while largely preserving J-domain autoinhibition."
+  },
+  "content": {
+    "abstract": "DNAJB6b is a molecular chaperone in the heat shock protein network, known to play a crucial role in preventing the aggregation of several disease-associated intrinsically disordered proteins. A common feature of many chaperones, including DNAJB6b, is their ability to form oligomeric assemblies. In this study, we performed all-atom molecular dynamics simulations of DNAJB6b to investigate its oligomerization and its potential link to chaperone activity. We found that DNAJB6b progressively forms oligomeric assemblies involving the S/T and G/F domains, while the autoinhibitory conformation of the J-domain remains intact. Notably, the same S/T domain responsible for oligomer formation also mediates substrate binding, suggesting a mechanistic link between DNAJB6b oligomerization and chaperone function. Furthermore, the simulated trimer conformations exhibit hydrodynamic radii comparable to the experimental ensemble-average value measured near the critical micelle concentration.",
+    "keywords": [
+      "Autoinhibition",
+      "DNAJB6b",
+      "Molecular dynamics",
+      "Oligomerization"
+    ],
+    "mesh_terms": [],
+    "pub_types": [
+      "Journal Article"
+    ]
+  },
+  "contributors": {
+    "medline": {
+      "full_names": [
+        "Adupa, Vasista",
+        "Onck, Patrick R"
+      ],
+      "short_names": [
+        "Adupa V",
+        "Onck PR"
+      ],
+      "auids": [],
+      "affiliations": [
+        "Zernike Institute for Advanced Materials, University of Groningen, Groningen, the Netherlands.",
+        "Zernike Institute for Advanced Materials, University of Groningen, Groningen, the Netherlands. Electronic address: p.r.onck@rug.nl."
+      ]
+    },
+    "xml": [
+      {
+        "full_name": "Adupa, Vasista",
+        "short_name": "Adupa V",
+        "identifiers": [],
+        "affiliations": [
+          "Zernike Institute for Advanced Materials, University of Groningen, Groningen, the Netherlands."
+        ]
+      },
+      {
+        "full_name": "Onck, Patrick R",
+        "short_name": "Onck PR",
+        "identifiers": [],
+        "affiliations": [
+          "Zernike Institute for Advanced Materials, University of Groningen, Groningen, the Netherlands. Electronic address: p.r.onck@rug.nl."
+        ]
+      }
+    ]
+  },
+  "source": {
+    "journal_title": [
+      "Cell stress & chaperones"
+    ],
+    "journal_abbrev": [
+      "Cell Stress Chaperones"
+    ],
+    "pub_date": "2026 Nov 21",
+    "pub_year": "2026",
+    "pub_types": [
+      "Journal Article"
+    ]
+  },
+  "metadata": {
+    "entrez_date": "2026/11/22 01:19",
+    "fetched_at": "2026-11-29 09:59:28"
+  },
+  "links": {
+    "cites": [],
+    "refs": [],
+    "similar": [
+      "43067452",
+      "38627370",
+      "23912807",
+      "38110916",
+      "33199640",
+      "38640082",
+      "31591220",
+      "28130664",
+      "42497989",
+      "37593255",
+      "31974309",
+      "20159555",
+      "40668982",
+      "29442498",
+      "34369377",
+      "41034559",
+      "39404743",
+      "42475469",
+      "40360088",
+      "26362252",
+      "42065441",
+      "30684363",
+      "42547528",
+      "15182205",
+      "37229826",
+      "35247211",
+      "34362850",
+      "28487364",
+      "41531269",
+      "41889773",
+      "15181012",
+      "22219199",
+      "15545279",
+      "38508190",
+      "40146081",
+      "34334418",
+      "35056736",
+      "42923613",
+      "21762702",
+      "38864729",
+      "29298892",
+      "26619280",
+      "42578375",
+      "27812886",
+      "37556312",
+      "25342746",
+      "29364151",
+      "39938325",
+      "23840795",
+      "26601760",
+      "30348902",
+      "34403698",
+      "31767683",
+      "21315085",
+      "31748398",
+      "24940782",
+      "34569020",
+      "24954307",
+      "41445582",
+      "10896951",
+      "15542604",
+      "12624113",
+      "9791178",
+      "17453917",
+      "17345631",
+      "29063205",
+      "37486705",
+      "29874235",
+      "32195287",
+      "34055885",
+      "41690263",
+      "30862565",
+      "10933798",
+      "35647036",
+      "15571660",
+      "9933607",
+      "22090033",
+      "29635480",
+      "37852393",
+      "31097540",
+      "40873036",
+      "23284674",
+      "35729039",
+      "38505697",
+      "19293385",
+      "38574821",
+      "29763298",
+      "38377794",
+      "23133382",
+      "16165157",
+      "28383162",
+      "33236291",
+      "41422262",
+      "22624053",
+      "9644977",
+      "22057845",
+      "41855186",
+      "29084221",
+      "31430682",
+      "9079709"
+    ],
+    "review": [
+      "43067452",
+      "29442498",
+      "29364151",
+      "17453917",
+      "34055885",
+      "35647036",
+      "35729039",
+      "38574821",
+      "9644977"
+    ],
+    "pmc": [],
+    "entrez": {},
+    "external": [
+      {
+        "url": "https://linkinghub.elsevier.com/retrieve/pii/S1355-8145(26)00082-9",
+        "provider": "Elsevier Science",
+        "category": "Full Text Sources",
+        "attribute": "free resource",
+        "linkname": ""
+      }
+    ],
+    "text_mined": []
+  }
+}

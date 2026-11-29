@@ -1,0 +1,146 @@
+{
+  "source": "biorxiv",
+  "source_id": "10.64898/2026.11.20.768217",
+  "title": "Intrinsically disordered regions within transcription factors impact DNA binding through both autoinhibition and independent DNA binding",
+  "doi": "10.64898/2026.11.20.768217",
+  "abstract": "Transcription factors (TFs) recognize DNA through structured DNA-binding domains (DBDs), but the contributions of their flanking intrinsically disordered regions (IDRs) to DNA binding remain poorly understood. Here, we dissected how IDRs impact DNA binding in vitro by investigating three paralogous Saccharomyces cerevisiae TFs with highly similar DNA-binding domains but divergent IDRs (Msn2, Msn4, and Com2). Using high-throughput microfluidic binding assays, we quantified >17,000,000 TF–DNA relative binding energies between Msn2, Msn4, and Com2 variant constructs and DNA libraries comprised of systematic substitutions or genomic sequences. These measurements reveal that IDRs do not alter core ‘motif’ specificities but alter DNA binding affinities via two distinct mechanisms. First, the Msn2 and Msn4 IDRs autoinhibit their cognate DBDs, imposing a uniform free-energy penalty that depends on the combination of DNA-binding domain and IDR. Second, di-arginine pairs within the Msn2 IDR selectively bind low-complexity, homopolymeric DNA with very weak affinities only detectable under avid binding conditions. Neural-network models trained on in vivo Msn2 binding data (ChEC-seq) reveal similar preferences for clustered homopolymeric sequences, suggesting this weak binding impacts genomic localization in cells via intermolecular avidity. These results establish that IDRs influence TF–DNA binding through diverse mechanisms operating both independently of and in concert with DBD motif recognition.",
+  "authors": [
+    "Hayes MGB",
+    "Chen Z",
+    "Lee AA",
+    "Plassmeyer S",
+    "Longwell S",
+    "Holehouse AS",
+    "Kundaje A",
+    "Fordyce PM"
+  ],
+  "published_date": "2026-11-23",
+  "updated_date": "",
+  "journal": "bioRxiv",
+  "category": "",
+  "landing_url": "https://www.biorxiv.org/content/10.64898/2026.11.20.768217",
+  "pdf_url": "https://www.biorxiv.org/content/10.64898/2026.11.20.768217.full.pdf",
+  "pdf_path": "",
+  "pdf_downloaded": false,
+  "query": "(\"intrinsically disordered protein\" OR \"intrinsically disordered region\" OR \"intrinsically disordered\" OR \"disordered protein\" OR \"natively unfolded\" OR \"unstructured protein\" OR \"biomolecular condensate\") AND (\"protein-protein interaction\" OR interaction OR interact OR bind OR complex OR partner OR interface) AND (\"deep learning\" OR \"machine learning\" OR \"neural network\" OR \"graph neural network\" OR \"language model\" OR transformer OR \"diffusion model\" OR generative OR \"flow matching\" OR \"molecular dynamics\" OR simulation OR docking OR \"binding affinity\" OR prediction OR alphafold OR esmfold OR rosetta)",
+  "version": "",
+  "keywords": [],
+  "extra": {
+    "provider": "europepmc",
+    "epmc_id": "PPR1375454",
+    "raw_record": {
+      "id": "PPR1375454",
+      "source": "PPR",
+      "doi": "10.64898/2026.11.20.768217",
+      "title": "Intrinsically disordered regions within transcription factors impact DNA binding through both autoinhibition and independent DNA binding",
+      "authorString": "Hayes MGB, Chen Z, Lee AA, Plassmeyer S, Longwell S, Holehouse AS, Kundaje A, Fordyce PM.",
+      "authorList": {
+        "author": [
+          {
+            "fullName": "Hayes MGB",
+            "lastName": "Hayes",
+            "firstName": "Michael",
+            "initials": "MGB"
+          },
+          {
+            "fullName": "Chen Z",
+            "lastName": "Chen",
+            "firstName": "Ziwei",
+            "initials": "Z"
+          },
+          {
+            "fullName": "Lee AA",
+            "lastName": "Lee",
+            "firstName": "Albert",
+            "initials": "AA"
+          },
+          {
+            "fullName": "Plassmeyer S",
+            "lastName": "Plassmeyer",
+            "firstName": "Stephen",
+            "initials": "S"
+          },
+          {
+            "fullName": "Longwell S",
+            "lastName": "Longwell",
+            "firstName": "Scott",
+            "initials": "S"
+          },
+          {
+            "fullName": "Holehouse AS",
+            "lastName": "Holehouse",
+            "firstName": "Alex",
+            "initials": "AS",
+            "authorId": {
+              "type": "ORCID",
+              "value": "0000-0002-4155-5729"
+            }
+          },
+          {
+            "fullName": "Kundaje A",
+            "lastName": "Kundaje",
+            "firstName": "Anshul",
+            "initials": "A"
+          },
+          {
+            "fullName": "Fordyce PM",
+            "lastName": "Fordyce",
+            "firstName": "Polly",
+            "initials": "PM"
+          }
+        ]
+      },
+      "authorIdList": {
+        "authorId": [
+          {
+            "type": "ORCID",
+            "value": "0000-0002-4155-5729"
+          }
+        ]
+      },
+      "pubYear": "2026",
+      "abstractText": "Transcription factors (TFs) recognize DNA through structured DNA-binding domains (DBDs), but the contributions of their flanking intrinsically disordered regions (IDRs) to DNA binding remain poorly understood. Here, we dissected how IDRs impact DNA binding  in vitro by investigating three paralogous  Saccharomyces cerevisiae TFs with highly similar DNA-binding domains but divergent IDRs (Msn2, Msn4, and Com2). Using high-throughput microfluidic binding assays, we quantified >17,000,000 TF–DNA relative binding energies between Msn2, Msn4, and Com2 variant constructs and DNA libraries comprised of systematic substitutions or genomic sequences. These measurements reveal that IDRs do not alter core ‘motif’ specificities but alter DNA binding affinities via two distinct mechanisms. First, the Msn2 and Msn4 IDRs autoinhibit their cognate DBDs, imposing a uniform free-energy penalty that depends on the combination of DNA-binding domain and IDR. Second, di-arginine pairs within the Msn2 IDR selectively bind low-complexity, homopolymeric DNA with very weak affinities only detectable under avid binding conditions. Neural-network models trained on  in vivo Msn2 binding data (ChEC-seq) reveal similar preferences for clustered homopolymeric sequences, suggesting this weak binding impacts genomic localization in cells via intermolecular avidity. These results establish that IDRs influence TF–DNA binding through diverse mechanisms operating both independently of and in concert with DBD motif recognition.",
+      "pubTypeList": {
+        "pubType": [
+          "Preprint"
+        ]
+      },
+      "bookOrReportDetails": {
+        "publisher": "bioRxiv",
+        "yearOfPublication": 2026
+      },
+      "fullTextUrlList": {
+        "fullTextUrl": [
+          {
+            "availability": "Free",
+            "availabilityCode": "F",
+            "documentStyle": "doi",
+            "site": "DOI",
+            "url": "https://doi.org/10.64898/2026.11.20.768217"
+          }
+        ]
+      },
+      "isOpenAccess": "N",
+      "inEPMC": "N",
+      "inPMC": "N",
+      "citedByCount": 0,
+      "hasReferences": "N",
+      "hasTextMinedTerms": "Y",
+      "hasDbCrossReferences": "N",
+      "hasPDF": "N",
+      "hasBook": "N",
+      "hasSuppl": "N",
+      "hasLabsLinks": "N",
+      "hasData": "N",
+      "license": "cc by-nc",
+      "authMan": "N",
+      "epmcAuthMan": "N",
+      "nihAuthMan": "N",
+      "hasTMAccessionNumbers": "N",
+      "dateOfCreation": "2026-11-24",
+      "firstPublicationDate": "2026-11-23",
+      "firstIndexDate": "2026-11-24",
+      "hasEvaluations": "N"
+    }
+  }
+}

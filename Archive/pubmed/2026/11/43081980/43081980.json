@@ -1,0 +1,237 @@
+{
+  "identity": {
+    "pmid": "43081980",
+    "doi": "10.1021/acs.chemrev.6c00269",
+    "title": "Two-Dimensional IR Spectroscopy: Mapping Structure and Dynamics in Complex Molecular Environments."
+  },
+  "content": {
+    "abstract": "Complex, dynamically heterogeneous environments such as lipid membranes, electrocatalytic interfaces, soft polymer matrices, crowded biological media, and phase-separated assemblies are characterized by spatially distinct microenvironments, multiscale structural dynamics, and short-range interactions. Microscopic interactions are poorly captured by bulk descriptors. In this article, we review how ultrafast two-dimensional infrared (2D IR) spectroscopy and related vibrational methods provide direct access to these complex molecular landscapes by resolving inhomogeneous ensembles, picosecond environmental fluctuations, and exchange between local states. When combined with vibrational probes and modern molecular simulation, these spectroscopic observables reveal how local interactions, such as electrostatics, hydrogen bonding (H-bonding), and ion pairing and aggregation generate microscopic heterogeneity and govern multiscale dynamics. We organize discussions around representative classes of complex environments, including hydration and electrostatics in lipid membranes, molecular environments and dynamics in biomolecular condensates, confinement and crowding in self-assembled and interfacial systems, including electrochemical interfaces, polymers/gels and soft matter, electrolytes and ion-specific effects, and aqueous cosolvent mixtures relevant to solvation and cryopreservation. Looking ahead, ongoing advancements in vibrational probe design, multidimensional spectroscopy, and molecular simulation are expected to enable more quantitative and predictive analyses of heterogeneous molecular environments across chemistry, materials science, and biology.",
+    "keywords": [],
+    "mesh_terms": [],
+    "pub_types": [
+      "Journal Article"
+    ]
+  },
+  "contributors": {
+    "medline": {
+      "full_names": [
+        "Mondal, Saptarsi",
+        "Jeon, Jonggu",
+        "Cho, Minhaeng",
+        "Baiz, Carlos"
+      ],
+      "short_names": [
+        "Mondal S",
+        "Jeon J",
+        "Cho M",
+        "Baiz C"
+      ],
+      "auids": [
+        "ORCID: 0000-0002-4301-7529",
+        "ORCID: 0000-0003-1618-1056",
+        "ORCID: 0000-0003-0699-8468"
+      ],
+      "affiliations": [
+        "Department of Chemistry, University of Texas at Austin, 105 E 24th St. A5300, Austin, Texas78712, United States.",
+        "Center for Molecular Spectroscopy and Dynamics, Institute for Basic Science (IBS), Seoul02841, Republic of Korea.",
+        "Department of Chemistry, Korea University, Seoul02841, Republic of Korea.",
+        "Center for Molecular Spectroscopy and Dynamics, Institute for Basic Science (IBS), Seoul02841, Republic of Korea.",
+        "Department of Chemistry, Korea University, Seoul02841, Republic of Korea.",
+        "Department of Chemistry, University of Texas at Austin, 105 E 24th St. A5300, Austin, Texas78712, United States."
+      ]
+    },
+    "xml": [
+      {
+        "full_name": "Mondal, Saptarsi",
+        "short_name": "Mondal S",
+        "identifiers": [],
+        "affiliations": [
+          "Department of Chemistry, University of Texas at Austin, 105 E 24th St. A5300, Austin, Texas78712, United States."
+        ]
+      },
+      {
+        "full_name": "Jeon, Jonggu",
+        "short_name": "Jeon J",
+        "identifiers": [
+          "0000-0002-4301-7529"
+        ],
+        "affiliations": [
+          "Center for Molecular Spectroscopy and Dynamics, Institute for Basic Science (IBS), Seoul02841, Republic of Korea.",
+          "Department of Chemistry, Korea University, Seoul02841, Republic of Korea."
+        ]
+      },
+      {
+        "full_name": "Cho, Minhaeng",
+        "short_name": "Cho M",
+        "identifiers": [
+          "0000-0003-1618-1056"
+        ],
+        "affiliations": [
+          "Center for Molecular Spectroscopy and Dynamics, Institute for Basic Science (IBS), Seoul02841, Republic of Korea.",
+          "Department of Chemistry, Korea University, Seoul02841, Republic of Korea."
+        ]
+      },
+      {
+        "full_name": "Baiz, Carlos",
+        "short_name": "Baiz C",
+        "identifiers": [
+          "0000-0003-0699-8468"
+        ],
+        "affiliations": [
+          "Department of Chemistry, University of Texas at Austin, 105 E 24th St. A5300, Austin, Texas78712, United States."
+        ]
+      }
+    ]
+  },
+  "source": {
+    "journal_title": [
+      "Chemical reviews"
+    ],
+    "journal_abbrev": [
+      "Chem Rev"
+    ],
+    "pub_date": "2026 Nov 25",
+    "pub_year": "2026",
+    "pub_types": [
+      "Journal Article"
+    ]
+  },
+  "metadata": {
+    "entrez_date": "2026/11/25 11:32",
+    "fetched_at": "2026-11-29 09:59:28"
+  },
+  "links": {
+    "cites": [],
+    "refs": [],
+    "similar": [
+      "43081980",
+      "23912807",
+      "32866390",
+      "19441810",
+      "42752885",
+      "43012486",
+      "42949061",
+      "19378969",
+      "38382566",
+      "29071445",
+      "19425543",
+      "37905968",
+      "21417263",
+      "32364385",
+      "31074985",
+      "35289625",
+      "28068771",
+      "35001626",
+      "42475469",
+      "40017032",
+      "41832764",
+      "32423219",
+      "41537637",
+      "37486881",
+      "39701978",
+      "22032305",
+      "19435307",
+      "35170620",
+      "17129137",
+      "19681584",
+      "33834783",
+      "39206833",
+      "28830147",
+      "41823654",
+      "19585982",
+      "35968816",
+      "32907936",
+      "34904892",
+      "42915830",
+      "19388671",
+      "32069416",
+      "31407910",
+      "38984794",
+      "40910446",
+      "31082232",
+      "28345879",
+      "42745940",
+      "26558297",
+      "27090068",
+      "39692738",
+      "29490138",
+      "21861584",
+      "34491037",
+      "22433178",
+      "32233477",
+      "26942177",
+      "19456096",
+      "39797783",
+      "24341684",
+      "23980543",
+      "33105991",
+      "31580076",
+      "41806882",
+      "42610615",
+      "23808481",
+      "38364823",
+      "27023758",
+      "32513742",
+      "28151677",
+      "31794222",
+      "25692942",
+      "23514085",
+      "34358222",
+      "22530969",
+      "18823116",
+      "22740596",
+      "32357764",
+      "40880224",
+      "27482947",
+      "36465835",
+      "35239358",
+      "30019716",
+      "21823631",
+      "30599134",
+      "26394274",
+      "34123140",
+      "27404015",
+      "28272396",
+      "34235915",
+      "30472835",
+      "37163574",
+      "34314221",
+      "31369235",
+      "33003749",
+      "31762978",
+      "26161933",
+      "42172058",
+      "22047251",
+      "28397911",
+      "19754112"
+    ],
+    "review": [
+      "43081980",
+      "19441810",
+      "42752885",
+      "38382566",
+      "29071445",
+      "19425543",
+      "35968816",
+      "42915830",
+      "19388671",
+      "42745940",
+      "26942177",
+      "41806882",
+      "38364823",
+      "27023758"
+    ],
+    "pmc": [],
+    "entrez": {},
+    "external": [
+      {
+        "url": "https://pubs.acs.org/chreay/article-lookup/doi/10.1021/acs.chemrev.6c00269",
+        "provider": "Silverchair Information Systems",
+        "category": "Full Text Sources",
+        "attribute": "subscription/membership/fee required",
+        "linkname": ""
+      }
+    ],
+    "text_mined": []
+  }
+}

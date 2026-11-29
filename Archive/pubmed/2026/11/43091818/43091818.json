@@ -1,0 +1,268 @@
+{
+  "identity": {
+    "pmid": "43091818",
+    "doi": "10.3390/ijms272210192",
+    "title": "Form and Function in Flux: Molecular Ensembles from Structure to Therapy."
+  },
+  "content": {
+    "abstract": "Molecular structure, revealed by crystallography, cryo-electron microscopy, imaging, and prediction, remains foundational to biology and drug design, yet function also depends on how structures flex, adapt, and interact. Proteins and RNA populate alternative conformations and binding states, while chromatin, membranes, glycans, metabolites, water, ions, and biominerals vary in composition and organization. This narrative review treats form and function as interdependent properties of molecular ensembles: structure constrains which states are accessible, whereas regulatory inputs, partners, and cellular environments determine which states are occupied, exchanged, and used. Without assuming a shared physical mechanism, we compare these systems and propose a cross-class evidence map that links each claimed state variable to its regulatory input, matched measurement, causal test, and organismal or clinical outcome. Examples from cancer, neurodegeneration, infection, and metabolic disease show how specific states become dysregulated, and why restored binding, assembly, or imaging readouts need not indicate functional recovery. Therapies are compared by primary mode of action-direct state modulation, target-abundance reduction, or genetic and RNA-level correction-with clinical successes, failures, and safety limits reported separately. The synthesis identifies where measurement methods must advance to resolve interrelated ensembles in native contexts and to determine when targeting them yields meaningful patient benefit.",
+    "keywords": [
+      "RNA structure",
+      "biomolecular organization",
+      "conformational dynamics",
+      "cross-class evidence mapping",
+      "form-function relationships",
+      "hydration and ions",
+      "intrinsically disordered proteins",
+      "molecular ensembles",
+      "regulated molecular ensembles",
+      "therapeutic translation"
+    ],
+    "mesh_terms": [
+      "Humans",
+      "*RNA/chemistry/metabolism",
+      "*Proteins/chemistry/metabolism",
+      "Animals",
+      "Models, Molecular"
+    ],
+    "pub_types": [
+      "Journal Article",
+      "Review"
+    ]
+  },
+  "contributors": {
+    "medline": {
+      "full_names": [
+        "Patarca, Roberto",
+        "Haseltine, William Alan"
+      ],
+      "short_names": [
+        "Patarca R",
+        "Haseltine WA"
+      ],
+      "auids": [
+        "ORCID: 0000-0001-5821-1749",
+        "ORCID: 0000-0003-1567-3702"
+      ],
+      "affiliations": [
+        "ACCESS Health International, 3489 Leafy Way, Miami, FL 33133, USA.",
+        "Department of Regenerative Medicine, Feinstein Institutes for Medical Research, 350 Community Drive, Manhasset, NY 11030, USA.",
+        "ACCESS Health International, 3489 Leafy Way, Miami, FL 33133, USA.",
+        "Department of Regenerative Medicine, Feinstein Institutes for Medical Research, 350 Community Drive, Manhasset, NY 11030, USA."
+      ]
+    },
+    "xml": [
+      {
+        "full_name": "Patarca, Roberto",
+        "short_name": "Patarca R",
+        "identifiers": [
+          "0000-0001-5821-1749"
+        ],
+        "affiliations": [
+          "ACCESS Health International, 3489 Leafy Way, Miami, FL 33133, USA.",
+          "Department of Regenerative Medicine, Feinstein Institutes for Medical Research, 350 Community Drive, Manhasset, NY 11030, USA."
+        ]
+      },
+      {
+        "full_name": "Haseltine, William Alan",
+        "short_name": "Haseltine WA",
+        "identifiers": [
+          "0000-0003-1567-3702"
+        ],
+        "affiliations": [
+          "ACCESS Health International, 3489 Leafy Way, Miami, FL 33133, USA.",
+          "Department of Regenerative Medicine, Feinstein Institutes for Medical Research, 350 Community Drive, Manhasset, NY 11030, USA."
+        ]
+      }
+    ]
+  },
+  "source": {
+    "journal_title": [
+      "International journal of molecular sciences"
+    ],
+    "journal_abbrev": [
+      "Int J Mol Sci"
+    ],
+    "pub_date": "2026 Nov 13",
+    "pub_year": "2026",
+    "pub_types": [
+      "Journal Article",
+      "Review"
+    ]
+  },
+  "metadata": {
+    "entrez_date": "2026/11/26 05:39",
+    "fetched_at": "2026-11-29 09:59:28"
+  },
+  "links": {
+    "cites": [],
+    "refs": [],
+    "similar": [
+      "43091818",
+      "42475469",
+      "23912807",
+      "40015370",
+      "36321557",
+      "34904892",
+      "26807783",
+      "33550810",
+      "43051021",
+      "30726003",
+      "39093570",
+      "35593869",
+      "15842167",
+      "42437078",
+      "33085409",
+      "26269925",
+      "41204761",
+      "42129207",
+      "33036834",
+      "30299652",
+      "42627689",
+      "18831774",
+      "42814674",
+      "42905560",
+      "42387899",
+      "32502383",
+      "41147497",
+      "20117254",
+      "42309023",
+      "39684679",
+      "41279659",
+      "30840442",
+      "42844466",
+      "21073878",
+      "39577782",
+      "38958015",
+      "26387099",
+      "41358641",
+      "39401473",
+      "21615079",
+      "25625937",
+      "35129612",
+      "38199037",
+      "38297118",
+      "22089251",
+      "20812144",
+      "24089737",
+      "26189090",
+      "17250999",
+      "43007784",
+      "21894962",
+      "27730522",
+      "29605935",
+      "35312477",
+      "40658102",
+      "31793290",
+      "11838236",
+      "42332380",
+      "20404210",
+      "25897952",
+      "29364151",
+      "25275445",
+      "39146886",
+      "42610615",
+      "42243951",
+      "39024941",
+      "42709370",
+      "29177466",
+      "22579883",
+      "42905168",
+      "42268730",
+      "37920394",
+      "41862973",
+      "38505224",
+      "42845545",
+      "38352360",
+      "42140027",
+      "21614208",
+      "38873396",
+      "42149955",
+      "29990433",
+      "19841628",
+      "43002903",
+      "41530089",
+      "19453123",
+      "35679397",
+      "30731089",
+      "19478996",
+      "39273672",
+      "22095648",
+      "21569575",
+      "42580397",
+      "33310020",
+      "34056803",
+      "25152957",
+      "40957196",
+      "11381529",
+      "42032379",
+      "23754493",
+      "21314091"
+    ],
+    "review": [
+      "43091818",
+      "40015370",
+      "36321557",
+      "26807783",
+      "33550810",
+      "43051021",
+      "39093570",
+      "42437078",
+      "26269925",
+      "30299652",
+      "20117254",
+      "42309023",
+      "30840442",
+      "39577782",
+      "26387099",
+      "41358641",
+      "39401473",
+      "25625937",
+      "35129612",
+      "38199037",
+      "22089251",
+      "20812144",
+      "26189090",
+      "17250999",
+      "27730522",
+      "31793290",
+      "11838236",
+      "29364151",
+      "39146886",
+      "42243951",
+      "39024941",
+      "42709370",
+      "22579883",
+      "42905168",
+      "37920394",
+      "41862973",
+      "38505224",
+      "42140027",
+      "21614208",
+      "38873396",
+      "42149955",
+      "19841628",
+      "41530089",
+      "39273672",
+      "42580397",
+      "34056803",
+      "25152957",
+      "40957196",
+      "11381529"
+    ],
+    "pmc": [
+      "13804268"
+    ],
+    "entrez": {},
+    "external": [
+      {
+        "url": "https://www.mdpi.com/resolver?pii=ijms272210192",
+        "provider": "MDPI",
+        "category": "Full Text Sources",
+        "attribute": "free resource",
+        "linkname": ""
+      }
+    ],
+    "text_mined": []
+  }
+}

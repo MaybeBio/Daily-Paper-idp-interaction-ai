@@ -1,0 +1,214 @@
+{
+  "identity": {
+    "pmid": "43077496",
+    "doi": "10.1073/pnas.2607496123",
+    "title": "Quantifying (de)mixing of disordered proteins in molecular dynamics simulations."
+  },
+  "content": {
+    "abstract": "Biomolecular condensates control the spatial and temporal organization of cellular biochemistry. Their architectures often arise from complex, multicomponent mixtures governed by weak, multivalent interactions between intrinsically disordered regions (IDRs) of proteins. However, current approaches lack generalizable metrics to determine whether IDRs will mix or segregate within condensates. Here, we present a domain decomposition method (DDM) that accurately determines phase concentrations without identifying condensate interfaces. When tested against 399 IDR simulations, the DDM recovers dense- and dilute-phase concentrations within 1% agreement of established surface-based methods. By calculating spatial variances to map three-dimensional organization, this approach successfully distinguishes homogeneous mixing from surface enrichment, core-shell architectures, and complete segregation. Applying this continuous metric to 2,068 binary mixtures of 32 distinct IDRs, we demonstrate that physicochemical similarity strongly promotes mixing. Hydrophobic IDRs mixed promiscuously across all partner chemistries, whereas charged sequences mixed in a way highly sensitive to charge complementarity, forming the most stable condensates as net charge approached zero. Compared with experimental networks, our IDR-only simulations predicted the partitioning preferences for 10 of 13 proteins, with discrepancies accurately isolating cases where colocalization strictly requires RNA or folded domains. Quantifying mixing in this way provides a robust and reproducible method for predicting IDR interactomes and understanding the composition of complex cellular condensates.",
+    "keywords": [
+      "biophysics",
+      "computational",
+      "protein"
+    ],
+    "mesh_terms": [
+      "*Molecular Dynamics Simulation",
+      "*Intrinsically Disordered Proteins/chemistry",
+      "Hydrophobic and Hydrophilic Interactions",
+      "Biomolecular Condensates/chemistry"
+    ],
+    "pub_types": [
+      "Journal Article"
+    ]
+  },
+  "contributors": {
+    "medline": {
+      "full_names": [
+        "Morton, William",
+        "Vacha, Robert"
+      ],
+      "short_names": [
+        "Morton W",
+        "Vacha R"
+      ],
+      "auids": [
+        "ORCID: 0000-0002-2584-8548",
+        "ORCID: 0000-0001-7610-658X"
+      ],
+      "affiliations": [
+        "Central European Institute of Technology, Masaryk University, Brno 625 00, Czech Republic.",
+        "Central European Institute of Technology, Masaryk University, Brno 625 00, Czech Republic.",
+        "Department of Condensed Matter Physics, Faculty of Science, National Centre for Biomolecular Research, Masaryk University, Brno 625 00, Czech Republic. ROR: https://ror.org/02j46qs45"
+      ]
+    },
+    "xml": [
+      {
+        "full_name": "Morton, William",
+        "short_name": "Morton W",
+        "identifiers": [
+          "0000-0002-2584-8548"
+        ],
+        "affiliations": [
+          "Central European Institute of Technology, Masaryk University, Brno 625 00, Czech Republic."
+        ]
+      },
+      {
+        "full_name": "Vácha, Robert",
+        "short_name": "Vácha R",
+        "identifiers": [
+          "0000-0001-7610-658X"
+        ],
+        "affiliations": [
+          "Central European Institute of Technology, Masaryk University, Brno 625 00, Czech Republic.",
+          "Department of Condensed Matter Physics, Faculty of Science, National Centre for Biomolecular Research, Masaryk University, Brno 625 00, Czech Republic."
+        ]
+      }
+    ]
+  },
+  "source": {
+    "journal_title": [
+      "Proceedings of the National Academy of Sciences of the United States of America"
+    ],
+    "journal_abbrev": [
+      "Proc Natl Acad Sci U S A"
+    ],
+    "pub_date": "2026 Dec",
+    "pub_year": "2026",
+    "pub_types": [
+      "Journal Article"
+    ]
+  },
+  "metadata": {
+    "entrez_date": "2026/11/24 17:33",
+    "fetched_at": "2026-11-29 09:59:28"
+  },
+  "links": {
+    "cites": [],
+    "refs": [],
+    "similar": [
+      "43077496",
+      "39232584",
+      "41337585",
+      "34090478",
+      "39537752",
+      "42230638",
+      "41991555",
+      "40009520",
+      "43043693",
+      "40848932",
+      "23912807",
+      "39589885",
+      "40028898",
+      "41662498",
+      "41667469",
+      "36657879",
+      "40136009",
+      "33076213",
+      "42244740",
+      "42425985",
+      "41933903",
+      "42939636",
+      "39486437",
+      "37986933",
+      "42143038",
+      "34916288",
+      "41481439",
+      "41524628",
+      "28924037",
+      "40748104",
+      "42517612",
+      "42585785",
+      "42150060",
+      "37468629",
+      "41480717",
+      "38915483",
+      "41232529",
+      "40131954",
+      "29509422",
+      "40420812",
+      "40985078",
+      "40042172",
+      "33302617",
+      "41865079",
+      "36004748",
+      "39319382",
+      "39093570",
+      "41700935",
+      "39947751",
+      "39510346",
+      "35918061",
+      "38832749",
+      "42475469",
+      "42818309",
+      "42260147",
+      "39446390",
+      "38383656",
+      "40403066",
+      "40841375",
+      "39356108",
+      "33139563",
+      "32393642",
+      "42949963",
+      "43056289",
+      "40094245",
+      "38252962",
+      "41647538",
+      "34571015",
+      "40970906",
+      "41166416",
+      "42266718",
+      "34716273",
+      "29763584",
+      "42259285",
+      "32824743",
+      "38316988",
+      "35727989",
+      "40455990",
+      "30926670",
+      "35179885",
+      "42055532",
+      "39539017",
+      "38275091",
+      "33779503",
+      "34557680",
+      "40325419",
+      "38942776",
+      "41670285",
+      "38941236",
+      "35054543",
+      "36131545",
+      "42057422",
+      "36993212",
+      "42701255",
+      "41169547",
+      "42618431",
+      "39987501",
+      "42290133",
+      "41702402",
+      "34074792"
+    ],
+    "review": [
+      "43077496",
+      "42939636",
+      "41480717",
+      "29509422",
+      "39093570",
+      "39947751",
+      "41647538",
+      "35179885",
+      "40325419"
+    ],
+    "pmc": [],
+    "entrez": {},
+    "external": [
+      {
+        "url": "https://www.pnas.org/doi/10.1073/pnas.2607496123?url_ver=Z39.88-2003&rfr_id=ori:rid:crossref.org&rfr_dat=cr_pub  0pubmed",
+        "provider": "Atypon",
+        "category": "Full Text Sources",
+        "attribute": "free resource",
+        "linkname": ""
+      }
+    ],
+    "text_mined": []
+  }
+}

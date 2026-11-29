@@ -1,0 +1,257 @@
+{
+  "identity": {
+    "pmid": "43088409",
+    "doi": "10.3390/cimb48111107",
+    "title": "Recombinant Expression of Difficult-to-Express Parasite Proteins: Strategies for Functional and Structural Characterization and Translational Applications."
+  },
+  "content": {
+    "abstract": "Recombinant proteins are used to characterize parasite enzymes, membrane proteins, antigens, and protein complexes, but some targets are difficult to recover in a soluble and functional form. Expression can be affected by codon usage, intrinsically disordered or low-complexity regions, transmembrane segments, disulfide-bond formation, post-translational processing, and multidomain organization. This review compares bacterial, yeast, insect-cell, mammalian-cell, Leishmania tarentolae, and cell-free expression systems and examines construct design, codon optimization and harmonization, fusion partners, chaperones, expression regulation, and computational tools. It distinguishes results reported for parasite proteins from recommendations based on general recombinant-protein studies. Experimentally determined Plasmodium falciparum structures illustrate the use of X-ray crystallography, solution NMR, and cryo-electron microscopy; the ribosome example is identified as a parasite-derived complex rather than a recombinant product. Molecular docking, molecular dynamics simulations, and binding-energy calculations are discussed as tools for developing and prioritizing hypotheses, not as substitutes for experimental testing. The review links target features to initial construct and host choices and identifies the protein-quality checks needed before structural or functional conclusions are drawn.",
+    "keywords": [
+      "antiparasitic drug discovery",
+      "diagnostic development",
+      "heterologous expression",
+      "parasite proteins",
+      "recombinant protein expression",
+      "vaccine development"
+    ],
+    "mesh_terms": [],
+    "pub_types": [
+      "Journal Article",
+      "Review"
+    ]
+  },
+  "contributors": {
+    "medline": {
+      "full_names": [
+        "Awote, Olasunkanmi Kayode",
+        "Onilude, Hammed Ayantola",
+        "George, Mary",
+        "Kappo, Abidemi Paul"
+      ],
+      "short_names": [
+        "Awote OK",
+        "Onilude HA",
+        "George M",
+        "Kappo AP"
+      ],
+      "auids": [
+        "ORCID: 0000-0002-0727-3998",
+        "ORCID: 0000-0003-4758-9361",
+        "ORCID: 0000-0003-2521-8957"
+      ],
+      "affiliations": [
+        "Molecular Biophysics and Structural Biology Group, Department of Biochemistry, University of Johannesburg, Auckland Park, Johannesburg 2006, Gauteng, South Africa.",
+        "Drosophila Research, Drug Discovery, and Drug Delivery Group, Department of Biochemistry, Faculty of Science, Lagos State University, Ojo PMB 0001, Lagos State, Nigeria.",
+        "Advanced Research Centre, School of Engineering, University of Glasgow, Glasgow G12 8QQ, UK.",
+        "Molecular Biophysics and Structural Biology Group, Department of Biochemistry, University of Johannesburg, Auckland Park, Johannesburg 2006, Gauteng, South Africa.",
+        "Molecular Biophysics and Structural Biology Group, Department of Biochemistry, University of Johannesburg, Auckland Park, Johannesburg 2006, Gauteng, South Africa."
+      ]
+    },
+    "xml": [
+      {
+        "full_name": "Awote, Olasunkanmi Kayode",
+        "short_name": "Awote OK",
+        "identifiers": [
+          "0000-0002-0727-3998"
+        ],
+        "affiliations": [
+          "Molecular Biophysics and Structural Biology Group, Department of Biochemistry, University of Johannesburg, Auckland Park, Johannesburg 2006, Gauteng, South Africa.",
+          "Drosophila Research, Drug Discovery, and Drug Delivery Group, Department of Biochemistry, Faculty of Science, Lagos State University, Ojo PMB 0001, Lagos State, Nigeria."
+        ]
+      },
+      {
+        "full_name": "Onilude, Hammed Ayantola",
+        "short_name": "Onilude HA",
+        "identifiers": [],
+        "affiliations": [
+          "Advanced Research Centre, School of Engineering, University of Glasgow, Glasgow G12 8QQ, UK."
+        ]
+      },
+      {
+        "full_name": "George, Mary",
+        "short_name": "George M",
+        "identifiers": [
+          "0000-0003-4758-9361"
+        ],
+        "affiliations": [
+          "Molecular Biophysics and Structural Biology Group, Department of Biochemistry, University of Johannesburg, Auckland Park, Johannesburg 2006, Gauteng, South Africa."
+        ]
+      },
+      {
+        "full_name": "Kappo, Abidemi Paul",
+        "short_name": "Kappo AP",
+        "identifiers": [
+          "0000-0003-2521-8957"
+        ],
+        "affiliations": [
+          "Molecular Biophysics and Structural Biology Group, Department of Biochemistry, University of Johannesburg, Auckland Park, Johannesburg 2006, Gauteng, South Africa."
+        ]
+      }
+    ]
+  },
+  "source": {
+    "journal_title": [
+      "Current issues in molecular biology"
+    ],
+    "journal_abbrev": [
+      "Curr Issues Mol Biol"
+    ],
+    "pub_date": "2026 Oct 23",
+    "pub_year": "2026",
+    "pub_types": [
+      "Journal Article",
+      "Review"
+    ]
+  },
+  "metadata": {
+    "entrez_date": "2026/11/26 05:38",
+    "fetched_at": "2026-11-29 09:59:28"
+  },
+  "links": {
+    "cites": [],
+    "refs": [],
+    "similar": [
+      "43088409",
+      "42475469",
+      "42939545",
+      "23912807",
+      "21203562",
+      "25889240",
+      "15565717",
+      "24043421",
+      "18478103",
+      "29618355",
+      "18365663",
+      "30299652",
+      "38747396",
+      "34180005",
+      "18500983",
+      "38509572",
+      "24428896",
+      "29869502",
+      "26130467",
+      "27515826",
+      "22160906",
+      "22830363",
+      "19779853",
+      "32534131",
+      "28830778",
+      "22872008",
+      "29940558",
+      "30471702",
+      "28202027",
+      "22160905",
+      "30081196",
+      "28981210",
+      "39536149",
+      "27865834",
+      "29119913",
+      "23190769",
+      "27165324",
+      "31344033",
+      "40759288",
+      "18268027",
+      "20099145",
+      "42696893",
+      "36576775",
+      "36528238",
+      "31363031",
+      "41064839",
+      "19494339",
+      "23943616",
+      "24211770",
+      "36321557",
+      "33001599",
+      "28283009",
+      "28153778",
+      "23607455",
+      "32696361",
+      "12933838",
+      "31461845",
+      "40577356",
+      "29269249",
+      "35881353",
+      "34201869",
+      "31430682",
+      "15601471",
+      "28646324",
+      "22737069",
+      "26042329",
+      "33023547",
+      "31594816",
+      "27923179",
+      "28315749",
+      "24525871",
+      "27286897",
+      "9927744",
+      "22117061",
+      "15683248",
+      "24423272",
+      "35881352",
+      "33256744",
+      "36382184",
+      "24123271",
+      "33906926",
+      "16339145",
+      "37084957",
+      "24093329",
+      "10711426",
+      "32164257",
+      "12052828",
+      "18828893",
+      "38755636",
+      "38268082",
+      "37806553",
+      "31283918",
+      "33480416",
+      "28569168",
+      "37671955",
+      "17875472",
+      "2204832",
+      "39150724",
+      "33253113",
+      "15598350"
+    ],
+    "review": [
+      "43088409",
+      "42939545",
+      "15565717",
+      "18365663",
+      "30299652",
+      "19779853",
+      "32534131",
+      "28830778",
+      "22160905",
+      "29119913",
+      "27165324",
+      "31344033",
+      "36528238",
+      "24211770",
+      "36321557",
+      "33001599",
+      "31461845",
+      "40577356",
+      "26042329",
+      "28315749",
+      "24525871",
+      "27286897",
+      "36382184",
+      "18828893",
+      "17875472"
+    ],
+    "pmc": [
+      "13801359"
+    ],
+    "entrez": {},
+    "external": [
+      {
+        "url": "https://www.mdpi.com/resolver?pii=cimb48111107",
+        "provider": "MDPI",
+        "category": "Full Text Sources",
+        "attribute": "free resource",
+        "linkname": ""
+      }
+    ],
+    "text_mined": []
+  }
+}

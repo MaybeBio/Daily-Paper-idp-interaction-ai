@@ -1,0 +1,314 @@
+{
+  "identity": {
+    "pmid": "43095905",
+    "doi": "10.1093/nar/gkag1242",
+    "title": "Single-molecule quantitative analysis of mechanical stability and unfolding kinetics of intermolecular G-quadruplexes."
+  },
+  "content": {
+    "abstract": "Intermolecular G-quadruplexes (Inter-G4s) are implicated in long-range nucleic acid interactions, transcriptional regulation, and phase separation, yet how RNA/DNA strand composition shapes their mechanical stability and folding behavior remains poorly understood. Heterotypic RNA-DNA (R-D) Inter-G4s are particularly difficult to resolve because ensemble measurements cannot readily distinguish them from coexisting RNA-RNA (R-R) and DNA-DNA (D-D) assemblies. We developed Inter-GDP, a single-molecule platform that tethers two G-rich strands within one DNA construct, enabling repeated Inter-G4 folding and unfolding measurements. We established the platform using CSB II and two additional G4-forming sequences derived from structurally resolved bimolecular DNA G4s. Across three sequence contexts, the mean unfolding force followed the same ordering, R-R > D-D > R-D. BG4 responses were sequence- and construct-dependent, with reduced mean unfolding forces observed for Inter-G4 constructs associated with parallel bulk CD signatures. Simulations of a D-D Inter-G4 model suggested local conformational remodeling and lower G-quartet-core hydrogen-bond counts in BG4-containing trajectories. Together, our work establishes Inter-GDP as a single-molecule method for quantitative analysis of Inter-G4 mechanical stability and protein-associated effects.",
+    "keywords": [],
+    "mesh_terms": [
+      "*G-Quadruplexes",
+      "Kinetics",
+      "*DNA/chemistry/genetics",
+      "*RNA/chemistry/genetics",
+      "*Single Molecule Imaging/methods",
+      "Nucleic Acid Conformation"
+    ],
+    "pub_types": [
+      "Journal Article"
+    ]
+  },
+  "contributors": {
+    "medline": {
+      "full_names": [
+        "Liu, Zhaoxiang",
+        "Xie, Congbao",
+        "Tian, Fujia",
+        "Wang, Dong",
+        "Ai, Wanjiang",
+        "Fang, Junkang",
+        "Wei, Dengguo",
+        "Zhang, Xinghua"
+      ],
+      "short_names": [
+        "Liu Z",
+        "Xie C",
+        "Tian F",
+        "Wang D",
+        "Ai W",
+        "Fang J",
+        "Wei D",
+        "Zhang X"
+      ],
+      "auids": [
+        "ORCID: 0009-0009-2724-5642",
+        "ORCID: 0000-0001-9923-789X",
+        "ORCID: 0000-0002-9487-191X"
+      ],
+      "affiliations": [
+        "National Key Laboratory of Agricultural Microbiology, College of Veterinary Medicine, Huazhong Agricultural University, Wuhan 430070 Hubei, China.",
+        "College of Informatics, Huazhong Agricultural University, Wuhan 430070 Hubei, China.",
+        "Hubei Hongshan Laboratory, Huazhong Agricultural University, Wuhan 430070 Hubei, China.",
+        "College of Life Sciences, Women and Children's Hospital, Renmin Hospital of Wuhan University, Wuhan University, Wuhan 430072 Hubei, China.",
+        "National Key Laboratory of Agricultural Microbiology, College of Veterinary Medicine, Huazhong Agricultural University, Wuhan 430070 Hubei, China.",
+        "Hubei Hongshan Laboratory, Huazhong Agricultural University, Wuhan 430070 Hubei, China.",
+        "National Reference Laboratory of Veterinary Drug Residues (HZAU) and MAO Key Laboratory for Detection of Veterinary Drug Residues, Huazhong Agricultural University, Wuhan 430070 Hubei, China.",
+        "College of Life Sciences, Women and Children's Hospital, Renmin Hospital of Wuhan University, Wuhan University, Wuhan 430072 Hubei, China.",
+        "College of Life Sciences, Women and Children's Hospital, Renmin Hospital of Wuhan University, Wuhan University, Wuhan 430072 Hubei, China.",
+        "National Key Laboratory of Agricultural Microbiology, College of Veterinary Medicine, Huazhong Agricultural University, Wuhan 430070 Hubei, China.",
+        "Hubei Hongshan Laboratory, Huazhong Agricultural University, Wuhan 430070 Hubei, China.",
+        "Shenzhen Institute of Nutrition and Health, Huazhong Agricultural University, Wuhan 430070 Hubei, China.",
+        "National Key Laboratory of Agricultural Microbiology, College of Veterinary Medicine, Huazhong Agricultural University, Wuhan 430070 Hubei, China.",
+        "Hubei Hongshan Laboratory, Huazhong Agricultural University, Wuhan 430070 Hubei, China.",
+        "Shenzhen Branch, Genome Analysis Laboratory of the Ministry, Huazhong Agricultural University, Wuhan 430070 Hubei, China.",
+        "National Key Laboratory of Agricultural Microbiology, College of Veterinary Medicine, Huazhong Agricultural University, Wuhan 430070 Hubei, China.",
+        "Hubei Hongshan Laboratory, Huazhong Agricultural University, Wuhan 430070 Hubei, China.",
+        "National Reference Laboratory of Veterinary Drug Residues (HZAU) and MAO Key Laboratory for Detection of Veterinary Drug Residues, Huazhong Agricultural University, Wuhan 430070 Hubei, China.",
+        "Shenzhen Institute of Nutrition and Health, Huazhong Agricultural University, Wuhan 430070 Hubei, China.",
+        "Shenzhen Branch, Genome Analysis Laboratory of the Ministry, Huazhong Agricultural University, Wuhan 430070 Hubei, China.",
+        "College of Life Sciences, Women and Children's Hospital, Renmin Hospital of Wuhan University, Wuhan University, Wuhan 430072 Hubei, China."
+      ]
+    },
+    "xml": [
+      {
+        "full_name": "Liu, Zhaoxiang",
+        "short_name": "Liu Z",
+        "identifiers": [
+          "0009-0009-2724-5642"
+        ],
+        "affiliations": [
+          "National Key Laboratory of Agricultural Microbiology, College of Veterinary Medicine, Huazhong Agricultural University, Wuhan 430070 Hubei, China.",
+          "College of Informatics, Huazhong Agricultural University, Wuhan 430070 Hubei, China.",
+          "Hubei Hongshan Laboratory, Huazhong Agricultural University, Wuhan 430070 Hubei, China.",
+          "College of Life Sciences, Women and Children's Hospital, Renmin Hospital of Wuhan University, Wuhan University, Wuhan 430072 Hubei, China."
+        ]
+      },
+      {
+        "full_name": "Xie, Congbao",
+        "short_name": "Xie C",
+        "identifiers": [],
+        "affiliations": [
+          "National Key Laboratory of Agricultural Microbiology, College of Veterinary Medicine, Huazhong Agricultural University, Wuhan 430070 Hubei, China.",
+          "Hubei Hongshan Laboratory, Huazhong Agricultural University, Wuhan 430070 Hubei, China.",
+          "National Reference Laboratory of Veterinary Drug Residues (HZAU) and MAO Key Laboratory for Detection of Veterinary Drug Residues, Huazhong Agricultural University, Wuhan 430070 Hubei, China."
+        ]
+      },
+      {
+        "full_name": "Tian, Fujia",
+        "short_name": "Tian F",
+        "identifiers": [],
+        "affiliations": [
+          "College of Life Sciences, Women and Children's Hospital, Renmin Hospital of Wuhan University, Wuhan University, Wuhan 430072 Hubei, China."
+        ]
+      },
+      {
+        "full_name": "Wang, Dong",
+        "short_name": "Wang D",
+        "identifiers": [],
+        "affiliations": [
+          "College of Life Sciences, Women and Children's Hospital, Renmin Hospital of Wuhan University, Wuhan University, Wuhan 430072 Hubei, China."
+        ]
+      },
+      {
+        "full_name": "Ai, Wanjiang",
+        "short_name": "Ai W",
+        "identifiers": [],
+        "affiliations": [
+          "National Key Laboratory of Agricultural Microbiology, College of Veterinary Medicine, Huazhong Agricultural University, Wuhan 430070 Hubei, China.",
+          "Hubei Hongshan Laboratory, Huazhong Agricultural University, Wuhan 430070 Hubei, China.",
+          "Shenzhen Institute of Nutrition and Health, Huazhong Agricultural University, Wuhan 430070 Hubei, China."
+        ]
+      },
+      {
+        "full_name": "Fang, Junkang",
+        "short_name": "Fang J",
+        "identifiers": [],
+        "affiliations": [
+          "National Key Laboratory of Agricultural Microbiology, College of Veterinary Medicine, Huazhong Agricultural University, Wuhan 430070 Hubei, China.",
+          "Hubei Hongshan Laboratory, Huazhong Agricultural University, Wuhan 430070 Hubei, China.",
+          "Shenzhen Branch, Genome Analysis Laboratory of the Ministry, Huazhong Agricultural University, Wuhan 430070 Hubei, China."
+        ]
+      },
+      {
+        "full_name": "Wei, Dengguo",
+        "short_name": "Wei D",
+        "identifiers": [
+          "0000-0001-9923-789X"
+        ],
+        "affiliations": [
+          "National Key Laboratory of Agricultural Microbiology, College of Veterinary Medicine, Huazhong Agricultural University, Wuhan 430070 Hubei, China.",
+          "Hubei Hongshan Laboratory, Huazhong Agricultural University, Wuhan 430070 Hubei, China.",
+          "National Reference Laboratory of Veterinary Drug Residues (HZAU) and MAO Key Laboratory for Detection of Veterinary Drug Residues, Huazhong Agricultural University, Wuhan 430070 Hubei, China.",
+          "Shenzhen Institute of Nutrition and Health, Huazhong Agricultural University, Wuhan 430070 Hubei, China.",
+          "Shenzhen Branch, Genome Analysis Laboratory of the Ministry, Huazhong Agricultural University, Wuhan 430070 Hubei, China."
+        ]
+      },
+      {
+        "full_name": "Zhang, Xinghua",
+        "short_name": "Zhang X",
+        "identifiers": [
+          "0000-0002-9487-191X"
+        ],
+        "affiliations": [
+          "College of Life Sciences, Women and Children's Hospital, Renmin Hospital of Wuhan University, Wuhan University, Wuhan 430072 Hubei, China."
+        ]
+      }
+    ]
+  },
+  "source": {
+    "journal_title": [
+      "Nucleic acids research"
+    ],
+    "journal_abbrev": [
+      "Nucleic Acids Res"
+    ],
+    "pub_date": "2026 Nov 23",
+    "pub_year": "2026",
+    "pub_types": [
+      "Journal Article"
+    ]
+  },
+  "metadata": {
+    "entrez_date": "2026/11/26 11:33",
+    "fetched_at": "2026-11-29 09:59:28"
+  },
+  "links": {
+    "cites": [],
+    "refs": [],
+    "similar": [
+      "43095905",
+      "34827577",
+      "32885976",
+      "30787104",
+      "28260487",
+      "39555660",
+      "29269411",
+      "40985766",
+      "39389670",
+      "36636928",
+      "41932145",
+      "36282946",
+      "42933122",
+      "39441636",
+      "42162599",
+      "28069994",
+      "33849064",
+      "33539622",
+      "31318975",
+      "41691481",
+      "43041063",
+      "12126614",
+      "38286387",
+      "35934478",
+      "34145655",
+      "40408126",
+      "36657543",
+      "36662540",
+      "32854410",
+      "18826223",
+      "31815451",
+      "37373425",
+      "36322676",
+      "20409481",
+      "35483547",
+      "40568937",
+      "39620947",
+      "41335469",
+      "24404940",
+      "41480876",
+      "41206036",
+      "7508984",
+      "29899445",
+      "23326389",
+      "28977514",
+      "34855372",
+      "41495902",
+      "41579993",
+      "26860303",
+      "32163706",
+      "34009328",
+      "32723475",
+      "39225324",
+      "41327866",
+      "33264409",
+      "39608571",
+      "32851458",
+      "34139007",
+      "30305390",
+      "38296825",
+      "35124022",
+      "39956242",
+      "32967357",
+      "26547071",
+      "35055110",
+      "38521583",
+      "29718337",
+      "27913192",
+      "38914786",
+      "38521585",
+      "25421962",
+      "42220117",
+      "23006209",
+      "42074067",
+      "22296341",
+      "36707016",
+      "38521582",
+      "30600926",
+      "39373474",
+      "27407146",
+      "36444749",
+      "41751764",
+      "23978125",
+      "42679130",
+      "31015431",
+      "15699629",
+      "27342280",
+      "37140062",
+      "28065761",
+      "24487181",
+      "34776224",
+      "36999585",
+      "20394585",
+      "32478785",
+      "39796192",
+      "38630447",
+      "42475469",
+      "32690897",
+      "35515777",
+      "12537021"
+    ],
+    "review": [
+      "43095905",
+      "34827577",
+      "36636928",
+      "41932145",
+      "43041063",
+      "35124022",
+      "38914786",
+      "36444749",
+      "41751764"
+    ],
+    "pmc": [
+      "13809889"
+    ],
+    "entrez": {},
+    "external": [
+      {
+        "url": "https://assays.cancer.gov/CPTAC-999",
+        "provider": "NCI CPTAC Assay Portal",
+        "category": "Miscellaneous",
+        "attribute": "free resource",
+        "linkname": ""
+      },
+      {
+        "url": "https://academic.oup.com/nar/article-lookup/doi/10.1093/nar/gkag1242",
+        "provider": "Silverchair Information Systems",
+        "category": "Full Text Sources",
+        "attribute": "subscription/membership/fee required",
+        "linkname": ""
+      }
+    ],
+    "text_mined": []
+  }
+}

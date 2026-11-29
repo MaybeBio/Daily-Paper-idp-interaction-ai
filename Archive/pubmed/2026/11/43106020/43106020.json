@@ -1,0 +1,324 @@
+{
+  "identity": {
+    "pmid": "43106020",
+    "doi": "10.1016/j.isci.2026.118268",
+    "title": "A flexible linker tethers the Prp40 WW domains to coordinate non-canonical intron splicing in the budding yeast."
+  },
+  "content": {
+    "abstract": "Newly transcribed introns are immediately identified by early splicing factors that recognize the intron 5' splice site (5'SS) and branch site (BS). Although yeast splice-site sequences are generally conserved,  approximately 40% of the yeast introns deviate from canonical sequences. The mechanisms underlying efficient recognition of these non-canonical introns remain incompletely understood. Here, we show that the conserved Prp40 tryptophan-tryptophan (WW) domains promote non-canonical intron splicing by enhancing stable U1 snRNP and branch site-bridging protein (BBP, encoded by MSL5) recruitment. Re-examination of a published U1 snRNP cryo-EM map using an AlphaFold-generated model suggests a conserved flexible linker connecting the WW and phenylalanine-phenylalanine (FF) domains. This linker may allow the WW domains to sample positions near the 5'SS or BS. Deleting the linker impairs splicing of introns with non-canonical splice sites. These findings suggest that Prp40 WW domains may have evolved to accommodate the greater splice-site degeneracy and splicing complexity of higher eukaryotes.",
+    "keywords": [
+      "5' splice site",
+      "U1 snRNP",
+      "WW domains",
+      "branch site",
+      "branch-site binding protein",
+      "budding yeast",
+      "non-canonical intron splice-site sequences",
+      "pre-mRNA splicing",
+      "prp40",
+      "unstructured protein region"
+    ],
+    "mesh_terms": [],
+    "pub_types": [
+      "Journal Article"
+    ]
+  },
+  "contributors": {
+    "medline": {
+      "full_names": [
+        "Tung, Luh",
+        "Yeh, Chung-Shu",
+        "Lin, Hsin-Hung",
+        "Tsai, Hsin-Yue",
+        "Chang, Shang-Lin",
+        "Larson, Amy",
+        "Wang, Hsuan-Kai",
+        "Yeh, Fu-Lung",
+        "Hsu, Chia-Ling",
+        "Kao, Cheng-Fu",
+        "Pleiss, Jeffrey A",
+        "Chang, Wei-Hau",
+        "Chang, Tien-Hsien"
+      ],
+      "short_names": [
+        "Tung L",
+        "Yeh CS",
+        "Lin HH",
+        "Tsai HY",
+        "Chang SL",
+        "Larson A",
+        "Wang HK",
+        "Yeh FL",
+        "Hsu CL",
+        "Kao CF",
+        "Pleiss JA",
+        "Chang WH",
+        "Chang TH"
+      ],
+      "auids": [],
+      "affiliations": [
+        "Genomics Research Center, Academia Sinica, Taipei, Taiwan.",
+        "Genomics Research Center, Academia Sinica, Taipei, Taiwan.",
+        "Institute of Chemistry, Academia Sinica, Taipei, Taiwan.",
+        "Institute of Molecular Medicine, National Taiwan University College of Medicine, Taipei, Taiwan.",
+        "Genomics Research Center, Academia Sinica, Taipei, Taiwan.",
+        "Department of Molecular Biology and Genetics, Cornell University, Ithaca, NY 14853, USA.",
+        "Genomics Research Center, Academia Sinica, Taipei, Taiwan.",
+        "Genome and Systems Biology Program, National Taiwan University, Taipei, Taiwan.",
+        "Institute of Chemistry, Academia Sinica, Taipei, Taiwan.",
+        "Institute of Cellular and Organismic Biology, Academia Sinica, Taipei, Taiwan.",
+        "Institute of Cellular and Organismic Biology, Academia Sinica, Taipei, Taiwan.",
+        "Department of Molecular Biology and Genetics, Cornell University, Ithaca, NY 14853, USA.",
+        "Institute of Chemistry, Academia Sinica, Taipei, Taiwan.",
+        "Genomics Research Center, Academia Sinica, Taipei, Taiwan.",
+        "Genome and Systems Biology Program, National Taiwan University, Taipei, Taiwan."
+      ]
+    },
+    "xml": [
+      {
+        "full_name": "Tung, Luh",
+        "short_name": "Tung L",
+        "identifiers": [],
+        "affiliations": [
+          "Genomics Research Center, Academia Sinica, Taipei, Taiwan."
+        ]
+      },
+      {
+        "full_name": "Yeh, Chung-Shu",
+        "short_name": "Yeh CS",
+        "identifiers": [],
+        "affiliations": [
+          "Genomics Research Center, Academia Sinica, Taipei, Taiwan."
+        ]
+      },
+      {
+        "full_name": "Lin, Hsin-Hung",
+        "short_name": "Lin HH",
+        "identifiers": [],
+        "affiliations": [
+          "Institute of Chemistry, Academia Sinica, Taipei, Taiwan."
+        ]
+      },
+      {
+        "full_name": "Tsai, Hsin-Yue",
+        "short_name": "Tsai HY",
+        "identifiers": [],
+        "affiliations": [
+          "Institute of Molecular Medicine, National Taiwan University College of Medicine, Taipei, Taiwan."
+        ]
+      },
+      {
+        "full_name": "Chang, Shang-Lin",
+        "short_name": "Chang SL",
+        "identifiers": [],
+        "affiliations": [
+          "Genomics Research Center, Academia Sinica, Taipei, Taiwan."
+        ]
+      },
+      {
+        "full_name": "Larson, Amy",
+        "short_name": "Larson A",
+        "identifiers": [],
+        "affiliations": [
+          "Department of Molecular Biology and Genetics, Cornell University, Ithaca, NY 14853, USA."
+        ]
+      },
+      {
+        "full_name": "Wang, Hsuan-Kai",
+        "short_name": "Wang HK",
+        "identifiers": [],
+        "affiliations": [
+          "Genomics Research Center, Academia Sinica, Taipei, Taiwan.",
+          "Genome and Systems Biology Program, National Taiwan University, Taipei, Taiwan."
+        ]
+      },
+      {
+        "full_name": "Yeh, Fu-Lung",
+        "short_name": "Yeh FL",
+        "identifiers": [],
+        "affiliations": [
+          "Institute of Chemistry, Academia Sinica, Taipei, Taiwan."
+        ]
+      },
+      {
+        "full_name": "Hsu, Chia-Ling",
+        "short_name": "Hsu CL",
+        "identifiers": [],
+        "affiliations": [
+          "Institute of Cellular and Organismic Biology, Academia Sinica, Taipei, Taiwan."
+        ]
+      },
+      {
+        "full_name": "Kao, Cheng-Fu",
+        "short_name": "Kao CF",
+        "identifiers": [],
+        "affiliations": [
+          "Institute of Cellular and Organismic Biology, Academia Sinica, Taipei, Taiwan."
+        ]
+      },
+      {
+        "full_name": "Pleiss, Jeffrey A",
+        "short_name": "Pleiss JA",
+        "identifiers": [],
+        "affiliations": [
+          "Department of Molecular Biology and Genetics, Cornell University, Ithaca, NY 14853, USA."
+        ]
+      },
+      {
+        "full_name": "Chang, Wei-Hau",
+        "short_name": "Chang WH",
+        "identifiers": [],
+        "affiliations": [
+          "Institute of Chemistry, Academia Sinica, Taipei, Taiwan."
+        ]
+      },
+      {
+        "full_name": "Chang, Tien-Hsien",
+        "short_name": "Chang TH",
+        "identifiers": [],
+        "affiliations": [
+          "Genomics Research Center, Academia Sinica, Taipei, Taiwan.",
+          "Genome and Systems Biology Program, National Taiwan University, Taipei, Taiwan."
+        ]
+      }
+    ]
+  },
+  "source": {
+    "journal_title": [
+      "iScience"
+    ],
+    "journal_abbrev": [
+      "iScience"
+    ],
+    "pub_date": "2026 Dec 22",
+    "pub_year": "2026",
+    "pub_types": [
+      "Journal Article"
+    ]
+  },
+  "metadata": {
+    "entrez_date": "2026/11/28 11:33",
+    "fetched_at": "2026-11-29 09:59:28"
+  },
+  "links": {
+    "cites": [],
+    "refs": [],
+    "similar": [
+      "43106020",
+      "12460579",
+      "22020974",
+      "32693676",
+      "31042550",
+      "28392442",
+      "35866748",
+      "29236736",
+      "38719745",
+      "38659798",
+      "39086841",
+      "10397335",
+      "38426935",
+      "15989965",
+      "39389991",
+      "30810475",
+      "11046128",
+      "37137667",
+      "38688558",
+      "10072385",
+      "11877437",
+      "16253993",
+      "8682298",
+      "19014439",
+      "23754852",
+      "35947702",
+      "10444596",
+      "8649413",
+      "23348838",
+      "39979239",
+      "11233976",
+      "21609956",
+      "38168357",
+      "25605964",
+      "39187383",
+      "23462954",
+      "19357165",
+      "18032728",
+      "10197985",
+      "30174293",
+      "9358179",
+      "23255807",
+      "9710626",
+      "10938105",
+      "27473169",
+      "31213135",
+      "39809272",
+      "10500099",
+      "18347052",
+      "8608445",
+      "18272582",
+      "40065603",
+      "22588721",
+      "26494226",
+      "31131953",
+      "22064476",
+      "26965270",
+      "29995849",
+      "9111348",
+      "25587180",
+      "37506698",
+      "31794245",
+      "1322855",
+      "27543438",
+      "32085510",
+      "8595884",
+      "28981879",
+      "1825346",
+      "40550515",
+      "30926533",
+      "42268682",
+      "1332064",
+      "30767021",
+      "9724750",
+      "31447096",
+      "20347424",
+      "34161584",
+      "40909591",
+      "17576681",
+      "27907902",
+      "30355602",
+      "12773561",
+      "9740126",
+      "3681967",
+      "21208980",
+      "11565743",
+      "7493327",
+      "10024169",
+      "12101238",
+      "41167814",
+      "15131126",
+      "17442445",
+      "29684050",
+      "34570750",
+      "11572975",
+      "22028668",
+      "34349264",
+      "28984182",
+      "30975767",
+      "38352541"
+    ],
+    "review": [
+      "43106020",
+      "31042550",
+      "35866748",
+      "10397335",
+      "23348838",
+      "39187383",
+      "26494226",
+      "31131953",
+      "31794245"
+    ],
+    "pmc": [],
+    "entrez": {},
+    "external": [],
+    "text_mined": []
+  }
+}
