@@ -1,0 +1,219 @@
+{
+  "identity": {
+    "pmid": "43137171",
+    "doi": "10.1002/alz71965_002854",
+    "title": "Abstract Supplement: Basic Science and Pathogenesis."
+  },
+  "content": {
+    "abstract": "BACKGROUND: Liquid-liquid phase separation (LLPS) has emerged as an organizing principle in cell biology, a phenomenon where a particular composition of molecules forms biocondensates associated with processes such as transcriptional control, stress responses, and cytoskeletal organization. Among amyloidogenic proteins associated with LLPS (e.g. tau, TDP-43, alpha-synuclein, hIAPP, and FUS), amyloid-beta (Abeta) has recently been shown to undergo LLPS. In particular, the 42-residue variant (Abeta42) can form dynamic condensates on lipid surfaces and cellular membranes, providing a potential microenvironment that concentrates monomers, accelerates nucleation through liquid-to-solid transition of biocondensates, and may precede fibril formation. In the central nervous system, ApoE4 has been reported to increase Abeta fibrillation and deposition. Recent studies further indicate that Abeta42 can phase-separate at lipid interfaces, raising the possibility that ApoE-containing lipoprotein surfaces may modulate LLPS behavior. However, whether ApoE3 or ApoE4 isoforms participate in condensates or influence Abeta42 phase separation remains unknown. Here, we explore whether ApoE isoforms modulate the formation, stability, and molecular organization of Abeta42 condensates, with emphasis on lipid composition, isoform-specific interfaces, and the potential for co-condensation. METHODS: We combine exploratory computational and experimental strategies to interrogate ApoE-Abeta42 condensate formation. Multiscale molecular dynamics simulations (coarse-grained, all-atom, and metadynamics) are used to probe complex formation under high local concentrations and variable lipid compositions. RESULTS: Preliminary simulations reveal two preferential ApoE-Abeta42 interfaces involving the C-terminal and hinge regions of ApoE, with ApoE4 displaying stronger electrostatic complementarity to the Abeta42 C-terminus. These features may modulate multivalency and local enrichment, favoring LLPS. CONCLUSION: This work provides an initial mechanistic framework for how ApoE isoforms may influence Abeta42 LLPS at membrane surfaces. By linking isoform-specific protein-protein and protein-lipid interactions to condensate behavior, we aim to identify early molecular events that precede fibrillation and may contribute to ApoE4-associated vulnerability in AD.",
+    "keywords": [],
+    "mesh_terms": [],
+    "pub_types": [
+      "Journal Article"
+    ]
+  },
+  "contributors": {
+    "medline": {
+      "full_names": [
+        "de Araujo, Mateus Veiga",
+        "Lourenco, Mychael Vinicius",
+        "Torres, Pedro Henrique Monteiro"
+      ],
+      "short_names": [
+        "de Araujo MV",
+        "Lourenco MV",
+        "Torres PHM"
+      ],
+      "auids": [],
+      "affiliations": [
+        "Institute of Biophysics Carlos Chagas Filho, Federal University of Rio de Janeiro (UFRJ), Rio de Janeiro, Brazil.",
+        "Institute of Biophysics Carlos Chagas Filho (IBCCF), Federal University of Rio de Janeiro (UFRJ), Rio de Janeiro, Brazil.",
+        "Institute of Biophysics Carlos Chagas Filho (IBCCF), Federal University of Rio de Janeiro (UFRJ), Rio de Janeiro, Brazil.",
+        "Institute of Biophysics Carlos Chagas Filho (IBCCF), Federal University of Rio de Janeiro (UFRJ), Rio de Janeiro, Brazil."
+      ]
+    },
+    "xml": [
+      {
+        "full_name": "de Araújo, Mateus Veiga",
+        "short_name": "de Araújo MV",
+        "identifiers": [],
+        "affiliations": [
+          "Institute of Biophysics Carlos Chagas Filho, Federal University of Rio de Janeiro (UFRJ), Rio de Janeiro, Brazil."
+        ]
+      },
+      {
+        "full_name": "Lourenco, Mychael Vinicius",
+        "short_name": "Lourenco MV",
+        "identifiers": [],
+        "affiliations": [
+          "Institute of Biophysics Carlos Chagas Filho (IBCCF), Federal University of Rio de Janeiro (UFRJ), Rio de Janeiro, Brazil."
+        ]
+      },
+      {
+        "full_name": "Torres, Pedro Henrique Monteiro",
+        "short_name": "Torres PHM",
+        "identifiers": [],
+        "affiliations": [
+          "Institute of Biophysics Carlos Chagas Filho (IBCCF), Federal University of Rio de Janeiro (UFRJ), Rio de Janeiro, Brazil.",
+          "Institute of Biophysics Carlos Chagas Filho (IBCCF), Federal University of Rio de Janeiro (UFRJ), Rio de Janeiro, Brazil."
+        ]
+      }
+    ]
+  },
+  "source": {
+    "journal_title": [
+      "Alzheimer's & dementia : the journal of the Alzheimer's Association"
+    ],
+    "journal_abbrev": [
+      "Alzheimers Dement"
+    ],
+    "pub_date": "2026 Dec",
+    "pub_year": "2026",
+    "pub_types": [
+      "Journal Article"
+    ]
+  },
+  "metadata": {
+    "entrez_date": "2026/12/04 11:32",
+    "fetched_at": "2026-12-06 10:03:13"
+  },
+  "links": {
+    "cites": [],
+    "refs": [],
+    "similar": [
+      "43137171",
+      "42475469",
+      "9265639",
+      "43136594",
+      "42913489",
+      "23912807",
+      "41804277",
+      "40962157",
+      "23293020",
+      "40307479",
+      "41857035",
+      "30340601",
+      "25482438",
+      "41673459",
+      "36471564",
+      "36638682",
+      "12214069",
+      "36841957",
+      "41785961",
+      "41457474",
+      "10816430",
+      "37230179",
+      "41307542",
+      "25217640",
+      "39148776",
+      "40658845",
+      "39394110",
+      "40616404",
+      "17504523",
+      "28750690",
+      "42589422",
+      "40167418",
+      "29743204",
+      "30367942",
+      "35943083",
+      "37805139",
+      "39043267",
+      "41001641",
+      "12607822",
+      "43088403",
+      "24368046",
+      "40149872",
+      "41524628",
+      "27151330",
+      "37238596",
+      "40291420",
+      "39334477",
+      "40098319",
+      "36321557",
+      "23060451",
+      "42857485",
+      "15365176",
+      "41433062",
+      "39116032",
+      "41535729",
+      "42922065",
+      "39342654",
+      "43136701",
+      "42790799",
+      "40516596",
+      "41169547",
+      "39950286",
+      "35041853",
+      "43136934",
+      "42444402",
+      "39421885",
+      "43137336",
+      "41185093",
+      "29511089",
+      "40721018",
+      "9003062",
+      "34293345",
+      "42383738",
+      "42442913",
+      "41807382",
+      "36970894",
+      "42418847",
+      "28435985",
+      "34431665",
+      "32036033",
+      "39612640",
+      "43136995",
+      "41692248",
+      "20140182",
+      "43031504",
+      "34209175",
+      "42106138",
+      "40715768",
+      "30032423",
+      "41206815",
+      "41022324",
+      "36993212",
+      "42675502",
+      "24368217",
+      "25015123",
+      "38526948",
+      "19033669",
+      "43136781",
+      "12015813",
+      "25871773"
+    ],
+    "review": [
+      "43137171",
+      "42913489",
+      "37230179",
+      "41307542",
+      "40616404",
+      "42589422",
+      "39043267",
+      "12607822",
+      "43088403",
+      "24368046",
+      "36321557",
+      "42857485",
+      "42922065",
+      "42790799",
+      "39950286",
+      "42444402",
+      "34293345",
+      "42442913",
+      "42418847",
+      "32036033",
+      "39612640",
+      "41692248",
+      "43031504",
+      "30032423",
+      "41206815"
+    ],
+    "pmc": [
+      "13837515"
+    ],
+    "entrez": {},
+    "external": [],
+    "text_mined": []
+  }
+}

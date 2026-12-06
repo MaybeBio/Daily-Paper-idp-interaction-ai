@@ -1,0 +1,337 @@
+{
+  "identity": {
+    "pmid": "43113784",
+    "doi": "10.1038/s41589-026-02354-3",
+    "title": "High-throughput affinity measurements of activation domain-coactivator interactions."
+  },
+  "content": {
+    "abstract": "Activation domains often fall within disordered regions of transcription factors and recruit coactivators that initiate transcription, yet how these regions recognize coactivators and tune gene activation strength remains largely unknown. Here we deploy a high-throughput microfluidic platform to assay >1,500 direct interactions between disordered activation domain (AD)-coactivator pairs and identify 336 detectable direct interactions, >100 of which have not been previously reported. While many ADs share similar molecular properties (for example, enrichment of negative and hydrophobic residues), we find that coactivators bind specific subsets of ADs through distinct mechanisms (for example, helices displaying hydrophobic residues or transient contacts with intrinsically disordered regions). The metazoan-specific coactivator p300 directly binds over 100 ADs through multivalent interactions with affinities that can correlate with cellular activation strengths, providing insight into its widespread genomic recruitment and influence on gene activation in human cells. STAMPPPING measures protein binding affinities across more than 1,500 activation domain-coactivator pairs. The results show that p300 binds more than 100 activation domains, with binding affinity linked to activation strength. Two p300 recognition modes are depicted: helix-driven binding through one dominant interface, and helix plus intrinsically disordered region-driven binding through multiple contacts.",
+    "keywords": [],
+    "mesh_terms": [],
+    "pub_types": [
+      "Journal Article"
+    ]
+  },
+  "contributors": {
+    "medline": {
+      "full_names": [
+        "DelRosso, Nicole",
+        "Suzuki, Peter H",
+        "Griffith, Daniel",
+        "Lotthammer, Jeffrey M",
+        "Novak, Borna",
+        "Kocalar, Selin",
+        "Sheth, Maya U",
+        "Brixi, Lillian",
+        "Holehouse, Alex S",
+        "Bintu, Lacramioara",
+        "Fordyce, Polly M"
+      ],
+      "short_names": [
+        "DelRosso N",
+        "Suzuki PH",
+        "Griffith D",
+        "Lotthammer JM",
+        "Novak B",
+        "Kocalar S",
+        "Sheth MU",
+        "Brixi L",
+        "Holehouse AS",
+        "Bintu L",
+        "Fordyce PM"
+      ],
+      "auids": [
+        "ORCID: 0000-0002-6108-0273",
+        "ORCID: 0000-0003-1466-8899",
+        "ORCID: 0000-0002-4155-5729",
+        "ORCID: 0000-0001-5443-6633",
+        "ORCID: 0000-0002-9505-0638"
+      ],
+      "affiliations": [
+        "Biophysics Program, Stanford University, Stanford, CA, USA.",
+        "Department of Bioengineering, Stanford University, Stanford, CA, USA.",
+        "Department of Biochemistry & Molecular Biophysics, Washington University School of Medicine, St. Louis, MI, USA.",
+        "Center for Biomolecular Condensates, Washington University in St. Louis, St. Louis, MI, USA.",
+        "Department of Biochemistry & Molecular Biophysics, Washington University School of Medicine, St. Louis, MI, USA.",
+        "Center for Biomolecular Condensates, Washington University in St. Louis, St. Louis, MI, USA.",
+        "Department of Biochemistry & Molecular Biophysics, Washington University School of Medicine, St. Louis, MI, USA.",
+        "Center for Biomolecular Condensates, Washington University in St. Louis, St. Louis, MI, USA.",
+        "Medical Scientist Training Program, Washington University School of Medicine, St. Louis, MI, USA.",
+        "Department of Bioengineering, Stanford University, Stanford, CA, USA.",
+        "Department of Bioengineering, Stanford University, Stanford, CA, USA.",
+        "Department of Genetics, Stanford University, Stanford, CA, USA.",
+        "Department of Biochemistry & Molecular Biophysics, Washington University School of Medicine, St. Louis, MI, USA.",
+        "Center for Biomolecular Condensates, Washington University in St. Louis, St. Louis, MI, USA.",
+        "Biophysics Program, Stanford University, Stanford, CA, USA. lbintu@stanford.edu.",
+        "Department of Bioengineering, Stanford University, Stanford, CA, USA. lbintu@stanford.edu.",
+        "Biophysics Program, Stanford University, Stanford, CA, USA. pfordyce@stanford.edu.",
+        "Department of Bioengineering, Stanford University, Stanford, CA, USA. pfordyce@stanford.edu.",
+        "Department of Genetics, Stanford University, Stanford, CA, USA. pfordyce@stanford.edu.",
+        "Sarafan ChEM-H Institute, Stanford University, Stanford, CA, USA. pfordyce@stanford.edu.",
+        "Chan Zuckerberg Biohub, San Francisco, CA, USA. pfordyce@stanford.edu."
+      ]
+    },
+    "xml": [
+      {
+        "full_name": "DelRosso, Nicole",
+        "short_name": "DelRosso N",
+        "identifiers": [],
+        "affiliations": [
+          "Biophysics Program, Stanford University, Stanford, CA, USA."
+        ]
+      },
+      {
+        "full_name": "Suzuki, Peter H",
+        "short_name": "Suzuki PH",
+        "identifiers": [
+          "0000-0002-6108-0273"
+        ],
+        "affiliations": [
+          "Department of Bioengineering, Stanford University, Stanford, CA, USA."
+        ]
+      },
+      {
+        "full_name": "Griffith, Daniel",
+        "short_name": "Griffith D",
+        "identifiers": [],
+        "affiliations": [
+          "Department of Biochemistry & Molecular Biophysics, Washington University School of Medicine, St. Louis, MI, USA.",
+          "Center for Biomolecular Condensates, Washington University in St. Louis, St. Louis, MI, USA."
+        ]
+      },
+      {
+        "full_name": "Lotthammer, Jeffrey M",
+        "short_name": "Lotthammer JM",
+        "identifiers": [],
+        "affiliations": [
+          "Department of Biochemistry & Molecular Biophysics, Washington University School of Medicine, St. Louis, MI, USA.",
+          "Center for Biomolecular Condensates, Washington University in St. Louis, St. Louis, MI, USA."
+        ]
+      },
+      {
+        "full_name": "Novak, Borna",
+        "short_name": "Novak B",
+        "identifiers": [],
+        "affiliations": [
+          "Department of Biochemistry & Molecular Biophysics, Washington University School of Medicine, St. Louis, MI, USA.",
+          "Center for Biomolecular Condensates, Washington University in St. Louis, St. Louis, MI, USA.",
+          "Medical Scientist Training Program, Washington University School of Medicine, St. Louis, MI, USA."
+        ]
+      },
+      {
+        "full_name": "Kocalar, Selin",
+        "short_name": "Kocalar S",
+        "identifiers": [],
+        "affiliations": [
+          "Department of Bioengineering, Stanford University, Stanford, CA, USA."
+        ]
+      },
+      {
+        "full_name": "Sheth, Maya U",
+        "short_name": "Sheth MU",
+        "identifiers": [
+          "0000-0003-1466-8899"
+        ],
+        "affiliations": [
+          "Department of Bioengineering, Stanford University, Stanford, CA, USA."
+        ]
+      },
+      {
+        "full_name": "Brixi, Lillian",
+        "short_name": "Brixi L",
+        "identifiers": [],
+        "affiliations": [
+          "Department of Genetics, Stanford University, Stanford, CA, USA."
+        ]
+      },
+      {
+        "full_name": "Holehouse, Alex S",
+        "short_name": "Holehouse AS",
+        "identifiers": [
+          "0000-0002-4155-5729"
+        ],
+        "affiliations": [
+          "Department of Biochemistry & Molecular Biophysics, Washington University School of Medicine, St. Louis, MI, USA.",
+          "Center for Biomolecular Condensates, Washington University in St. Louis, St. Louis, MI, USA."
+        ]
+      },
+      {
+        "full_name": "Bintu, Lacramioara",
+        "short_name": "Bintu L",
+        "identifiers": [
+          "0000-0001-5443-6633"
+        ],
+        "affiliations": [
+          "Biophysics Program, Stanford University, Stanford, CA, USA. lbintu@stanford.edu.",
+          "Department of Bioengineering, Stanford University, Stanford, CA, USA. lbintu@stanford.edu."
+        ]
+      },
+      {
+        "full_name": "Fordyce, Polly M",
+        "short_name": "Fordyce PM",
+        "identifiers": [
+          "0000-0002-9505-0638"
+        ],
+        "affiliations": [
+          "Biophysics Program, Stanford University, Stanford, CA, USA. pfordyce@stanford.edu.",
+          "Department of Bioengineering, Stanford University, Stanford, CA, USA. pfordyce@stanford.edu.",
+          "Department of Genetics, Stanford University, Stanford, CA, USA. pfordyce@stanford.edu.",
+          "Sarafan ChEM-H Institute, Stanford University, Stanford, CA, USA. pfordyce@stanford.edu.",
+          "Chan Zuckerberg Biohub, San Francisco, CA, USA. pfordyce@stanford.edu."
+        ]
+      }
+    ]
+  },
+  "source": {
+    "journal_title": [
+      "Nature chemical biology"
+    ],
+    "journal_abbrev": [
+      "Nat Chem Biol"
+    ],
+    "pub_date": "2026 Nov 30",
+    "pub_year": "2026",
+    "pub_types": [
+      "Journal Article"
+    ]
+  },
+  "metadata": {
+    "entrez_date": "2026/12/01 05:32",
+    "fetched_at": "2026-12-06 10:03:13"
+  },
+  "links": {
+    "cites": [],
+    "refs": [],
+    "similar": [
+      "43113784",
+      "39229005",
+      "42995993",
+      "33904398",
+      "41511382",
+      "25122681",
+      "42475469",
+      "10454563",
+      "14594809",
+      "32825095",
+      "23912807",
+      "29562181",
+      "29507182",
+      "35012986",
+      "15350211",
+      "35120642",
+      "14690606",
+      "26976603",
+      "23132854",
+      "42332380",
+      "22474372",
+      "10966808",
+      "30232260",
+      "20961098",
+      "40371733",
+      "12943698",
+      "16293776",
+      "23307074",
+      "12437352",
+      "39020176",
+      "37971402",
+      "10744749",
+      "9001254",
+      "42607673",
+      "24705139",
+      "19821614",
+      "38600130",
+      "12217688",
+      "39187372",
+      "32416068",
+      "9379138",
+      "11463834",
+      "10817756",
+      "16645037",
+      "33077600",
+      "16931570",
+      "32098872",
+      "9558319",
+      "9710589",
+      "12205094",
+      "28844863",
+      "26851278",
+      "14766010",
+      "35934050",
+      "41648556",
+      "36322456",
+      "38056064",
+      "11113179",
+      "11959977",
+      "11838236",
+      "21497608",
+      "33773141",
+      "12368347",
+      "19214187",
+      "12082103",
+      "37647499",
+      "33030907",
+      "11050077",
+      "33454008",
+      "32912021",
+      "12714702",
+      "16840538",
+      "43134482",
+      "12549909",
+      "27699893",
+      "35537448",
+      "12024042",
+      "39538178",
+      "10747867",
+      "14757047",
+      "39150085",
+      "31391291",
+      "39484498",
+      "27175900",
+      "25627682",
+      "40841914",
+      "11912212",
+      "17218308",
+      "10567538",
+      "30514761",
+      "12147236",
+      "11010967",
+      "41015114",
+      "37292840",
+      "15654739",
+      "38159566",
+      "36321557",
+      "12009019",
+      "12790809",
+      "22399320"
+    ],
+    "review": [
+      "43113784",
+      "12943698",
+      "23307074",
+      "9379138",
+      "26851278",
+      "38056064",
+      "11838236",
+      "36321557"
+    ],
+    "pmc": [],
+    "entrez": {},
+    "external": [
+      {
+        "url": "https://doi.org/10.1038/s41589-026-02354-3",
+        "provider": "Nature Publishing Group",
+        "category": "Full Text Sources",
+        "attribute": "subscription/membership/fee required",
+        "linkname": ""
+      },
+      {
+        "url": "https://assays.cancer.gov/CPTAC-1240",
+        "provider": "NCI CPTAC Assay Portal",
+        "category": "Miscellaneous",
+        "attribute": "free resource",
+        "linkname": ""
+      }
+    ],
+    "text_mined": []
+  }
+}

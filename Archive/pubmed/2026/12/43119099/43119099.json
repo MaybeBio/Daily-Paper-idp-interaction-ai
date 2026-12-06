@@ -1,0 +1,237 @@
+{
+  "identity": {
+    "pmid": "43119099",
+    "doi": "10.1016/j.jsb.2026.108393",
+    "title": "INTEGRATOR: structural elucidation of the INO80 chromatin remodeler via experimentally guided molecular simulations."
+  },
+  "content": {
+    "abstract": "The INO80 chromatin remodeling complex plays a central role in DNA repair, transcription, and replication. Yet, a comprehensive understanding of its structural organization remains incomplete because several subunits are dynamic and are shared with related remodeling complexes. Here, we present an XL-MS-informed computational modeling workflow for the Saccharomyces cerevisiae INO80 complex that integrates available structural information, AlphaFold-based subunit models, molecular docking, and coarse-grained AWSEM molecular dynamics (MD) refinement. Our results reveal the spatial and dynamic organization of key modules, ARP8, ARP5, NHP10, and RVB1/2, within the complex. The resulting structural model agrees with crosslinking constraints used during model construction and highlights the architecture of the previously uncharacterized NHP10 module. This module, including the C-terminal region of the Ino80 scaffolding protein, has remained elusive due to its intrinsic flexibility and lack of high-resolution structural data. To facilitate this integrative modeling, we also present INTEGRATOR (INTEGRAtive TempOral and stRuctural Analysis of protein modules), a workflow package for generating experimentally informed structural hypotheses for large, flexible protein assemblies. The resulting models provide a framework for further structural and functional investigation. Our findings demonstrate that integrative modeling can predict the role of highly disordered protein complexes, such as the NPH10 module, in recruiting other dynamic modules into large protein assemblies, and offer a generalizable framework for predicting the architecture of other complex and heterogeneous molecular machines, a prerequisite for understanding the associated diseases.",
+    "keywords": [
+      "Chromatin remodelers",
+      "INO80 complex",
+      "Integrated modeling",
+      "Modularity"
+    ],
+    "mesh_terms": [],
+    "pub_types": [
+      "Journal Article"
+    ]
+  },
+  "contributors": {
+    "medline": {
+      "full_names": [
+        "Nde, Jules",
+        "Panapitiya, Gihan",
+        "Cheung, Margaret S",
+        "Maupin, C Mark",
+        "Sardiu, Mihaela E"
+      ],
+      "short_names": [
+        "Nde J",
+        "Panapitiya G",
+        "Cheung MS",
+        "Maupin CM",
+        "Sardiu ME"
+      ],
+      "auids": [],
+      "affiliations": [
+        "Department of Physics, University of Washington, Seattle, WA 98195, USA.",
+        "Applied Materials & Manufacturing Group, Pacific Northwest National Laboratory, Richland, WA 99354, USA.",
+        "Department of Physics, University of Washington, Seattle, WA 98195, USA; Environmental Molecular Sciences Laboratory, Pacific Northwest National Laboratory, Richland, WA 99352, USA.",
+        "Chemical and Biological Signatures Group, Pacific Northwest National Laboratory, Richland, WA 99352, USA. Electronic address: mark.maupin@pnnl.gov.",
+        "Department of Biostatistics and Data Science, University of Kansas Medical Center, Kansas City, KS 66103, USA. Electronic address: msardiu@kumc.edu."
+      ]
+    },
+    "xml": [
+      {
+        "full_name": "Nde, Jules",
+        "short_name": "Nde J",
+        "identifiers": [],
+        "affiliations": [
+          "Department of Physics, University of Washington, Seattle, WA 98195, USA."
+        ]
+      },
+      {
+        "full_name": "Panapitiya, Gihan",
+        "short_name": "Panapitiya G",
+        "identifiers": [],
+        "affiliations": [
+          "Applied Materials & Manufacturing Group, Pacific Northwest National Laboratory, Richland, WA 99354, USA."
+        ]
+      },
+      {
+        "full_name": "Cheung, Margaret S",
+        "short_name": "Cheung MS",
+        "identifiers": [],
+        "affiliations": [
+          "Department of Physics, University of Washington, Seattle, WA 98195, USA; Environmental Molecular Sciences Laboratory, Pacific Northwest National Laboratory, Richland, WA 99352, USA."
+        ]
+      },
+      {
+        "full_name": "Maupin, C Mark",
+        "short_name": "Maupin CM",
+        "identifiers": [],
+        "affiliations": [
+          "Chemical and Biological Signatures Group, Pacific Northwest National Laboratory, Richland, WA 99352, USA. Electronic address: mark.maupin@pnnl.gov."
+        ]
+      },
+      {
+        "full_name": "Sardiu, Mihaela E",
+        "short_name": "Sardiu ME",
+        "identifiers": [],
+        "affiliations": [
+          "Department of Biostatistics and Data Science, University of Kansas Medical Center, Kansas City, KS 66103, USA. Electronic address: msardiu@kumc.edu."
+        ]
+      }
+    ]
+  },
+  "source": {
+    "journal_title": [
+      "Journal of structural biology"
+    ],
+    "journal_abbrev": [
+      "J Struct Biol"
+    ],
+    "pub_date": "2026 Dec 1",
+    "pub_year": "2026",
+    "pub_types": [
+      "Journal Article"
+    ]
+  },
+  "metadata": {
+    "entrez_date": "2026/12/01 23:32",
+    "fetched_at": "2026-12-06 10:03:13"
+  },
+  "links": {
+    "cites": [],
+    "refs": [],
+    "similar": [
+      "43119099",
+      "24034245",
+      "42475469",
+      "26306040",
+      "40228603",
+      "42918116",
+      "21303910",
+      "42952470",
+      "41720950",
+      "12887900",
+      "20971067",
+      "30388237",
+      "28270832",
+      "18406137",
+      "30120252",
+      "23912807",
+      "15607975",
+      "30177756",
+      "39676660",
+      "38766108",
+      "29462149",
+      "15607974",
+      "40987384",
+      "29643509",
+      "35679397",
+      "20855601",
+      "34437813",
+      "25964121",
+      "38154715",
+      "41928988",
+      "29323271",
+      "28591576",
+      "20674516",
+      "26755556",
+      "29643506",
+      "37696438",
+      "32251664",
+      "42811034",
+      "41507775",
+      "25299602",
+      "29452642",
+      "34050142",
+      "36490333",
+      "25088669",
+      "17562861",
+      "37039545",
+      "41890122",
+      "25407439",
+      "42377898",
+      "42691127",
+      "40764940",
+      "42239227",
+      "17762868",
+      "40791469",
+      "24297934",
+      "16230350",
+      "31533258",
+      "27257055",
+      "37384673",
+      "31632986",
+      "42899678",
+      "39853180",
+      "30240202",
+      "30606611",
+      "19062292",
+      "17316710",
+      "35006254",
+      "22977180",
+      "35891793",
+      "29432129",
+      "41904138",
+      "33053319",
+      "31838293",
+      "37445863",
+      "42765816",
+      "40674492",
+      "23213201",
+      "32771531",
+      "28847827",
+      "35713098",
+      "37961512",
+      "36040254",
+      "35679401",
+      "18314965",
+      "29395785",
+      "25713136",
+      "35597239",
+      "35093437",
+      "39235627",
+      "42680104",
+      "33658435",
+      "39944881",
+      "23207916",
+      "28025392",
+      "42657169",
+      "34050140",
+      "28514650",
+      "41290000",
+      "34270751",
+      "37384669"
+    ],
+    "review": [
+      "43119099",
+      "42952470",
+      "34437813",
+      "32251664",
+      "25088669",
+      "31533258",
+      "19062292",
+      "17316710",
+      "31838293",
+      "32771531",
+      "28847827",
+      "35093437"
+    ],
+    "pmc": [],
+    "entrez": {},
+    "external": [
+      {
+        "url": "https://linkinghub.elsevier.com/retrieve/pii/S1047-8477(26)00109-7",
+        "provider": "Elsevier Science",
+        "category": "Full Text Sources",
+        "attribute": "subscription/membership/fee required",
+        "linkname": ""
+      }
+    ],
+    "text_mined": []
+  }
+}

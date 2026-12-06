@@ -1,0 +1,238 @@
+{
+  "identity": {
+    "pmid": "43111866",
+    "doi": "10.1063/5.0358913",
+    "title": "Beyond equilibrium ensembles: Time rescaling in coarse-grained simulations across single-molecule and condensate regimes."
+  },
+  "content": {
+    "abstract": "Coarse-grained simulations provide a powerful route for modeling biomolecular condensates over length and time scales that are difficult to access with atomistic molecular dynamics. Coarse-grained models reproduce many aspects of equilibrium phase behavior, but it remains unclear to what extent they can reproduce the relative timescales of molecular dynamics. Here, we examine this question for complex coacervates with markedly different dynamics, formed by the intrinsically disordered anionic protein prothymosin alpha with four cationic partners: linker histone H1, protamine, polylysine, and polyarginine. Coexistence simulations using the residue-level coarse-grained model reproduce key equilibrium observables from experiments, including dense-phase concentrations, ionic-strength-dependent phase behavior, and chain dimensions in the dense and dilute phases. Dynamics are accelerated in these simulations, and a composition-specific time-rescaling factor captures the ionic-strength dependence of chain reconfiguration times within a given complex coacervate. However, time rescaling is not transferable between dense and dilute phases or across condensate compositions, and it can depend on the chosen observable. Agreement with measured equilibrium observables, therefore, does not imply a universal time rescaling for conformational dynamics in coarse-grained simulations. Interestingly, we find that the required time rescaling strongly correlates with the interaction energy of the protein chains, suggesting that missing frictional effects arise from protein-protein interactions rather than solely from protein-solvent interactions, reminiscent of internal friction. Our findings highlight the value of residue-level coarse-grained simulations for modeling biomolecular condensates but also the need to combine thermodynamic validation with dynamic calibration when interpreting chain relaxation, molecular diffusion, and material properties.",
+    "keywords": [],
+    "mesh_terms": [
+      "*Molecular Dynamics Simulation",
+      "*Thymosin/analogs & derivatives/chemistry",
+      "*Protein Precursors/chemistry",
+      "Time Factors"
+    ],
+    "pub_types": [
+      "Journal Article"
+    ]
+  },
+  "contributors": {
+    "medline": {
+      "full_names": [
+        "Gopi, Soundhararajan",
+        "Qin, Hanling",
+        "Best, Robert B",
+        "Schuler, Benjamin"
+      ],
+      "short_names": [
+        "Gopi S",
+        "Qin H",
+        "Best RB",
+        "Schuler B"
+      ],
+      "auids": [
+        "ORCID: 0000-0002-7511-2571",
+        "ORCID: 0009-0009-1480-1398",
+        "ORCID: 0000-0002-7893-3543",
+        "ORCID: 0000-0002-5970-4251"
+      ],
+      "affiliations": [
+        "Department of Biochemistry, University of Zurich, Winterthurerstrasse 190, 8057 Zurich, Switzerland.",
+        "Department of Biochemistry, University of Zurich, Winterthurerstrasse 190, 8057 Zurich, Switzerland.",
+        "Department of Physics, University of Zurich, Winterthurerstrasse 190, 8057 Zurich, Switzerland.",
+        "Laboratory of Chemical Physics, National Institute of Diabetes and Digestive and Kidney Diseases, National Institutes of Health, Bethesda, Maryland 20892-0520, USA.",
+        "Department of Biochemistry, University of Zurich, Winterthurerstrasse 190, 8057 Zurich, Switzerland.",
+        "Department of Physics, University of Zurich, Winterthurerstrasse 190, 8057 Zurich, Switzerland."
+      ]
+    },
+    "xml": [
+      {
+        "full_name": "Gopi, Soundhararajan",
+        "short_name": "Gopi S",
+        "identifiers": [
+          "0000-0002-7511-2571"
+        ],
+        "affiliations": [
+          "Department of Biochemistry, University of Zurich, Winterthurerstrasse 190, 8057 Zurich, Switzerland."
+        ]
+      },
+      {
+        "full_name": "Qin, Hanling",
+        "short_name": "Qin H",
+        "identifiers": [
+          "0009-0009-1480-1398"
+        ],
+        "affiliations": [
+          "Department of Biochemistry, University of Zurich, Winterthurerstrasse 190, 8057 Zurich, Switzerland.",
+          "Department of Physics, University of Zurich, Winterthurerstrasse 190, 8057 Zurich, Switzerland."
+        ]
+      },
+      {
+        "full_name": "Best, Robert B",
+        "short_name": "Best RB",
+        "identifiers": [
+          "0000-0002-7893-3543"
+        ],
+        "affiliations": [
+          "Laboratory of Chemical Physics, National Institute of Diabetes and Digestive and Kidney Diseases, National Institutes of Health, Bethesda, Maryland 20892-0520, USA."
+        ]
+      },
+      {
+        "full_name": "Schuler, Benjamin",
+        "short_name": "Schuler B",
+        "identifiers": [
+          "0000-0002-5970-4251"
+        ],
+        "affiliations": [
+          "Department of Biochemistry, University of Zurich, Winterthurerstrasse 190, 8057 Zurich, Switzerland.",
+          "Department of Physics, University of Zurich, Winterthurerstrasse 190, 8057 Zurich, Switzerland."
+        ]
+      }
+    ]
+  },
+  "source": {
+    "journal_title": [
+      "The Journal of chemical physics"
+    ],
+    "journal_abbrev": [
+      "J Chem Phys"
+    ],
+    "pub_date": "2026 Nov 28",
+    "pub_year": "2026",
+    "pub_types": [
+      "Journal Article"
+    ]
+  },
+  "metadata": {
+    "entrez_date": "2026/11/30 18:34",
+    "fetched_at": "2026-12-06 10:03:13"
+  },
+  "links": {
+    "cites": [],
+    "refs": [],
+    "similar": [
+      "43111866",
+      "42922609",
+      "43049322",
+      "42917450",
+      "23912807",
+      "42475469",
+      "42327097",
+      "40009520",
+      "39412378",
+      "26588552",
+      "23556797",
+      "40172489",
+      "41804277",
+      "40614690",
+      "33307683",
+      "37468629",
+      "41868013",
+      "40766493",
+      "30277791",
+      "40970906",
+      "40954121",
+      "26575522",
+      "38260590",
+      "41670285",
+      "40455990",
+      "42742459",
+      "41575805",
+      "40626470",
+      "37043540",
+      "39568948",
+      "40985078",
+      "41481439",
+      "22060394",
+      "27333362",
+      "43043693",
+      "42080348",
+      "41851975",
+      "43116811",
+      "39908323",
+      "40661423",
+      "20161121",
+      "39486437",
+      "37194953",
+      "42223083",
+      "20095706",
+      "36883003",
+      "42953606",
+      "40196628",
+      "39605385",
+      "39977663",
+      "17949219",
+      "40544328",
+      "37695778",
+      "19817469",
+      "41700935",
+      "37535543",
+      "27526680",
+      "23595102",
+      "43018362",
+      "42350353",
+      "41279444",
+      "43067835",
+      "41863073",
+      "26613497",
+      "22088046",
+      "39735932",
+      "26524123",
+      "25087883",
+      "38181073",
+      "40962313",
+      "33453922",
+      "36112935",
+      "24005163",
+      "41889770",
+      "28423273",
+      "17302503",
+      "42370432",
+      "33299652",
+      "39225535",
+      "35394775",
+      "22797564",
+      "40278867",
+      "34716273",
+      "38832749",
+      "42701255",
+      "37523783",
+      "37470705",
+      "30230839",
+      "37831216",
+      "37131742",
+      "37079924",
+      "37906711",
+      "42779930",
+      "42853069",
+      "31375023",
+      "16863357",
+      "42112858",
+      "41169547",
+      "40028356",
+      "30599732"
+    ],
+    "review": [
+      "43111866",
+      "40172489",
+      "40614690",
+      "26575522",
+      "41575805",
+      "27333362",
+      "40544328"
+    ],
+    "pmc": [],
+    "entrez": {},
+    "external": [
+      {
+        "url": "https://pubs.aip.org/aip/jcp/article-lookup/doi/10.1063/5.0358913",
+        "provider": "Silverchair Information Systems",
+        "category": "Full Text Sources",
+        "attribute": "subscription/membership/fee required",
+        "linkname": ""
+      }
+    ],
+    "text_mined": []
+  }
+}

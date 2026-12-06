@@ -1,0 +1,200 @@
+{
+  "identity": {
+    "pmid": "43124064",
+    "doi": "10.1021/acs.jpcb.6c04908",
+    "title": "Conformational Dynamics and Disorder of HPV-16 E6."
+  },
+  "content": {
+    "abstract": "Persistent infection with high-risk human papillomaviruses drives oncogenesis through the E6 oncoprotein (16E6), which engages diverse host partners through its LxxLL-binding groove. How partner-free 16E6 behaves in solution remains poorly characterized. Here, we combine 35 mus of all-atom molecular dynamics, well-tempered metadynamics, Markov state modeling, and BioEmu ensemble generation to describe apo-16E6. Across all four approaches, the interdomain linker E6HL and the C-terminal tail emerge as intrinsically disordered regions whose dynamics are coupled with LxxLL-groove geometry. A Markov state model resolves open and closed conformational states that differ in E6HL helicity, C-terminal tail extension and groove aperture, interconverting on time scales of at least tens of microseconds. Metadynamics samples three interdomain-separation regions extending to approximately 36 A, each recurring across the three Q107 rotamers, and BioEmu generates conformers from compact to highly extended. These results are consistent with coupled linker and tail fluctuations underlying a disorder-to-order transition upon partner binding and motivate ensemble-aware inhibitor discovery.",
+    "keywords": [],
+    "mesh_terms": [],
+    "pub_types": [
+      "Journal Article"
+    ]
+  },
+  "contributors": {
+    "medline": {
+      "full_names": [
+        "Kwak, Liam",
+        "Garza-Lopez, Roberto A"
+      ],
+      "short_names": [
+        "Kwak L",
+        "Garza-Lopez RA"
+      ],
+      "auids": [
+        "ORCID: 0009-0009-4949-9686",
+        "ORCID: 0000-0002-9363-1842"
+      ],
+      "affiliations": [
+        "Department of Chemistry and Seaver Chemistry Laboratory, Pomona College, Claremont, California91711, United States.",
+        "Department of Chemistry and Seaver Chemistry Laboratory, Pomona College, Claremont, California91711, United States.",
+        "Beckman Institute, California Institute of Technology, Pasadena, California91125, United States."
+      ]
+    },
+    "xml": [
+      {
+        "full_name": "Kwak, Liam",
+        "short_name": "Kwak L",
+        "identifiers": [
+          "0009-0009-4949-9686"
+        ],
+        "affiliations": [
+          "Department of Chemistry and Seaver Chemistry Laboratory, Pomona College, Claremont, California91711, United States."
+        ]
+      },
+      {
+        "full_name": "Garza-López, Roberto A",
+        "short_name": "Garza-López RA",
+        "identifiers": [
+          "0000-0002-9363-1842"
+        ],
+        "affiliations": [
+          "Department of Chemistry and Seaver Chemistry Laboratory, Pomona College, Claremont, California91711, United States.",
+          "Beckman Institute, California Institute of Technology, Pasadena, California91125, United States."
+        ]
+      }
+    ]
+  },
+  "source": {
+    "journal_title": [
+      "The journal of physical chemistry. B"
+    ],
+    "journal_abbrev": [
+      "J Phys Chem B"
+    ],
+    "pub_date": "2026 Oct 26",
+    "pub_year": "2026",
+    "pub_types": [
+      "Journal Article"
+    ]
+  },
+  "metadata": {
+    "entrez_date": "2026/12/02 20:22",
+    "fetched_at": "2026-12-06 10:03:13"
+  },
+  "links": {
+    "cites": [],
+    "refs": [],
+    "similar": [
+      "43124064",
+      "42475469",
+      "29117186",
+      "29378407",
+      "29893470",
+      "29074623",
+      "14645580",
+      "34656328",
+      "29990433",
+      "42943756",
+      "35891463",
+      "35516019",
+      "41685776",
+      "22506277",
+      "42178622",
+      "35994329",
+      "42906037",
+      "28754691",
+      "23912807",
+      "26014966",
+      "34845619",
+      "31675886",
+      "42268730",
+      "30957116",
+      "32696368",
+      "42284526",
+      "32323533",
+      "41509251",
+      "21777678",
+      "37837442",
+      "37000187",
+      "18467125",
+      "42956274",
+      "22468560",
+      "22278827",
+      "33030907",
+      "35667441",
+      "42981135",
+      "42138475",
+      "30865832",
+      "23864166",
+      "10398405",
+      "42594575",
+      "42171195",
+      "40801834",
+      "42962481",
+      "40224459",
+      "35298814",
+      "30969408",
+      "26661739",
+      "41225715",
+      "36852660",
+      "26447771",
+      "26584388",
+      "43001922",
+      "33747706",
+      "40276043",
+      "16889404",
+      "35475668",
+      "26327565",
+      "27423742",
+      "28597880",
+      "25625937",
+      "24339763",
+      "21999431",
+      "42584632",
+      "42114025",
+      "42771273",
+      "35089587",
+      "30101036",
+      "21152000",
+      "37379354",
+      "31448109",
+      "28319394",
+      "40289377",
+      "42824675",
+      "32848167",
+      "32145946",
+      "42818637",
+      "22815918",
+      "42986073",
+      "43070955",
+      "29535023",
+      "10543974",
+      "26915086",
+      "42130234",
+      "40316604",
+      "39984297",
+      "16157349",
+      "43018311",
+      "25574774",
+      "33115863",
+      "16176278",
+      "42800887",
+      "28003858",
+      "27699868",
+      "34579531",
+      "42153770",
+      "32617009",
+      "28437473"
+    ],
+    "review": [
+      "43124064",
+      "35891463",
+      "25625937",
+      "25574774"
+    ],
+    "pmc": [],
+    "entrez": {},
+    "external": [
+      {
+        "url": "https://pubs.acs.org/jpcbfk/article-lookup/doi/10.1021/acs.jpcb.6c04908",
+        "provider": "Silverchair Information Systems",
+        "category": "Full Text Sources",
+        "attribute": "subscription/membership/fee required",
+        "linkname": ""
+      }
+    ],
+    "text_mined": []
+  }
+}

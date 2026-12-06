@@ -1,0 +1,220 @@
+{
+  "identity": {
+    "pmid": "43122221",
+    "doi": "10.1021/acscentsci.6c01037",
+    "title": "Molecular View on the Heterogeneous Structure and Dynamics of a P‑Body Condensate."
+  },
+  "content": {
+    "abstract": "Biomolecular condensates are multicomponent organelles that orchestrate diverse cellular functions, yet their emergent internal structures remain poorly understood. Here we use the recently developed coarse-grained Martini3-IDP model to perform a molecular dynamics simulation of a multicomponent P-body condensate with a realistic composition, comprising six different scaffold proteins and both short and long client RNA mimics. We reveal the interior structure and dynamics of this condensate to be highly heterogeneous, featuring local solvent cavities with enhanced mobility. Furthermore, we uncover component-specific differences in conformation behavior. Whereas the terminal intrinsically disordered regions (IDRs) of Xrn1 display limited conformation sampling due to strong interactions with the scaffold proteins, the Dhh1 C-terminal IDR and Pat1 N-terminal IDR retain substantially greater flexibility. For client dynamics, length-dependent client partitioning is observed, arising from increased interaction valency of the long RNA mimic compared to the short one. For the latter, two client states were identified, characterized by distinct exchange behavior between the dilute and condensate phase. Together, this study establishes a heterogeneous picture of multicomponent condensate internal architecture and dynamics, advancing our understanding of how complex condensate architectures emerge from intricate molecular interactions in realistic condensates.",
+    "keywords": [],
+    "mesh_terms": [],
+    "pub_types": [
+      "Journal Article"
+    ]
+  },
+  "contributors": {
+    "medline": {
+      "full_names": [
+        "Wang, Liguo",
+        "Bozoflu, Mert",
+        "Marrink, Siewert J"
+      ],
+      "short_names": [
+        "Wang L",
+        "Bozoflu M",
+        "Marrink SJ"
+      ],
+      "auids": [
+        "ORCID: 0009-0001-2953-3973",
+        "ORCID: 0000-0001-8423-5277"
+      ],
+      "affiliations": [
+        "Groningen Biomolecular Sciences and Biotechnology Institute, University of Groningen, 9747 AG Groningen, The Netherlands. RINGGOLD: 3647",
+        "Groningen Biomolecular Sciences and Biotechnology Institute, University of Groningen, 9747 AG Groningen, The Netherlands. RINGGOLD: 3647",
+        "Groningen Biomolecular Sciences and Biotechnology Institute, University of Groningen, 9747 AG Groningen, The Netherlands. RINGGOLD: 3647"
+      ]
+    },
+    "xml": [
+      {
+        "full_name": "Wang, Liguo",
+        "short_name": "Wang L",
+        "identifiers": [
+          "0009-0001-2953-3973"
+        ],
+        "affiliations": [
+          "Groningen Biomolecular Sciences and Biotechnology Institute, University of Groningen, 9747 AG Groningen, The Netherlands."
+        ]
+      },
+      {
+        "full_name": "Bozoflu, Mert",
+        "short_name": "Bozoflu M",
+        "identifiers": [],
+        "affiliations": [
+          "Groningen Biomolecular Sciences and Biotechnology Institute, University of Groningen, 9747 AG Groningen, The Netherlands."
+        ]
+      },
+      {
+        "full_name": "Marrink, Siewert J",
+        "short_name": "Marrink SJ",
+        "identifiers": [
+          "0000-0001-8423-5277"
+        ],
+        "affiliations": [
+          "Groningen Biomolecular Sciences and Biotechnology Institute, University of Groningen, 9747 AG Groningen, The Netherlands."
+        ]
+      }
+    ]
+  },
+  "source": {
+    "journal_title": [
+      "ACS central science"
+    ],
+    "journal_abbrev": [
+      "ACS Cent Sci"
+    ],
+    "pub_date": "2026 Nov 25",
+    "pub_year": "2026",
+    "pub_types": [
+      "Journal Article"
+    ]
+  },
+  "metadata": {
+    "entrez_date": "2026/12/02 11:33",
+    "fetched_at": "2026-12-06 10:03:13"
+  },
+  "links": {
+    "cites": [],
+    "refs": [],
+    "similar": [
+      "43122221",
+      "43043693",
+      "41169547",
+      "42055532",
+      "23912807",
+      "42465321",
+      "42475469",
+      "40521608",
+      "36883003",
+      "43049326",
+      "40985078",
+      "42818310",
+      "43077496",
+      "40848932",
+      "40954121",
+      "40196628",
+      "42954623",
+      "41524628",
+      "40128232",
+      "33672806",
+      "42620391",
+      "42230638",
+      "39232584",
+      "36004748",
+      "40661423",
+      "41933903",
+      "37668016",
+      "43112215",
+      "43134610",
+      "41670285",
+      "42922462",
+      "34090478",
+      "41337585",
+      "42620098",
+      "38591689",
+      "43117812",
+      "41566033",
+      "37470705",
+      "39537752",
+      "42790799",
+      "37986933",
+      "39071308",
+      "41700935",
+      "42290133",
+      "43111866",
+      "42818309",
+      "40203038",
+      "40781776",
+      "41279444",
+      "40009520",
+      "43130432",
+      "41865079",
+      "37468629",
+      "35179885",
+      "38824391",
+      "41991555",
+      "42922609",
+      "42244763",
+      "42808041",
+      "40857360",
+      "41580895",
+      "33139563",
+      "39046235",
+      "41804277",
+      "33302617",
+      "40172489",
+      "35126984",
+      "39486437",
+      "37131735",
+      "41629604",
+      "43049322",
+      "42965002",
+      "35727989",
+      "38383656",
+      "40881393",
+      "38416758",
+      "40626470",
+      "40455990",
+      "40574713",
+      "40195119",
+      "41573846",
+      "40766493",
+      "42146575",
+      "42260147",
+      "40661504",
+      "34179096",
+      "42266718",
+      "39225535",
+      "39947751",
+      "38260590",
+      "36412795",
+      "41481439",
+      "42081454",
+      "42425985",
+      "33629837",
+      "39610751",
+      "39093570",
+      "42939636",
+      "39185151",
+      "42788291"
+    ],
+    "review": [
+      "43122221",
+      "42790799",
+      "35179885",
+      "40172489",
+      "39947751",
+      "39093570"
+    ],
+    "pmc": [
+      "13822208"
+    ],
+    "entrez": {},
+    "external": [
+      {
+        "url": "https://pmc.ncbi.nlm.nih.gov/articles/pmid/43122221/",
+        "provider": "PubMed Central",
+        "category": "Full Text Sources",
+        "attribute": "free resource",
+        "linkname": ""
+      },
+      {
+        "url": "https://pubs.acs.org/acscii/article-lookup/doi/10.1021/acscentsci.6c01037",
+        "provider": "Silverchair Information Systems",
+        "category": "Full Text Sources",
+        "attribute": "free resource",
+        "linkname": ""
+      }
+    ],
+    "text_mined": []
+  }
+}

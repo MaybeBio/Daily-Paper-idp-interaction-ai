@@ -1,0 +1,199 @@
+{
+  "identity": {
+    "pmid": "43124663",
+    "doi": "10.1021/acs.jpcb.6c06583",
+    "title": "Environment-Sensitive Extension and Retraction of Intrinsically Disordered Tubulin C-Terminal Tails."
+  },
+  "content": {
+    "abstract": "Microtubule (MT) is a cylindrical assembly of alphabeta-tubulin heterodimers, providing the track for MT-based molecular motors, and its own stability is controlled by GTP hydrolysis in beta-tubulin. Tubulin C-terminal tails (CTTs) are considered to be involved in both the interaction with MT-binding proteins and MT stability. However, due to the intrinsic disorder of CTT and the large size of MT, even elucidating the structural properties of CTT on the MT surface remains challenging. Here, using all-atom molecular dynamics simulation, we investigated the 3D distribution of CTT and its sensitivity to the surrounding environment. We show that alphaCTT (CTT of alpha-tubulin) tends to adhere to the MT outer surface, contributing to MT stability, whereas betaCTT extends from the MT outer surface by  approximately 4 nm, preparing a large capture radius for MT-binding proteins. The distribution of betaCTT exhibits longitudinal and azimuthal biases, explaining the characteristic motility of the kinesin motor. The sensitivity of the CTT distribution to the salt concentration is relatively weak, whereas the sensitivities to pH and the position within MT are high, especially for betaCTT. The observed difference between alphaCTT and betaCTT comes from the difference in the local electrostatic environment around CTTs. The present study highlights the importance of electrostatic interactions in the structural properties of CTT, which serves as the basis for understanding the effects of post-translational modifications.",
+    "keywords": [],
+    "mesh_terms": [],
+    "pub_types": [
+      "Journal Article"
+    ]
+  },
+  "contributors": {
+    "medline": {
+      "full_names": [
+        "Adachi, Koki",
+        "Takano, Mitsunori"
+      ],
+      "short_names": [
+        "Adachi K",
+        "Takano M"
+      ],
+      "auids": [
+        "ORCID: 0000-0001-8855-008X"
+      ],
+      "affiliations": [
+        "Department of Pure and Applied Physics, Waseda University, 3-8-1 Okubo, Shinjuku-Ku, Tokyo169-8555, Japan.",
+        "Department of Pure and Applied Physics, Waseda University, 3-8-1 Okubo, Shinjuku-Ku, Tokyo169-8555, Japan."
+      ]
+    },
+    "xml": [
+      {
+        "full_name": "Adachi, Koki",
+        "short_name": "Adachi K",
+        "identifiers": [],
+        "affiliations": [
+          "Department of Pure and Applied Physics, Waseda University, 3-8-1 Okubo, Shinjuku-Ku, Tokyo169-8555, Japan."
+        ]
+      },
+      {
+        "full_name": "Takano, Mitsunori",
+        "short_name": "Takano M",
+        "identifiers": [
+          "0000-0001-8855-008X"
+        ],
+        "affiliations": [
+          "Department of Pure and Applied Physics, Waseda University, 3-8-1 Okubo, Shinjuku-Ku, Tokyo169-8555, Japan."
+        ]
+      }
+    ]
+  },
+  "source": {
+    "journal_title": [
+      "The journal of physical chemistry. B"
+    ],
+    "journal_abbrev": [
+      "J Phys Chem B"
+    ],
+    "pub_date": "2026 Nov 25",
+    "pub_year": "2026",
+    "pub_types": [
+      "Journal Article"
+    ]
+  },
+  "metadata": {
+    "entrez_date": "2026/12/02 20:23",
+    "fetched_at": "2026-12-06 10:03:13"
+  },
+  "links": {
+    "cites": [],
+    "refs": [],
+    "similar": [
+      "43124663",
+      "42381291",
+      "24835459",
+      "40281262",
+      "14976555",
+      "42168523",
+      "32462384",
+      "41040367",
+      "41662400",
+      "42785438",
+      "37499261",
+      "41867850",
+      "33137305",
+      "42427032",
+      "38479245",
+      "29777059",
+      "40920139",
+      "24633327",
+      "33557020",
+      "32245812",
+      "21905119",
+      "17993481",
+      "23912807",
+      "25307498",
+      "33865866",
+      "37519241",
+      "37345829",
+      "42179625",
+      "39569635",
+      "41422841",
+      "42746985",
+      "37189368",
+      "41002034",
+      "40489183",
+      "43055457",
+      "28300595",
+      "28685905",
+      "21910419",
+      "11864572",
+      "11747449",
+      "29980677",
+      "27541566",
+      "37716348",
+      "37749104",
+      "28290671",
+      "42648362",
+      "26306046",
+      "42489236",
+      "34022132",
+      "19913027",
+      "40074328",
+      "31539262",
+      "34201478",
+      "35216151",
+      "29114690",
+      "29129530",
+      "39825563",
+      "9083088",
+      "36051882",
+      "25658008",
+      "11983898",
+      "21245138",
+      "34996871",
+      "29915050",
+      "36065637",
+      "23796124",
+      "23426572",
+      "19565362",
+      "37150812",
+      "19619466",
+      "29963657",
+      "9138581",
+      "18829030",
+      "18802936",
+      "10198060",
+      "25720490",
+      "39166920",
+      "23285209",
+      "20524932",
+      "8319263",
+      "11076033",
+      "23659998",
+      "33852878",
+      "38431715",
+      "42475469",
+      "35181405",
+      "30655442",
+      "36368428",
+      "31995742",
+      "20423510",
+      "15894563",
+      "19778897",
+      "24058841",
+      "15722432",
+      "39688542",
+      "26094820",
+      "36866642",
+      "28322917",
+      "36472095",
+      "34033790"
+    ],
+    "review": [
+      "43124663",
+      "25307498",
+      "31539262",
+      "23796124",
+      "19565362",
+      "37150812",
+      "35181405",
+      "36368428"
+    ],
+    "pmc": [],
+    "entrez": {},
+    "external": [
+      {
+        "url": "https://pubs.acs.org/jpcbfk/article-lookup/doi/10.1021/acs.jpcb.6c06583",
+        "provider": "Silverchair Information Systems",
+        "category": "Full Text Sources",
+        "attribute": "subscription/membership/fee required",
+        "linkname": ""
+      }
+    ],
+    "text_mined": []
+  }
+}

@@ -1,0 +1,240 @@
+{
+  "identity": {
+    "pmid": "43134610",
+    "doi": "10.64898/2026.11.24.768996",
+    "title": "Segmental Acceleration in Protein Condensates."
+  },
+  "content": {
+    "abstract": "Biomolecular condensates are essential to cellular processes and organization, and are typically formed by weak, multivalent interactions among biomolecules, such as intrinsically disordered proteins (IDPs). Because condensates are much more viscous than the surrounding solution, they are generally expected to slow protein motions. While the length-scale-dependent dynamics of IDPs in dilute and dense phases have been studied separately, a systematic comparison of how these dynamics change upon phase separation remains lacking. In this study, we use coarse-grained, explicit-solvent molecular dynamics simulations to compare the segmental dynamics between the dilute and dense phases of the low-complexity domain of the RNA-binding protein Fused in Sarcoma (FUS-LC) and compositionally similar model IDPs of different lengths. Short protein segments, contrary to expectation, relax faster within the condensate than in the dilute phase, whereas segments longer than about one-seventh of the chain relax more slowly. Our results suggest that this crossover arises because chain collapse in the dilute phase slows local relaxation, whereas neighboring chains in the condensate slow chain-scale relaxation. The dilute phase sets both the magnitude of the speed-up and the segment length up to which it extends: dilute-phase relaxation changes with chain length and interaction strength, whereas relaxation within the condensate, at a fixed protein concentration, does not. Slower water dynamics increase the speed-up, whereas removing water eliminates it. Overall, our results suggest that condensates slow global protein motions but accelerate local ones, which may help preserve the liquid-like nature of the condensate's interior.",
+    "keywords": [],
+    "mesh_terms": [],
+    "pub_types": [
+      "Journal Article",
+      "Preprint"
+    ]
+  },
+  "contributors": {
+    "medline": {
+      "full_names": [
+        "Muthukumar, Keerthivasan",
+        "Szala-Mendyk, Beata",
+        "Devarajan, Dinesh Sundaravadivelu",
+        "Molski, Andrzej",
+        "Kim, Young C",
+        "Nikoubashman, Arash",
+        "Mittal, Jeetain"
+      ],
+      "short_names": [
+        "Muthukumar K",
+        "Szala-Mendyk B",
+        "Devarajan DS",
+        "Molski A",
+        "Kim YC",
+        "Nikoubashman A",
+        "Mittal J"
+      ],
+      "auids": [
+        "ORCID: 0009-0000-0657-7319",
+        "ORCID: 0000-0001-7858-7444",
+        "ORCID: 0000-0001-7825-0999",
+        "ORCID: 0000-0002-7891-6778",
+        "ORCID: 0000-0003-0563-825X",
+        "ORCID: 0000-0002-9725-6402"
+      ],
+      "affiliations": []
+    },
+    "xml": [
+      {
+        "full_name": "Muthukumar, Keerthivasan",
+        "short_name": "Muthukumar K",
+        "identifiers": [
+          "0009-0000-0657-7319"
+        ],
+        "affiliations": []
+      },
+      {
+        "full_name": "Szała-Mendyk, Beata",
+        "short_name": "Szała-Mendyk B",
+        "identifiers": [
+          "0000-0001-7858-7444"
+        ],
+        "affiliations": []
+      },
+      {
+        "full_name": "Devarajan, Dinesh Sundaravadivelu",
+        "short_name": "Devarajan DS",
+        "identifiers": [
+          "0000-0001-7825-0999"
+        ],
+        "affiliations": []
+      },
+      {
+        "full_name": "Molski, Andrzej",
+        "short_name": "Molski A",
+        "identifiers": [
+          "0000-0002-7891-6778"
+        ],
+        "affiliations": []
+      },
+      {
+        "full_name": "Kim, Young C",
+        "short_name": "Kim YC",
+        "identifiers": [],
+        "affiliations": []
+      },
+      {
+        "full_name": "Nikoubashman, Arash",
+        "short_name": "Nikoubashman A",
+        "identifiers": [
+          "0000-0003-0563-825X"
+        ],
+        "affiliations": []
+      },
+      {
+        "full_name": "Mittal, Jeetain",
+        "short_name": "Mittal J",
+        "identifiers": [
+          "0000-0002-9725-6402"
+        ],
+        "affiliations": []
+      }
+    ]
+  },
+  "source": {
+    "journal_title": [
+      "bioRxiv : the preprint server for biology"
+    ],
+    "journal_abbrev": [
+      "bioRxiv"
+    ],
+    "pub_date": "2026 Nov 26",
+    "pub_year": "2026",
+    "pub_types": [
+      "Journal Article",
+      "Preprint"
+    ]
+  },
+  "metadata": {
+    "entrez_date": "2026/12/04 11:32",
+    "fetched_at": "2026-12-06 10:03:13"
+  },
+  "links": {
+    "cites": [],
+    "refs": [],
+    "similar": [
+      "43134610",
+      "39486437",
+      "39225535",
+      "41566033",
+      "36883003",
+      "42788291",
+      "33307683",
+      "42953606",
+      "38260590",
+      "43111866",
+      "39568948",
+      "42922609",
+      "41415473",
+      "37043540",
+      "41700935",
+      "43043693",
+      "23912807",
+      "33302617",
+      "40626470",
+      "36004748",
+      "41481439",
+      "38056002",
+      "42853069",
+      "37735186",
+      "41169547",
+      "40654645",
+      "38591689",
+      "40748104",
+      "41865079",
+      "40954121",
+      "41360394",
+      "37961424",
+      "37194953",
+      "40009520",
+      "37079924",
+      "37468629",
+      "39591652",
+      "34598583",
+      "39005320",
+      "33890467",
+      "35179885",
+      "40661423",
+      "41342450",
+      "41629604",
+      "32426986",
+      "37386790",
+      "43122221",
+      "36353733",
+      "40291420",
+      "38546977",
+      "40842365",
+      "39356108",
+      "41670285",
+      "33515602",
+      "42790799",
+      "41535729",
+      "42464491",
+      "40791470",
+      "43112215",
+      "42818309",
+      "41804277",
+      "40188296",
+      "43067835",
+      "43117812",
+      "37146977",
+      "34862761",
+      "32822449",
+      "42081454",
+      "33139563",
+      "41279136",
+      "39042834",
+      "36993212",
+      "38429263",
+      "36346711",
+      "37222424",
+      "37261897",
+      "32584357",
+      "40848932",
+      "39947751",
+      "43116811",
+      "42965002",
+      "39937084",
+      "38260307",
+      "42620391",
+      "42954623",
+      "37134270",
+      "42949963",
+      "37399327",
+      "39412378",
+      "34762868",
+      "36524527",
+      "41867831",
+      "37549257",
+      "43049322",
+      "34737230",
+      "35727989",
+      "35108264",
+      "33672806",
+      "37215004",
+      "36272811"
+    ],
+    "review": [
+      "43134610",
+      "35179885",
+      "42790799",
+      "39947751",
+      "37399327"
+    ],
+    "pmc": [
+      "13826551"
+    ],
+    "entrez": {},
+    "external": [],
+    "text_mined": []
+  }
+}

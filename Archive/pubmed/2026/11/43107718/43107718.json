@@ -1,0 +1,268 @@
+{
+  "identity": {
+    "pmid": "43107718",
+    "doi": "10.1093/nar/gkag1239",
+    "title": "CircaNet: a circadian biology atlas."
+  },
+  "content": {
+    "abstract": "The circadian rhythm contributes to physiological homeostasis by coordinating biological processes across tissues and temporal scales. Disruption of circadian rhythm has been associated with a broad spectrum of human diseases, highlighting the need for an integrated framework to understand the molecular basis of circadian function. Towards this, CircaNet is designed as a gene-centric circadian biology atlas integrating core clock components and genes involved in circadian and diurnal rhythms, sourced from published resources-the source being explicitly mentioned for data provenance. CircaNet has three core modules: Base, Integrative and Search, each offering curated data, including data analysed with custom-built pipelines. The Base module has three submodules: Gene Catalog, Gene Profile, and Orthologs. The Integrative module comprises six submodules, namely, Variants, Structure, Rhythmicity, Network, Disease, and Expression. The Search module has three submodules, namely, Simple, Comparative, and Advanced search. These modules integrate information spanning rhythmic gene expression, genetic variants, molecular interactions, co-expression networks, disease associations, and orthologous relationships. The resource further incorporates population-level variant frequencies and computational predictions of variant effects, including predictions from language models, AlphaMissense, propensity for LLPS and IDRs. CircaNet is a FAIR compliant value-added knowledge resource supporting candidate-gene and variant prioritization and hypothesis generation in circadian biology. CircaNet is freely available at: https://datascience.imtech.res.in/anshu/circanet.",
+    "keywords": [],
+    "mesh_terms": [],
+    "pub_types": [
+      "Journal Article"
+    ]
+  },
+  "contributors": {
+    "medline": {
+      "full_names": [
+        "Pandey, Shweta",
+        "Bajetha, Harsh",
+        "Sankhdher, Raghav",
+        "Kumar, Prasun",
+        "Kumawat, Rounak",
+        "Bhardwaj, Anshu"
+      ],
+      "short_names": [
+        "Pandey S",
+        "Bajetha H",
+        "Sankhdher R",
+        "Kumar P",
+        "Kumawat R",
+        "Bhardwaj A"
+      ],
+      "auids": [
+        "ORCID: 0009-0008-8613-980X",
+        "ORCID: 0000-0001-5830-2616"
+      ],
+      "affiliations": [
+        "Bioinformatics Centre, CSIR-Institute of Microbial Technology, Sector 39A, Chandigarh 160036, India.",
+        "Academy of Scientific and Innovative Research, Ghaziabad, Uttar Pradesh 201002,India.",
+        "Bioinformatics Centre, CSIR-Institute of Microbial Technology, Sector 39A, Chandigarh 160036, India.",
+        "Academy of Scientific and Innovative Research, Ghaziabad, Uttar Pradesh 201002,India.",
+        "Bioinformatics Centre, CSIR-Institute of Microbial Technology, Sector 39A, Chandigarh 160036, India.",
+        "Department of Biological Sciences and Engineering, Indian Institute of Technology - Palakkad, Kanjikode, Kerala 678623,India.",
+        "Bioinformatics Centre, CSIR-Institute of Microbial Technology, Sector 39A, Chandigarh 160036, India.",
+        "Bioinformatics Centre, CSIR-Institute of Microbial Technology, Sector 39A, Chandigarh 160036, India.",
+        "Academy of Scientific and Innovative Research, Ghaziabad, Uttar Pradesh 201002,India."
+      ]
+    },
+    "xml": [
+      {
+        "full_name": "Pandey, Shweta",
+        "short_name": "Pandey S",
+        "identifiers": [
+          "0009-0008-8613-980X"
+        ],
+        "affiliations": [
+          "Bioinformatics Centre, CSIR-Institute of Microbial Technology, Sector 39A, Chandigarh 160036, India.",
+          "Academy of Scientific and Innovative Research, Ghaziabad, Uttar Pradesh 201002,India."
+        ]
+      },
+      {
+        "full_name": "Bajetha, Harsh",
+        "short_name": "Bajetha H",
+        "identifiers": [],
+        "affiliations": [
+          "Bioinformatics Centre, CSIR-Institute of Microbial Technology, Sector 39A, Chandigarh 160036, India.",
+          "Academy of Scientific and Innovative Research, Ghaziabad, Uttar Pradesh 201002,India."
+        ]
+      },
+      {
+        "full_name": "Sankhdher, Raghav",
+        "short_name": "Sankhdher R",
+        "identifiers": [],
+        "affiliations": [
+          "Bioinformatics Centre, CSIR-Institute of Microbial Technology, Sector 39A, Chandigarh 160036, India."
+        ]
+      },
+      {
+        "full_name": "Kumar, Prasun",
+        "short_name": "Kumar P",
+        "identifiers": [],
+        "affiliations": [
+          "Department of Biological Sciences and Engineering, Indian Institute of Technology - Palakkad, Kanjikode, Kerala 678623,India."
+        ]
+      },
+      {
+        "full_name": "Kumawat, Rounak",
+        "short_name": "Kumawat R",
+        "identifiers": [],
+        "affiliations": [
+          "Bioinformatics Centre, CSIR-Institute of Microbial Technology, Sector 39A, Chandigarh 160036, India."
+        ]
+      },
+      {
+        "full_name": "Bhardwaj, Anshu",
+        "short_name": "Bhardwaj A",
+        "identifiers": [
+          "0000-0001-5830-2616"
+        ],
+        "affiliations": [
+          "Bioinformatics Centre, CSIR-Institute of Microbial Technology, Sector 39A, Chandigarh 160036, India.",
+          "Academy of Scientific and Innovative Research, Ghaziabad, Uttar Pradesh 201002,India."
+        ]
+      }
+    ]
+  },
+  "source": {
+    "journal_title": [
+      "Nucleic acids research"
+    ],
+    "journal_abbrev": [
+      "Nucleic Acids Res"
+    ],
+    "pub_date": "2026 Nov 28",
+    "pub_year": "2026",
+    "pub_types": [
+      "Journal Article"
+    ]
+  },
+  "metadata": {
+    "entrez_date": "2026/11/29 23:31",
+    "fetched_at": "2026-12-06 10:03:13"
+  },
+  "links": {
+    "cites": [],
+    "refs": [],
+    "similar": [
+      "43107718",
+      "42475469",
+      "42087371",
+      "41428500",
+      "34895464",
+      "42969052",
+      "37022138",
+      "42867929",
+      "12593455",
+      "21694767",
+      "42352892",
+      "35894384",
+      "35264172",
+      "41752176",
+      "25758249",
+      "42411506",
+      "22720803",
+      "32586356",
+      "31173839",
+      "41088450",
+      "30803307",
+      "38526948",
+      "32339628",
+      "42861694",
+      "35906476",
+      "42835149",
+      "42304195",
+      "33452134",
+      "15473909",
+      "42293739",
+      "39361997",
+      "26576534",
+      "41683764",
+      "42504374",
+      "24449876",
+      "37769026",
+      "29297292",
+      "34852797",
+      "39191924",
+      "25516260",
+      "29059379",
+      "39612654",
+      "31429787",
+      "40341583",
+      "21721853",
+      "42511510",
+      "42539322",
+      "38397147",
+      "33445491",
+      "42980097",
+      "42068898",
+      "41773187",
+      "40178139",
+      "42834636",
+      "22844252",
+      "35116071",
+      "42831629",
+      "30627655",
+      "35937828",
+      "36321557",
+      "41519314",
+      "28558655",
+      "35405120",
+      "19645592",
+      "23912807",
+      "38357890",
+      "41915304",
+      "30466046",
+      "26269925",
+      "23006446",
+      "38347446",
+      "42868854",
+      "26699485",
+      "26486724",
+      "25762222",
+      "42520852",
+      "41389779",
+      "40149680",
+      "16651653",
+      "41677050",
+      "30577878",
+      "39287848",
+      "17027373",
+      "22324551",
+      "31040792",
+      "34374039",
+      "14683611",
+      "23951220",
+      "23052244",
+      "30737520",
+      "27538446",
+      "28617195",
+      "36184249",
+      "43079535",
+      "41801343",
+      "40859027",
+      "18419283",
+      "39559769",
+      "22865596",
+      "42093908"
+    ],
+    "review": [
+      "43107718",
+      "12593455",
+      "42352892",
+      "25758249",
+      "31173839",
+      "42293739",
+      "26576534",
+      "42504374",
+      "42511510",
+      "33445491",
+      "42980097",
+      "40178139",
+      "36321557",
+      "35405120",
+      "41915304",
+      "26269925",
+      "40149680",
+      "16651653",
+      "39287848",
+      "17027373",
+      "31040792",
+      "36184249",
+      "18419283",
+      "42093908"
+    ],
+    "pmc": [],
+    "entrez": {},
+    "external": [
+      {
+        "url": "https://academic.oup.com/nar/article-lookup/doi/10.1093/nar/gkag1239",
+        "provider": "Silverchair Information Systems",
+        "category": "Full Text Sources",
+        "attribute": "free resource",
+        "linkname": ""
+      }
+    ],
+    "text_mined": []
+  }
+}

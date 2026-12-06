@@ -1,0 +1,140 @@
+{
+  "source": "biorxiv",
+  "source_id": "10.64898/2026.12.01.770446",
+  "title": "Metastable Helices Balance Interactions and Fluidity in Biomolecular Condensates",
+  "doi": "10.64898/2026.12.01.770446",
+  "abstract": "Biomolecular condensates play essential cellular roles but can also precede irreversible pathogenic aggregation. Their functions depend on a balance between interactions that stabilize condensates and mobility that maintains their fluidity and facilitates dissolution. However, the molecular mechanisms governing this balance remain poorly understood. Hero (heat-resistant obscure) proteins are a class of proteins that act as molecular shields to prevent aberrant protein aggregation. Here, using Hero proteins as a model, we investigate how transient secondary structures in intrinsically disordered proteins regulate client condensate properties. Circular dichroism spectroscopy, NMR spectroscopy, and all-atom molecular dynamics simulations of single-chain Hero7, Hero9, and Hero11 revealed that only Hero9 forms a metastable α-helix in solution. Coarse-grained simulations of polyglutamine (polyQ) condensates with different helix lengths of Hero9 revealed two competing effects of helix formation on Hero9's anti-condensation function. A long α-helix enhances Hero9-polyQ interactions both in solution and within condensates, whereas an excessively long helix reduces Hero9 mobility and condensate fluidity. Thus, metastable helices in Hero9 provide a balance between client interactions and molecular mobility. Our results suggest that transient secondary structures in intrinsically disordered proteins can tune condensate properties through an interaction-fluidity tradeoff, providing a molecular principle for understanding the dynamic regulation of biomolecular condensates.",
+  "authors": [
+    "Yoda T",
+    "Tan C",
+    "Niitsu A",
+    "Tochio N",
+    "Im H",
+    "Kigawa T",
+    "Shichino Y",
+    "Iwasaki S",
+    "Sugita Y"
+  ],
+  "published_date": "2026-12-02",
+  "updated_date": "",
+  "journal": "bioRxiv",
+  "category": "",
+  "landing_url": "https://www.biorxiv.org/content/10.64898/2026.12.01.770446",
+  "pdf_url": "https://www.biorxiv.org/content/10.64898/2026.12.01.770446.full.pdf",
+  "pdf_path": "",
+  "pdf_downloaded": false,
+  "query": "(\"intrinsically disordered protein\" OR \"intrinsically disordered region\" OR \"intrinsically disordered\" OR \"disordered protein\" OR \"natively unfolded\" OR \"unstructured protein\" OR \"biomolecular condensate\") AND (\"protein-protein interaction\" OR interaction OR interact OR bind OR complex OR partner OR interface) AND (\"deep learning\" OR \"machine learning\" OR \"neural network\" OR \"graph neural network\" OR \"language model\" OR transformer OR \"diffusion model\" OR generative OR \"flow matching\" OR \"molecular dynamics\" OR simulation OR docking OR \"binding affinity\" OR prediction OR alphafold OR esmfold OR rosetta)",
+  "version": "",
+  "keywords": [],
+  "extra": {
+    "provider": "europepmc",
+    "epmc_id": "PPR1384077",
+    "raw_record": {
+      "id": "PPR1384077",
+      "source": "PPR",
+      "doi": "10.64898/2026.12.01.770446",
+      "title": "Metastable Helices Balance Interactions and Fluidity in Biomolecular Condensates",
+      "authorString": "Yoda T, Tan C, Niitsu A, Tochio N, Im H, Kigawa T, Shichino Y, Iwasaki S, Sugita Y.",
+      "authorList": {
+        "author": [
+          {
+            "fullName": "Yoda T",
+            "lastName": "Yoda",
+            "firstName": "Takao",
+            "initials": "T"
+          },
+          {
+            "fullName": "Tan C",
+            "lastName": "Tan",
+            "firstName": "Cheng",
+            "initials": "C"
+          },
+          {
+            "fullName": "Niitsu A",
+            "lastName": "Niitsu",
+            "firstName": "Ai",
+            "initials": "A"
+          },
+          {
+            "fullName": "Tochio N",
+            "lastName": "Tochio",
+            "firstName": "Naoya",
+            "initials": "N"
+          },
+          {
+            "fullName": "Im H",
+            "lastName": "Im",
+            "firstName": "Haeri",
+            "initials": "H"
+          },
+          {
+            "fullName": "Kigawa T",
+            "lastName": "Kigawa",
+            "firstName": "Takanori",
+            "initials": "T"
+          },
+          {
+            "fullName": "Shichino Y",
+            "lastName": "Shichino",
+            "firstName": "Yuichi",
+            "initials": "Y"
+          },
+          {
+            "fullName": "Iwasaki S",
+            "lastName": "Iwasaki",
+            "firstName": "Shintaro",
+            "initials": "S"
+          },
+          {
+            "fullName": "Sugita Y",
+            "lastName": "Sugita",
+            "firstName": "Yuji",
+            "initials": "Y"
+          }
+        ]
+      },
+      "pubYear": "2026",
+      "abstractText": "Biomolecular condensates play essential cellular roles but can also precede irreversible pathogenic aggregation. Their functions depend on a balance between interactions that stabilize condensates and mobility that maintains their fluidity and facilitates dissolution. However, the molecular mechanisms governing this balance remain poorly understood. Hero (heat-resistant obscure) proteins are a class of proteins that act as molecular shields to prevent aberrant protein aggregation. Here, using Hero proteins as a model, we investigate how transient secondary structures in intrinsically disordered proteins regulate client condensate properties. Circular dichroism spectroscopy, NMR spectroscopy, and all-atom molecular dynamics simulations of single-chain Hero7, Hero9, and Hero11 revealed that only Hero9 forms a metastable α-helix in solution. Coarse-grained simulations of polyglutamine (polyQ) condensates with different helix lengths of Hero9 revealed two competing effects of helix formation on Hero9's anti-condensation function. A long α-helix enhances Hero9-polyQ interactions both in solution and within condensates, whereas an excessively long helix reduces Hero9 mobility and condensate fluidity. Thus, metastable helices in Hero9 provide a balance between client interactions and molecular mobility. Our results suggest that transient secondary structures in intrinsically disordered proteins can tune condensate properties through an interaction-fluidity tradeoff, providing a molecular principle for understanding the dynamic regulation of biomolecular condensates.",
+      "pubTypeList": {
+        "pubType": [
+          "Preprint"
+        ]
+      },
+      "bookOrReportDetails": {
+        "publisher": "bioRxiv",
+        "yearOfPublication": 2026
+      },
+      "fullTextUrlList": {
+        "fullTextUrl": [
+          {
+            "availability": "Free",
+            "availabilityCode": "F",
+            "documentStyle": "doi",
+            "site": "DOI",
+            "url": "https://doi.org/10.64898/2026.12.01.770446"
+          }
+        ]
+      },
+      "isOpenAccess": "N",
+      "inEPMC": "N",
+      "inPMC": "N",
+      "citedByCount": 0,
+      "hasReferences": "N",
+      "hasTextMinedTerms": "N",
+      "hasDbCrossReferences": "N",
+      "hasPDF": "N",
+      "hasBook": "N",
+      "hasSuppl": "N",
+      "hasLabsLinks": "N",
+      "hasData": "N",
+      "authMan": "N",
+      "epmcAuthMan": "N",
+      "nihAuthMan": "N",
+      "hasTMAccessionNumbers": "N",
+      "dateOfCreation": "2026-12-03",
+      "firstPublicationDate": "2026-12-02",
+      "firstIndexDate": "2026-12-03",
+      "hasEvaluations": "N"
+    }
+  }
+}

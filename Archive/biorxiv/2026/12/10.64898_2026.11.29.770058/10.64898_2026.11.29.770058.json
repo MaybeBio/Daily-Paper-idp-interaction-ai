@@ -1,0 +1,464 @@
+{
+  "source": "biorxiv",
+  "source_id": "10.64898/2026.11.29.770058",
+  "title": "CGLR-PLA: Chemistry-Guided Local Rewiring and Geometry-Aware Interaction Representation for Protein–Ligand Binding Affinity Prediction",
+  "doi": "10.64898/2026.11.29.770058",
+  "abstract": "Predicting protein–ligand binding affinity is an important task in drug discovery. However, effectively combining chemical compatibility and spatial proximity in graph construction, while retaining distinct molecular and interaction representations, remains a modeling challenge. In this study, we propose CGLR-PLA, a structure-based framework integrating chemistry-guided local rewiring, geometry-aware graph encoding, and decoupled molecular and interaction readout. The proposed rewiring strategy uses chemical compatibility to determine ligand-specific intermolecular degrees and spatial proximity to select neighboring pocket atoms, so that contacts associated with recognized interaction patterns and contacts selected by proximity alone coexist in the same graph. A geometry-aware graph encoder learns atom-level representations from the resulting unified complex graph. A decoupled readout then separately aggregates ligand, pocket, and intermolecular contact representations for binding affinity prediction. Experimental results on CASF-2016, CASF-2013, and CSAR-HiQ subset show that CGLR-PLA performs favorably against the evaluated baseline methods in both predictive accuracy and affinity ranking. Ablation studies further support the contributions of chemistry-guided graph construction, geometry-aware encoding, and decoupled readout to the overall predictive performance.",
+  "authors": [
+    "Jingzhuo Ding",
+    "Marko Zolo Gozano Untalan",
+    "Xueer Zhang",
+    "Danilo Vasconcellos Vargas"
+  ],
+  "published_date": "2026-12-01",
+  "updated_date": "2026-12-01T12:00:15Z",
+  "journal": "bioRxiv",
+  "category": "Bioinformatics",
+  "landing_url": "https://www.biorxiv.org/content/10.64898/2026.11.29.770058",
+  "pdf_url": "https://www.biorxiv.org/content/10.64898/2026.11.29.770058.full.pdf",
+  "pdf_path": "",
+  "pdf_downloaded": false,
+  "query": "(\"intrinsically disordered protein\" OR \"intrinsically disordered region\" OR \"intrinsically disordered\" OR \"disordered protein\" OR \"natively unfolded\" OR \"unstructured protein\" OR \"biomolecular condensate\") AND (\"protein-protein interaction\" OR interaction OR interact OR bind OR complex OR partner OR interface) AND (\"deep learning\" OR \"machine learning\" OR \"neural network\" OR \"graph neural network\" OR \"language model\" OR transformer OR \"diffusion model\" OR generative OR \"flow matching\" OR \"molecular dynamics\" OR simulation OR docking OR \"binding affinity\" OR prediction OR alphafold OR esmfold OR rosetta)",
+  "version": "",
+  "keywords": [
+    "Bioinformatics"
+  ],
+  "extra": {
+    "publisher": "openRxiv",
+    "prefix": "10.64898",
+    "type": "posted-content",
+    "group_title": "Bioinformatics",
+    "raw_record": {
+      "institution": [
+        {
+          "name": "bioRxiv"
+        }
+      ],
+      "indexed": {
+        "date-parts": [
+          [
+            2026,
+            12,
+            4
+          ]
+        ],
+        "date-time": "2026-12-04T19:06:45Z",
+        "timestamp": 1796411205788,
+        "version": "4.11.3"
+      },
+      "posted": {
+        "date-parts": [
+          [
+            2026,
+            12,
+            1
+          ]
+        ]
+      },
+      "group-title": "Bioinformatics",
+      "reference-count": 32,
+      "publisher": "openRxiv",
+      "license": [
+        {
+          "start": {
+            "date-parts": [
+              [
+                2026,
+                12,
+                1
+              ]
+            ],
+            "date-time": "2026-12-01T00:00:00Z",
+            "timestamp": 1796083200000
+          },
+          "content-version": "vor",
+          "delay-in-days": 0,
+          "URL": "http://creativecommons.org/licenses/by-nc-nd/4.0/"
+        }
+      ],
+      "funder": [
+        {
+          "name": "JSPS Grant-in-Aid for Challenging Exploratory Research",
+          "award": [
+            "JP25K22833"
+          ],
+          "award-info": [
+            {
+              "award-number": [
+                "JP25K22833"
+              ]
+            }
+          ]
+        },
+        {
+          "name": "JSPS Research on Academic Transformation Areas",
+          "award": [
+            "JP22H05194"
+          ],
+          "award-info": [
+            {
+              "award-number": [
+                "JP22H05194"
+              ]
+            }
+          ]
+        }
+      ],
+      "content-domain": {
+        "domain": [],
+        "crossmark-restriction": false
+      },
+      "accepted": {
+        "date-parts": [
+          [
+            2026,
+            12,
+            1
+          ]
+        ]
+      },
+      "abstract": "<jats:title>Abstract</jats:title>\n                <jats:p>Predicting protein–ligand binding affinity is an important task in drug discovery. However, effectively combining chemical compatibility and spatial proximity in graph construction, while retaining distinct molecular and interaction representations, remains a modeling challenge. In this study, we propose CGLR-PLA, a structure-based framework integrating chemistry-guided local rewiring, geometry-aware graph encoding, and decoupled molecular and interaction readout. The proposed rewiring strategy uses chemical compatibility to determine ligand-specific intermolecular degrees and spatial proximity to select neighboring pocket atoms, so that contacts associated with recognized interaction patterns and contacts selected by proximity alone coexist in the same graph. A geometry-aware graph encoder learns atom-level representations from the resulting unified complex graph. A decoupled readout then separately aggregates ligand, pocket, and intermolecular contact representations for binding affinity prediction. Experimental results on CASF-2016, CASF-2013, and CSAR-HiQ subset show that CGLR-PLA performs favorably against the evaluated baseline methods in both predictive accuracy and affinity ranking. Ablation studies further support the contributions of chemistry-guided graph construction, geometry-aware encoding, and decoupled readout to the overall predictive performance.</jats:p>",
+      "DOI": "10.64898/2026.11.29.770058",
+      "type": "posted-content",
+      "created": {
+        "date-parts": [
+          [
+            2026,
+            12,
+            1
+          ]
+        ],
+        "date-time": "2026-12-01T12:00:15Z",
+        "timestamp": 1796126415000
+      },
+      "source": "Crossref",
+      "is-referenced-by-count": 0,
+      "title": [
+        "CGLR-PLA: Chemistry-Guided Local Rewiring and Geometry-Aware Interaction Representation for Protein–Ligand Binding Affinity Prediction"
+      ],
+      "prefix": "10.64898",
+      "author": [
+        {
+          "ORCID": "https://orcid.org/0009-0002-4862-9564",
+          "authenticated-orcid": false,
+          "given": "Jingzhuo",
+          "family": "Ding",
+          "sequence": "first",
+          "affiliation": [
+            {
+              "name": "Department of Information Science and Technology, Kyushu University"
+            }
+          ],
+          "role": [
+            {
+              "vocabulary": "crossref",
+              "role": "author"
+            }
+          ]
+        },
+        {
+          "given": "Marko Zolo Gozano",
+          "family": "Untalan",
+          "sequence": "additional",
+          "affiliation": [
+            {
+              "name": "Department of Information Science and Technology, Kyushu University"
+            }
+          ],
+          "role": [
+            {
+              "vocabulary": "crossref",
+              "role": "author"
+            }
+          ]
+        },
+        {
+          "given": "Xueer",
+          "family": "Zhang",
+          "sequence": "additional",
+          "affiliation": [
+            {
+              "name": "Department of Information Science and Technology, Kyushu University"
+            }
+          ],
+          "role": [
+            {
+              "vocabulary": "crossref",
+              "role": "author"
+            }
+          ]
+        },
+        {
+          "ORCID": "https://orcid.org/0000-0001-7442-1279",
+          "authenticated-orcid": false,
+          "given": "Danilo Vasconcellos",
+          "family": "Vargas",
+          "sequence": "additional",
+          "affiliation": [
+            {
+              "name": "Department of Information Science and Technology, Kyushu University"
+            }
+          ],
+          "role": [
+            {
+              "vocabulary": "crossref",
+              "role": "author"
+            }
+          ]
+        }
+      ],
+      "member": "54368",
+      "reference": [
+        {
+          "key": "2026120410401299000_2026.11.29.770058v1.1",
+          "doi-asserted-by": "publisher",
+          "DOI": "10.1111/j.1476-5381.2010.01127.x"
+        },
+        {
+          "key": "2026120410401299000_2026.11.29.770058v1.2",
+          "doi-asserted-by": "publisher",
+          "DOI": "10.1038/nrd4486"
+        },
+        {
+          "key": "2026120410401299000_2026.11.29.770058v1.3",
+          "doi-asserted-by": "publisher",
+          "DOI": "10.1038/nrd.2016.123"
+        },
+        {
+          "key": "2026120410401299000_2026.11.29.770058v1.4",
+          "doi-asserted-by": "publisher",
+          "DOI": "10.1021/acs.jcim.7b00564"
+        },
+        {
+          "key": "2026120410401299000_2026.11.29.770058v1.5",
+          "doi-asserted-by": "publisher",
+          "DOI": "10.1124/pr.112.007336"
+        },
+        {
+          "key": "2026120410401299000_2026.11.29.770058v1.6",
+          "doi-asserted-by": "crossref",
+          "first-page": "389",
+          "DOI": "10.1146/annurev-biochem-030222-120000",
+          "article-title": "The art and science of molecular docking",
+          "volume": "93",
+          "year": "2024",
+          "journal-title": "Annual review of biochemistry"
+        },
+        {
+          "key": "2026120410401299000_2026.11.29.770058v1.7",
+          "doi-asserted-by": "publisher",
+          "DOI": "10.1021/acs.accounts.6b00491"
+        },
+        {
+          "key": "2026120410401299000_2026.11.29.770058v1.8",
+          "doi-asserted-by": "publisher",
+          "DOI": "10.1021/acs.jcim.8b00582"
+        },
+        {
+          "key": "2026120410401299000_2026.11.29.770058v1.9",
+          "doi-asserted-by": "publisher",
+          "DOI": "10.1093/bioinformatics/btq112"
+        },
+        {
+          "key": "2026120410401299000_2026.11.29.770058v1.10",
+          "doi-asserted-by": "publisher",
+          "DOI": "10.1021/acs.jcim.7b00650"
+        },
+        {
+          "key": "2026120410401299000_2026.11.29.770058v1.11",
+          "doi-asserted-by": "publisher",
+          "DOI": "10.1093/bioinformatics/bty374"
+        },
+        {
+          "key": "2026120410401299000_2026.11.29.770058v1.12",
+          "doi-asserted-by": "publisher",
+          "DOI": "10.1093/bioinformatics/bty593"
+        },
+        {
+          "key": "2026120410401299000_2026.11.29.770058v1.13",
+          "doi-asserted-by": "publisher",
+          "DOI": "10.1093/bioinformatics/btaa921"
+        },
+        {
+          "key": "2026120410401299000_2026.11.29.770058v1.14",
+          "first-page": "852",
+          "article-title": "AttentionDTA: Drug–target binding affinity prediction by sequence-based deep learning with attention mechanism",
+          "volume": "20",
+          "year": "2022",
+          "journal-title": "IEEE/ACM transactions on computational biology and bioinformatics"
+        },
+        {
+          "key": "2026120410401299000_2026.11.29.770058v1.15",
+          "doi-asserted-by": "crossref",
+          "first-page": "1211",
+          "DOI": "10.1021/acs.jcim.4c01893",
+          "article-title": "Mutualdta: An interpretable drug–target affinity prediction model leveraging pretrained models and mutual attention",
+          "volume": "65",
+          "year": "2025",
+          "journal-title": "Journal of Chemical Information and Modeling"
+        },
+        {
+          "key": "2026120410401299000_2026.11.29.770058v1.16",
+          "doi-asserted-by": "publisher",
+          "DOI": "10.1093/bib/bbab506"
+        },
+        {
+          "key": "2026120410401299000_2026.11.29.770058v1.17",
+          "doi-asserted-by": "crossref",
+          "first-page": "1520",
+          "DOI": "10.1021/acscentsci.8b00507",
+          "article-title": "PotentialNet for molecular property prediction",
+          "volume": "4",
+          "year": "2018",
+          "journal-title": "ACS central science"
+        },
+        {
+          "key": "2026120410401299000_2026.11.29.770058v1.18",
+          "doi-asserted-by": "publisher",
+          "DOI": "10.1021/acs.jmedchem.1c01830"
+        },
+        {
+          "key": "2026120410401299000_2026.11.29.770058v1.19",
+          "doi-asserted-by": "crossref",
+          "first-page": "2020",
+          "DOI": "10.1021/acs.jpclett.2c03906",
+          "article-title": "Geometric interaction graph neural network for predicting protein–ligand binding affinities from 3d structures (gign)",
+          "volume": "14",
+          "year": "2023",
+          "journal-title": "The journal of physical chemistry letters"
+        },
+        {
+          "key": "2026120410401299000_2026.11.29.770058v1.20",
+          "doi-asserted-by": "publisher",
+          "DOI": "10.1021/acs.jcim.4c00311"
+        },
+        {
+          "key": "2026120410401299000_2026.11.29.770058v1.21",
+          "doi-asserted-by": "crossref",
+          "unstructured": "Liu, J. ; Mehmood, A. ; Liu, H. ; Liu, Y. ; Wei, D. ; Li, D. PRGNet: a Parallel Residual Graph Network for enhanced drug-target binding affinity prediction. BMC genomics 2026.",
+          "DOI": "10.1186/s12864-026-12848-y"
+        },
+        {
+          "key": "2026120410401299000_2026.11.29.770058v1.22",
+          "doi-asserted-by": "publisher",
+          "DOI": "10.1093/nar/gkv315"
+        },
+        {
+          "key": "2026120410401299000_2026.11.29.770058v1.23",
+          "doi-asserted-by": "crossref",
+          "first-page": "72",
+          "DOI": "10.1186/s13321-021-00548-6",
+          "article-title": "ProLIF: a library to encode molecular interactions as fingerprints",
+          "volume": "13",
+          "year": "2021",
+          "journal-title": "Journal of cheminformatics"
+        },
+        {
+          "key": "2026120410401299000_2026.11.29.770058v1.24",
+          "doi-asserted-by": "publisher",
+          "DOI": "10.1021/acs.chemrev.5c00461"
+        },
+        {
+          "key": "2026120410401299000_2026.11.29.770058v1.25",
+          "doi-asserted-by": "crossref",
+          "first-page": "15181",
+          "DOI": "10.1109/TNNLS.2025.3547300",
+          "article-title": "Local–global structure-aware geometric equivariant graph representation learning for predicting protein–ligand binding affinity",
+          "volume": "36",
+          "year": "2025",
+          "journal-title": "IEEE Transactions on Neural Networks and Learning Systems"
+        },
+        {
+          "key": "2026120410401299000_2026.11.29.770058v1.26",
+          "unstructured": "Satorras, V. G. ; Hoogeboom, E. ; Welling, M. In International conference on machine learning, 2021, pp 9323–9332."
+        },
+        {
+          "key": "2026120410401299000_2026.11.29.770058v1.27",
+          "doi-asserted-by": "crossref",
+          "first-page": "2083",
+          "DOI": "10.1039/D4DD00403E",
+          "article-title": "DeepRLI: a multi-objective framework for universal protein–ligand interaction prediction",
+          "volume": "4",
+          "year": "2025",
+          "journal-title": "Digital Discovery"
+        },
+        {
+          "key": "2026120410401299000_2026.11.29.770058v1.28",
+          "doi-asserted-by": "crossref",
+          "first-page": "3661",
+          "DOI": "10.1039/D1SC06946B",
+          "article-title": "PIGNet: a physics-informed deep learning model toward generalized drug–target interaction predictions",
+          "volume": "13",
+          "year": "2022",
+          "journal-title": "Chemical Science"
+        },
+        {
+          "key": "2026120410401299000_2026.11.29.770058v1.29",
+          "doi-asserted-by": "publisher",
+          "DOI": "10.1093/bioinformatics/btu626"
+        },
+        {
+          "key": "2026120410401299000_2026.11.29.770058v1.30",
+          "doi-asserted-by": "publisher",
+          "DOI": "10.1021/acs.jcim.8b00545"
+        },
+        {
+          "key": "2026120410401299000_2026.11.29.770058v1.31",
+          "doi-asserted-by": "publisher",
+          "DOI": "10.1021/ci500080q"
+        },
+        {
+          "key": "2026120410401299000_2026.11.29.770058v1.32",
+          "doi-asserted-by": "publisher",
+          "DOI": "10.1021/ci4000486"
+        }
+      ],
+      "link": [
+        {
+          "URL": "https://syndication.highwire.org/content/doi/10.64898/2026.11.29.770058",
+          "content-type": "unspecified",
+          "content-version": "vor",
+          "intended-application": "similarity-checking"
+        }
+      ],
+      "deposited": {
+        "date-parts": [
+          [
+            2026,
+            12,
+            4
+          ]
+        ],
+        "date-time": "2026-12-04T18:40:20Z",
+        "timestamp": 1796409620000
+      },
+      "score": 56.52473,
+      "resource": {
+        "primary": {
+          "URL": "http://biorxiv.org/lookup/doi/10.64898/2026.11.29.770058"
+        }
+      },
+      "issued": {
+        "date-parts": [
+          [
+            2026,
+            12,
+            1
+          ]
+        ]
+      },
+      "references-count": 32,
+      "URL": "https://doi.org/10.64898/2026.11.29.770058",
+      "published": {
+        "date-parts": [
+          [
+            2026,
+            12,
+            1
+          ]
+        ]
+      },
+      "subtype": "preprint"
+    }
+  }
+}

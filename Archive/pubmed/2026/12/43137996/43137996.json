@@ -1,0 +1,226 @@
+{
+  "identity": {
+    "pmid": "43137996",
+    "doi": "10.1080/07391102.2026.2764732",
+    "title": "Deciphering the structural and dynamic basis of RIPK1 interactivity: linking intrinsic disorder, biomolecular condensation, and oligomerization."
+  },
+  "content": {
+    "abstract": "Receptor-interacting protein kinase 1 (RIPK1) is a central regulator of inflammation, cell survival, apoptosis, and necroptosis. However, the structural features underlying its dynamic interactions and higher-order assembly remain incompletely understood. Here, we employed an integrative computational approach to investigate the structural organization, phase-separation propensity, and oligomerization behavior of mouse RIPK1. Disorder prediction using RIDAO and D(2)P(2) identified a prominent intrinsically disordered region (IDR) within the central portion of RIPK1, enriched in molecular recognition features (MoRFs) and potential post-translational modification sites, suggesting a capacity for dynamic and multivalent interactions. Consistently, FuzDrop analysis revealed a high propensity for liquid-liquid phase separation (LLPS), suggesting that RIPK1 may contribute to biomolecular condensate formation. Furthermore, protein-protein interaction network analysis using STRING demonstrated extensive connectivity with key regulators of apoptosis, necroptosis, and inflammatory signaling. Comparative disorder profiling also revealed elevated intrinsic disorder among several RIPK1 interaction partners. To investigate the structural basis of RIPK1 self-association, AlphaFold modeling and RING v4.0 interaction analysis were performed. The predicted oligomeric assembly suggested a tetramer stabilized by intermolecular interactions with distinct physicochemical properties. Electrostatic interactions and salt bridges were predominantly concentrated at kinase-domain interfaces, whereas hydrophobic and aromatic interactions were enriched within the RHIM-containing region. These patterns are consistent with established mechanisms of RHIM-mediated oligomerization and necrosome assembly. Collectively, our findings suggest that intrinsic disorder, phase-separation propensity, and multivalent intermolecular interactions may jointly regulate RIPK1 oligomerization and signaling-complex function, providing a structural framework linking RIPK1 assembly, biomolecular condensation, and necroptotic signaling.",
+    "keywords": [
+      "RHIM",
+      "RIPK1",
+      "biomolecular condensates",
+      "intrinsically disordered regions",
+      "liquid-liquid phase separation",
+      "necroptosis",
+      "oligomerization"
+    ],
+    "mesh_terms": [],
+    "pub_types": [
+      "Journal Article"
+    ]
+  },
+  "contributors": {
+    "medline": {
+      "full_names": [
+        "Rezaei, Shokouh",
+        "Sefidbakht, Yahya",
+        "Uversky, Vladimir N",
+        "Hosseinkhani, Saman"
+      ],
+      "short_names": [
+        "Rezaei S",
+        "Sefidbakht Y",
+        "Uversky VN",
+        "Hosseinkhani S"
+      ],
+      "auids": [],
+      "affiliations": [
+        "Department of Biochemistry, Faculty of Biological Sciences, Tarbiat Modares University, Tehran, Iran.",
+        "Protein Research Center, Shahid Beheshti University, Tehran, Iran.",
+        "Department of Biochemistry and Bioprocess Engineering, Faculty of Life Sciences and Biotechnology, Shahid Beheshti University, Tehran, Iran.",
+        "Department of Molecular Medicine, Morsani College of Medicine, University of South Florida, Tampa, FL, USA.",
+        "Department of Biochemistry, Faculty of Biological Sciences, Tarbiat Modares University, Tehran, Iran."
+      ]
+    },
+    "xml": [
+      {
+        "full_name": "Rezaei, Shokouh",
+        "short_name": "Rezaei S",
+        "identifiers": [],
+        "affiliations": [
+          "Department of Biochemistry, Faculty of Biological Sciences, Tarbiat Modares University, Tehran, Iran."
+        ]
+      },
+      {
+        "full_name": "Sefidbakht, Yahya",
+        "short_name": "Sefidbakht Y",
+        "identifiers": [],
+        "affiliations": [
+          "Protein Research Center, Shahid Beheshti University, Tehran, Iran.",
+          "Department of Biochemistry and Bioprocess Engineering, Faculty of Life Sciences and Biotechnology, Shahid Beheshti University, Tehran, Iran."
+        ]
+      },
+      {
+        "full_name": "Uversky, Vladimir N",
+        "short_name": "Uversky VN",
+        "identifiers": [],
+        "affiliations": [
+          "Department of Molecular Medicine, Morsani College of Medicine, University of South Florida, Tampa, FL, USA."
+        ]
+      },
+      {
+        "full_name": "Hosseinkhani, Saman",
+        "short_name": "Hosseinkhani S",
+        "identifiers": [],
+        "affiliations": [
+          "Department of Biochemistry, Faculty of Biological Sciences, Tarbiat Modares University, Tehran, Iran."
+        ]
+      }
+    ]
+  },
+  "source": {
+    "journal_title": [
+      "Journal of biomolecular structure & dynamics"
+    ],
+    "journal_abbrev": [
+      "J Biomol Struct Dyn"
+    ],
+    "pub_date": "2026 Dec 4",
+    "pub_year": "2026",
+    "pub_types": [
+      "Journal Article"
+    ]
+  },
+  "metadata": {
+    "entrez_date": "2026/12/04 17:29",
+    "fetched_at": "2026-12-06 10:03:13"
+  },
+  "links": {
+    "cites": [],
+    "refs": [],
+    "similar": [
+      "43137996",
+      "42475469",
+      "40240880",
+      "42585785",
+      "24902904",
+      "41524628",
+      "39979561",
+      "37626310",
+      "38272024",
+      "40723369",
+      "42850283",
+      "34090478",
+      "40799657",
+      "43039090",
+      "30504227",
+      "42786417",
+      "31287416",
+      "42336922",
+      "41169547",
+      "39143113",
+      "42790799",
+      "42939636",
+      "33539010",
+      "42290021",
+      "43002027",
+      "41457474",
+      "38873940",
+      "23912807",
+      "42106138",
+      "33139563",
+      "38744293",
+      "42819410",
+      "34737230",
+      "42391880",
+      "42647377",
+      "36768473",
+      "42437078",
+      "40588121",
+      "38526948",
+      "41206632",
+      "29352166",
+      "40952585",
+      "42159288",
+      "29511089",
+      "38719029",
+      "34179096",
+      "43031504",
+      "34291921",
+      "41780630",
+      "42793072",
+      "40407495",
+      "41415414",
+      "42806048",
+      "41855259",
+      "40616404",
+      "41433062",
+      "42913489",
+      "27819681",
+      "34074792",
+      "41337585",
+      "41480717",
+      "27819682",
+      "34311273",
+      "32371601",
+      "33076213",
+      "35858757",
+      "38252962",
+      "40748104",
+      "41544898",
+      "40481689",
+      "41363845",
+      "41930927",
+      "37961422",
+      "39342654",
+      "32936641",
+      "33627133",
+      "39799497",
+      "33078839",
+      "38446881",
+      "42202935",
+      "36040212",
+      "42364125",
+      "40956882",
+      "40441156",
+      "37510380",
+      "42438122",
+      "33311474",
+      "29681455",
+      "42574272",
+      "37738977",
+      "32039207",
+      "35806385",
+      "41988074",
+      "42610649",
+      "35142991",
+      "28085133",
+      "37579155",
+      "30442927",
+      "42230638",
+      "33462412"
+    ],
+    "review": [
+      "43137996",
+      "40723369",
+      "42790799",
+      "42939636",
+      "42437078",
+      "41206632",
+      "43031504",
+      "34291921",
+      "40616404",
+      "42913489",
+      "41480717",
+      "34311273",
+      "41544898",
+      "33078839",
+      "35142991"
+    ],
+    "pmc": [],
+    "entrez": {},
+    "external": [],
+    "text_mined": []
+  }
+}

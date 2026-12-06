@@ -1,0 +1,253 @@
+{
+  "identity": {
+    "pmid": "43117812",
+    "doi": "10.1073/pnas.2615882123",
+    "title": "Molecular origins of heterogeneous aging and spatial organization in RNA condensates."
+  },
+  "content": {
+    "abstract": "The molecular origins of aging of biomolecular condensates, which play a central role in cellular organization, is poorly understood. Here, we use coarse-grained molecular simulations to investigate how RNA sequence and chain connectivity govern condensate aging over extended timescales. Condensates formed by CAG-repeat RNA undergo pronounced aging characterized by progressive dynamical slowing, loss of ergodicity, and the emergence of two distinct relaxation timescales. Aging proceeds heterogeneously in space, giving rise to a dynamically arrested, solid-like core surrounded by a more fluid shell. We demonstrate that aging is driven by sequence-encoded base pairing that favors RNA expansion, alignment, and the formation of a dense interchain interaction network. These structural changes lead to increased topological entanglement, stabilizing long-lived conformations and reinforcing dynamic arrest in the condensate interior. Strikingly, a scrambled sequence with identical composition remains largely liquid-like. Our results establish RNA sequence patterning as a key determinant not only of phase separation but also of condensate aging and spatial organization. These findings provide a molecular framework for understanding the persistence and solidification of repeat RNA assemblies observed in diseases and suggest general physical principles by which entangled polymer networks drive aging in biomolecular condensates.",
+    "keywords": [
+      "RNA structure",
+      "condensate aging",
+      "entanglement",
+      "molecular modeling",
+      "phase separation"
+    ],
+    "mesh_terms": [
+      "*RNA/chemistry",
+      "*Biomolecular Condensates/chemistry",
+      "Nucleic Acid Conformation",
+      "Phase Separation",
+      "Molecular Dynamics Simulation",
+      "Base Pairing",
+      "Models, Molecular"
+    ],
+    "pub_types": [
+      "Journal Article"
+    ]
+  },
+  "contributors": {
+    "medline": {
+      "full_names": [
+        "Mohanta, Dibyajyoti",
+        "Zhang, Heyang",
+        "Thirumalai, D",
+        "Nguyen, Hung T"
+      ],
+      "short_names": [
+        "Mohanta D",
+        "Zhang H",
+        "Thirumalai D",
+        "Nguyen HT"
+      ],
+      "auids": [
+        "ORCID: 0000-0002-0118-6965",
+        "ORCID: 0009-0002-7459-1280",
+        "ORCID: 0000-0003-1801-5924",
+        "ORCID: 0009-0003-4838-7734"
+      ],
+      "affiliations": [
+        "Department of Chemistry, State University of New York at Buffalo, Buffalo, NY 14260. ROR: https://ror.org/01q1z8k08",
+        "Department of Chemistry, State University of New York at Buffalo, Buffalo, NY 14260. ROR: https://ror.org/01q1z8k08",
+        "Department of Chemistry, The University of Texas at Austin, Austin, TX 78712. ROR: https://ror.org/00hj54h04",
+        "Department of Chemistry, State University of New York at Buffalo, Buffalo, NY 14260. ROR: https://ror.org/01q1z8k08",
+        "Institute for Artificial Intelligence and Data Science, State University of New York at Buffalo, Buffalo, NY 14260. ROR: https://ror.org/01q1z8k08"
+      ]
+    },
+    "xml": [
+      {
+        "full_name": "Mohanta, Dibyajyoti",
+        "short_name": "Mohanta D",
+        "identifiers": [
+          "0000-0002-0118-6965"
+        ],
+        "affiliations": [
+          "Department of Chemistry, State University of New York at Buffalo, Buffalo, NY 14260."
+        ]
+      },
+      {
+        "full_name": "Zhang, Heyang",
+        "short_name": "Zhang H",
+        "identifiers": [
+          "0009-0002-7459-1280"
+        ],
+        "affiliations": [
+          "Department of Chemistry, State University of New York at Buffalo, Buffalo, NY 14260."
+        ]
+      },
+      {
+        "full_name": "Thirumalai, D",
+        "short_name": "Thirumalai D",
+        "identifiers": [
+          "0000-0003-1801-5924"
+        ],
+        "affiliations": [
+          "Department of Chemistry, The University of Texas at Austin, Austin, TX 78712."
+        ]
+      },
+      {
+        "full_name": "Nguyen, Hung T",
+        "short_name": "Nguyen HT",
+        "identifiers": [
+          "0009-0003-4838-7734"
+        ],
+        "affiliations": [
+          "Department of Chemistry, State University of New York at Buffalo, Buffalo, NY 14260.",
+          "Institute for Artificial Intelligence and Data Science, State University of New York at Buffalo, Buffalo, NY 14260."
+        ]
+      }
+    ]
+  },
+  "source": {
+    "journal_title": [
+      "Proceedings of the National Academy of Sciences of the United States of America"
+    ],
+    "journal_abbrev": [
+      "Proc Natl Acad Sci U S A"
+    ],
+    "pub_date": "2026 Dec 8",
+    "pub_year": "2026",
+    "pub_types": [
+      "Journal Article"
+    ]
+  },
+  "metadata": {
+    "entrez_date": "2026/12/01 17:35",
+    "fetched_at": "2026-12-06 10:03:13"
+  },
+  "links": {
+    "cites": [],
+    "refs": [],
+    "similar": [
+      "43117812",
+      "41670285",
+      "40954121",
+      "40985078",
+      "35727989",
+      "42878016",
+      "40203038",
+      "41129218",
+      "39605385",
+      "41481439",
+      "40108179",
+      "43112215",
+      "42475469",
+      "37194953",
+      "42223083",
+      "41187075",
+      "36883003",
+      "41575805",
+      "38383656",
+      "40661423",
+      "40172489",
+      "40603603",
+      "42788291",
+      "34129784",
+      "23912807",
+      "39636939",
+      "40009520",
+      "42550103",
+      "41017414",
+      "43018158",
+      "40196628",
+      "40335475",
+      "42456205",
+      "39591652",
+      "35501484",
+      "41867831",
+      "42055532",
+      "42789225",
+      "42975940",
+      "41524628",
+      "36175408",
+      "42126444",
+      "34706977",
+      "40782375",
+      "41933903",
+      "41094266",
+      "39578406",
+      "42358691",
+      "42689411",
+      "39807887",
+      "42283756",
+      "37408305",
+      "42146575",
+      "41739144",
+      "43046224",
+      "39866835",
+      "40766493",
+      "41279444",
+      "42573943",
+      "36993212",
+      "41850298",
+      "33558506",
+      "34090478",
+      "42517612",
+      "42607901",
+      "37252985",
+      "39366355",
+      "41238911",
+      "41691373",
+      "41480717",
+      "36191226",
+      "40539511",
+      "41645509",
+      "38832749",
+      "42759629",
+      "42190656",
+      "37549257",
+      "40195119",
+      "41540001",
+      "42965002",
+      "42634344",
+      "41118627",
+      "42081454",
+      "40730570",
+      "38429263",
+      "42856099",
+      "35108264",
+      "38915678",
+      "39070659",
+      "41343645",
+      "40614690",
+      "41957206",
+      "40664121",
+      "39505326",
+      "36227474",
+      "39075031",
+      "37470705",
+      "38649740",
+      "36350032",
+      "38363841"
+    ],
+    "review": [
+      "43117812",
+      "42878016",
+      "41575805",
+      "40172489",
+      "34129784",
+      "42456205",
+      "34706977",
+      "42689411",
+      "43046224",
+      "42573943",
+      "39366355",
+      "41480717",
+      "40614690",
+      "41957206",
+      "40664121"
+    ],
+    "pmc": [],
+    "entrez": {},
+    "external": [
+      {
+        "url": "https://www.pnas.org/doi/10.1073/pnas.2615882123?url_ver=Z39.88-2003&rfr_id=ori:rid:crossref.org&rfr_dat=cr_pub  0pubmed",
+        "provider": "Atypon",
+        "category": "Full Text Sources",
+        "attribute": "subscription/membership/fee required",
+        "linkname": ""
+      }
+    ],
+    "text_mined": []
+  }
+}

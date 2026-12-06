@@ -1,0 +1,253 @@
+{
+  "identity": {
+    "pmid": "43118636",
+    "doi": "10.1016/j.cbpa.2026.102827",
+    "title": "RNA G-quadruplex-binding proteins: emerging biological principles and discovery strategies."
+  },
+  "content": {
+    "abstract": "RNA G-quadruplexes (rG4s) are dynamic non-canonical RNA structures that recruit rG4-binding proteins (rG4BPs) to orchestrate post-transcriptional gene regulation through structural remodeling, effector recruitment, and multivalent interactions. Dysregulated rG4BP-RNA networks drive pathological processes, including aberrant translation, toxic protein aggregation, and pathological phase transitions in cancer, neurodegeneration, and viral infections. Recent methodological advances, including proximity labeling strategies, degradation-based profiling, and deep learning prediction frameworks, have enabled the systematic discovery of rG4BPs across species, cell types, and subcellular compartments. These approaches have revealed functionally diverse rG4BPs that regulate translation, RNA stability, alternative splicing, and biomolecular phase separation, thereby revealing context-dependent roles in chromatin-associated RNA metabolism and stress-responsive condensate assembly in cells. This review first explores the emerging mechanistic principles governing rG4-rG4BP interactions and their therapeutic potential in disease-associated RNA networks, followed by a comprehensive summary of state-of-the-art experimental and computational strategies for rG4BP identification.",
+    "keywords": [],
+    "mesh_terms": [],
+    "pub_types": [
+      "Journal Article",
+      "Review"
+    ]
+  },
+  "contributors": {
+    "medline": {
+      "full_names": [
+        "Feng, Ying",
+        "Zhou, Yicen",
+        "Yan, Jian",
+        "Kwok, Chun Kit"
+      ],
+      "short_names": [
+        "Feng Y",
+        "Zhou Y",
+        "Yan J",
+        "Kwok CK"
+      ],
+      "auids": [],
+      "affiliations": [
+        "Department of Chemistry and State Key Laboratory of Marine Environmental Health, City University of Hong Kong, Hong Kong SAR, 999077, China.",
+        "Department of Biomedical Sciences, College of Biomedicine, City University of Hong Kong, Hong Kong SAR, 999077, China.",
+        "Department of Biomedical Sciences, College of Biomedicine, City University of Hong Kong, Hong Kong SAR, 999077, China; Shenzhen Research Institute of City University of Hong Kong, Shenzhen 518057, China. Electronic address: jian.yan@cityu.edu.hk.",
+        "Department of Chemistry and State Key Laboratory of Marine Environmental Health, City University of Hong Kong, Hong Kong SAR, 999077, China; Shenzhen Research Institute of City University of Hong Kong, Shenzhen 518057, China. Electronic address: ckkwok42@cityu.edu.hk."
+      ]
+    },
+    "xml": [
+      {
+        "full_name": "Feng, Ying",
+        "short_name": "Feng Y",
+        "identifiers": [],
+        "affiliations": [
+          "Department of Chemistry and State Key Laboratory of Marine Environmental Health, City University of Hong Kong, Hong Kong SAR, 999077, China."
+        ]
+      },
+      {
+        "full_name": "Zhou, Yicen",
+        "short_name": "Zhou Y",
+        "identifiers": [],
+        "affiliations": [
+          "Department of Biomedical Sciences, College of Biomedicine, City University of Hong Kong, Hong Kong SAR, 999077, China."
+        ]
+      },
+      {
+        "full_name": "Yan, Jian",
+        "short_name": "Yan J",
+        "identifiers": [],
+        "affiliations": [
+          "Department of Biomedical Sciences, College of Biomedicine, City University of Hong Kong, Hong Kong SAR, 999077, China; Shenzhen Research Institute of City University of Hong Kong, Shenzhen 518057, China. Electronic address: jian.yan@cityu.edu.hk."
+        ]
+      },
+      {
+        "full_name": "Kwok, Chun Kit",
+        "short_name": "Kwok CK",
+        "identifiers": [],
+        "affiliations": [
+          "Department of Chemistry and State Key Laboratory of Marine Environmental Health, City University of Hong Kong, Hong Kong SAR, 999077, China; Shenzhen Research Institute of City University of Hong Kong, Shenzhen 518057, China. Electronic address: ckkwok42@cityu.edu.hk."
+        ]
+      }
+    ]
+  },
+  "source": {
+    "journal_title": [
+      "Current opinion in chemical biology"
+    ],
+    "journal_abbrev": [
+      "Curr Opin Chem Biol"
+    ],
+    "pub_date": "2026 Dec 1",
+    "pub_year": "2026",
+    "pub_types": [
+      "Journal Article",
+      "Review"
+    ]
+  },
+  "metadata": {
+    "entrez_date": "2026/12/01 23:32",
+    "fetched_at": "2026-12-06 10:03:13"
+  },
+  "links": {
+    "cites": [],
+    "refs": [],
+    "similar": [
+      "43118636",
+      "43098244",
+      "41964251",
+      "40608121",
+      "42475469",
+      "41475447",
+      "41673894",
+      "41712756",
+      "36243987",
+      "43055515",
+      "31964733",
+      "38521588",
+      "39940956",
+      "39555660",
+      "42828052",
+      "39883012",
+      "37479077",
+      "42790799",
+      "38341346",
+      "41591846",
+      "30591072",
+      "34904666",
+      "36124670",
+      "42474060",
+      "42437078",
+      "36350614",
+      "41278651",
+      "41794289",
+      "42635121",
+      "41996289",
+      "29129743",
+      "36827365",
+      "38519458",
+      "32165252",
+      "42117819",
+      "37720552",
+      "40971668",
+      "42272138",
+      "42913489",
+      "29967010",
+      "23912807",
+      "41920009",
+      "40473419",
+      "41191214",
+      "43090024",
+      "30256975",
+      "42738840",
+      "42536048",
+      "42246097",
+      "41867855",
+      "42736456",
+      "40304181",
+      "41383708",
+      "38103641",
+      "42363764",
+      "41388191",
+      "36372875",
+      "42372837",
+      "40451393",
+      "33721024",
+      "43041063",
+      "39187110",
+      "42126415",
+      "41399527",
+      "39303698",
+      "34614161",
+      "42364309",
+      "42589434",
+      "41279901",
+      "39922486",
+      "33303320",
+      "36639366",
+      "40902005",
+      "30507959",
+      "40556776",
+      "42276972",
+      "42445108",
+      "39510192",
+      "39224911",
+      "41654089",
+      "33264409",
+      "22351747",
+      "42531076",
+      "42297388",
+      "41391808",
+      "37558241",
+      "42763390",
+      "41615068",
+      "42292699",
+      "42450221",
+      "41781700",
+      "42347120",
+      "37914452",
+      "32209257",
+      "23423380",
+      "34761272",
+      "42444402",
+      "41022793",
+      "36300875",
+      "41390197"
+    ],
+    "review": [
+      "43118636",
+      "43098244",
+      "41964251",
+      "40608121",
+      "41475447",
+      "41673894",
+      "39940956",
+      "42790799",
+      "38341346",
+      "42474060",
+      "42437078",
+      "42117819",
+      "37720552",
+      "42272138",
+      "42913489",
+      "29967010",
+      "41920009",
+      "40473419",
+      "41191214",
+      "43090024",
+      "42738840",
+      "42736456",
+      "41383708",
+      "42372837",
+      "40451393",
+      "33721024",
+      "43041063",
+      "39187110",
+      "41399527",
+      "39303698",
+      "42364309",
+      "42589434",
+      "33303320",
+      "42276972",
+      "41654089",
+      "22351747",
+      "41615068",
+      "42292699",
+      "42450221",
+      "41781700",
+      "42347120",
+      "42444402"
+    ],
+    "pmc": [],
+    "entrez": {},
+    "external": [
+      {
+        "url": "https://linkinghub.elsevier.com/retrieve/pii/S1367-5931(26)00176-6",
+        "provider": "Elsevier Science",
+        "category": "Full Text Sources",
+        "attribute": "subscription/membership/fee required",
+        "linkname": ""
+      }
+    ],
+    "text_mined": []
+  }
+}

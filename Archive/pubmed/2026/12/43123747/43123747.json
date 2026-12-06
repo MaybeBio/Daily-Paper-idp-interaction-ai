@@ -1,0 +1,206 @@
+{
+  "identity": {
+    "pmid": "43123747",
+    "doi": "10.1109/JBHI.2026.3759245",
+    "title": "ProtoSynNet: An LLM-Enhanced Prototype Meta-Learning Framework for Few-Shot Drug Synergy Prediction in Data-Scarce Cell Lines."
+  },
+  "content": {
+    "abstract": "Drug combination therapy has demonstrated significant advantages over monotherapy in personalized oncology by reducing drug resistance and toxicity. However, existing methods predominantly rely on large datasets, leading to limited generalization to data-scarce cell lines. Furthermore, the few existing meta-learning methods often suffer from architectural complexity, optimization difficulty, and poor interpretability. Here, we propose ProtoSynNet, a prototype-driven episodic meta learning framework, designed to learn transferable discriminative embedding spaces and stable class representation mechanisms, enabling accurate drug synergy prediction in data-scarce cell lines through effective cross-cell-line knowledge transfer. First, drug semantic representations derived from BioBERT, a biomedical large language model (LLM), are combined with molecular structural features and cell-line features to construct enriched tri-modal representations. To enhance knowledge-level consistency between semantic and molecular drug information, a knowledge graph (KG) guided alignment mechanism is incorporated into feature learning. Since these heterogeneous modalities may exhibit different noise levels and missing patterns, a Reliability-aware Dynamic Tri-modal Gated Fusion Encoder (RDTGFE) is further proposed to learn sample specific modality weights, adaptively suppressing unreliable inputs during fusion. We further design a prototype network enhanced by intra-class distance reweighting (IDR) and a Prototype Margin Constraint (PMC): IDR refines prototype estimation by adaptively weighting support samples, mitigating outlier sensitivity and improving prototype representations, while PMC explicitly enforces a separation margin between class prototypes in the embedding space to strengthen discriminability. Consequently, for data-scarce cell lines, ProtoSynNet can rapidly construct prototypes and make predictions without task-specific fine-tuning, improving robustness to noise and distribution shifts. Experimental results demonstrate that ProtoSynNet outperforms existing baseline methods under few-shot and low similarity settings, while ablation studies verify the contribution of each core component. Additionally, interpretability analyses link performance differences to metric distances in the prototype space, providing a geometry-based explanation for cross-cell-line transfer efficacy. Furthermore, ProtoSynNet identifies novel synergistic drug combinations in several understudied malignancies, highlighting its practical value for precision oncology.",
+    "keywords": [],
+    "mesh_terms": [],
+    "pub_types": [
+      "Journal Article"
+    ]
+  },
+  "contributors": {
+    "medline": {
+      "full_names": [
+        "Feng, Yue-Hua",
+        "Ji, Hui",
+        "Yan, Xiao-Ying",
+        "Zhang, Shao-Wu",
+        "Shi, Jian-Yu"
+      ],
+      "short_names": [
+        "Feng YH",
+        "Ji H",
+        "Yan XY",
+        "Zhang SW",
+        "Shi JY"
+      ],
+      "auids": [],
+      "affiliations": []
+    },
+    "xml": [
+      {
+        "full_name": "Feng, Yue-Hua",
+        "short_name": "Feng YH",
+        "identifiers": [],
+        "affiliations": []
+      },
+      {
+        "full_name": "Ji, Hui",
+        "short_name": "Ji H",
+        "identifiers": [],
+        "affiliations": []
+      },
+      {
+        "full_name": "Yan, Xiao-Ying",
+        "short_name": "Yan XY",
+        "identifiers": [],
+        "affiliations": []
+      },
+      {
+        "full_name": "Zhang, Shao-Wu",
+        "short_name": "Zhang SW",
+        "identifiers": [],
+        "affiliations": []
+      },
+      {
+        "full_name": "Shi, Jian-Yu",
+        "short_name": "Shi JY",
+        "identifiers": [],
+        "affiliations": []
+      }
+    ]
+  },
+  "source": {
+    "journal_title": [
+      "IEEE journal of biomedical and health informatics"
+    ],
+    "journal_abbrev": [
+      "IEEE J Biomed Health Inform"
+    ],
+    "pub_date": "2026 Dec 2",
+    "pub_year": "2026",
+    "pub_types": [
+      "Journal Article"
+    ]
+  },
+  "metadata": {
+    "entrez_date": "2026/12/02 20:22",
+    "fetched_at": "2026-12-06 10:03:13"
+  },
+  "links": {
+    "cites": [],
+    "refs": [],
+    "similar": [
+      "43123747",
+      "41405961",
+      "42475469",
+      "41638099",
+      "41931440",
+      "37939534",
+      "42853741",
+      "42622746",
+      "37890363",
+      "42306099",
+      "42076427",
+      "42209580",
+      "43021995",
+      "42541540",
+      "42032868",
+      "41423603",
+      "41347164",
+      "43104469",
+      "41642902",
+      "41086825",
+      "41896599",
+      "43124648",
+      "43019265",
+      "42279817",
+      "42886387",
+      "42294051",
+      "40966140",
+      "40907053",
+      "41013843",
+      "42670852",
+      "42420390",
+      "43029600",
+      "41070616",
+      "41525537",
+      "37289767",
+      "40544698",
+      "42280987",
+      "36321557",
+      "41359542",
+      "40060567",
+      "40612615",
+      "43010656",
+      "42277147",
+      "38234315",
+      "37216260",
+      "42792979",
+      "42526193",
+      "40754881",
+      "40960965",
+      "41924825",
+      "42732034",
+      "36279335",
+      "42721173",
+      "39486168",
+      "42982674",
+      "42447831",
+      "41729823",
+      "42280919",
+      "42709524",
+      "42404811",
+      "40168218",
+      "42743604",
+      "37252865",
+      "41495639",
+      "40611149",
+      "41921143",
+      "42486025",
+      "42998316",
+      "43063582",
+      "41284459",
+      "38244473",
+      "38536684",
+      "41543946",
+      "41725781",
+      "40997403",
+      "40953417",
+      "42321673",
+      "37027608",
+      "33566778",
+      "42906047",
+      "42525936",
+      "41269843",
+      "40714415",
+      "35144151",
+      "39995744",
+      "42952503",
+      "36864700",
+      "42131843",
+      "41041272",
+      "42289511",
+      "42778845",
+      "42268761",
+      "41957127",
+      "35503833",
+      "42579583",
+      "41887591",
+      "41617662",
+      "42161290",
+      "38678389",
+      "36867661"
+    ],
+    "review": [
+      "43123747",
+      "36321557"
+    ],
+    "pmc": [],
+    "entrez": {},
+    "external": [
+      {
+        "url": "https://doi.org/10.1109/JBHI.2026.3759245",
+        "provider": "IEEE Engineering in Medicine and Biology Society",
+        "category": "Full Text Sources",
+        "attribute": "subscription/membership/fee required",
+        "linkname": ""
+      }
+    ],
+    "text_mined": []
+  }
+}

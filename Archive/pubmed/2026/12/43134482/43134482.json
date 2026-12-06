@@ -1,0 +1,258 @@
+{
+  "identity": {
+    "pmid": "43134482",
+    "doi": "10.64898/2026.11.20.768217",
+    "title": "Intrinsically disordered regions within transcription factors impact DNA binding through both autoinhibition and independent DNA binding."
+  },
+  "content": {
+    "abstract": "Transcription factors (TFs) recognize DNA through structured DNA-binding domains (DBDs), but the contributions of their flanking intrinsically disordered regions (IDRs) to DNA binding remain poorly understood. Here, we dissected how IDRs impact DNA binding in vitro by investigating three paralogous Saccharomyces cerevisiae TFs with highly similar DNA-binding domains but divergent IDRs (Msn2, Msn4, and Com2). Using high-throughput microfluidic binding assays, we quantified >17,000,000 TF-DNA relative binding energies between Msn2, Msn4, and Com2 variant constructs and DNA libraries comprised of systematic substitutions or genomic sequences. These measurements reveal that IDRs do not alter core 'motif' specificities but alter DNA binding affinities via two distinct mechanisms. First, the Msn2 and Msn4 IDRs autoinhibit their cognate DBDs, imposing a uniform free-energy penalty that depends on the combination of DNA-binding domain and IDR. Second, di-arginine pairs within the Msn2 IDR selectively bind low-complexity, homopolymeric DNA with very weak affinities only detectable under avid binding conditions. Neural-network models trained on in vivo Msn2 binding data (ChEC-seq) reveal similar preferences for clustered homopolymeric sequences, suggesting this weak binding impacts genomic localization in cells via intermolecular avidity. These results establish that IDRs influence TF-DNA binding through diverse mechanisms operating both independently of and in concert with DBD motif recognition.",
+    "keywords": [],
+    "mesh_terms": [],
+    "pub_types": [
+      "Journal Article",
+      "Preprint"
+    ]
+  },
+  "contributors": {
+    "medline": {
+      "full_names": [
+        "Hayes, Michael G B",
+        "Chen, Ziwei",
+        "Lee, Albert A",
+        "Plassmeyer, Stephen",
+        "Longwell, Scott",
+        "Holehouse, Alex S",
+        "Kundaje, Anshul",
+        "Fordyce, Polly M"
+      ],
+      "short_names": [
+        "Hayes MGB",
+        "Chen Z",
+        "Lee AA",
+        "Plassmeyer S",
+        "Longwell S",
+        "Holehouse AS",
+        "Kundaje A",
+        "Fordyce PM"
+      ],
+      "auids": [
+        "ORCID: 0000-0001-5315-7042",
+        "ORCID: 0000-0002-1479-5057",
+        "ORCID: 0000-0002-7238-1274",
+        "ORCID: 0000-0002-8986-0650",
+        "ORCID: 0000-0003-4064-0400",
+        "ORCID: 0000-0002-4155-5729",
+        "ORCID: 0000-0003-3084-2287",
+        "ORCID: 0000-0002-9505-0638"
+      ],
+      "affiliations": []
+    },
+    "xml": [
+      {
+        "full_name": "Hayes, Michael G B",
+        "short_name": "Hayes MGB",
+        "identifiers": [
+          "0000-0001-5315-7042"
+        ],
+        "affiliations": []
+      },
+      {
+        "full_name": "Chen, Ziwei",
+        "short_name": "Chen Z",
+        "identifiers": [
+          "0000-0002-1479-5057"
+        ],
+        "affiliations": []
+      },
+      {
+        "full_name": "Lee, Albert A",
+        "short_name": "Lee AA",
+        "identifiers": [
+          "0000-0002-7238-1274"
+        ],
+        "affiliations": []
+      },
+      {
+        "full_name": "Plassmeyer, Stephen",
+        "short_name": "Plassmeyer S",
+        "identifiers": [
+          "0000-0002-8986-0650"
+        ],
+        "affiliations": []
+      },
+      {
+        "full_name": "Longwell, Scott",
+        "short_name": "Longwell S",
+        "identifiers": [
+          "0000-0003-4064-0400"
+        ],
+        "affiliations": []
+      },
+      {
+        "full_name": "Holehouse, Alex S",
+        "short_name": "Holehouse AS",
+        "identifiers": [
+          "0000-0002-4155-5729"
+        ],
+        "affiliations": []
+      },
+      {
+        "full_name": "Kundaje, Anshul",
+        "short_name": "Kundaje A",
+        "identifiers": [
+          "0000-0003-3084-2287"
+        ],
+        "affiliations": []
+      },
+      {
+        "full_name": "Fordyce, Polly M",
+        "short_name": "Fordyce PM",
+        "identifiers": [
+          "0000-0002-9505-0638"
+        ],
+        "affiliations": []
+      }
+    ]
+  },
+  "source": {
+    "journal_title": [
+      "bioRxiv : the preprint server for biology"
+    ],
+    "journal_abbrev": [
+      "bioRxiv"
+    ],
+    "pub_date": "2026 Nov 23",
+    "pub_year": "2026",
+    "pub_types": [
+      "Journal Article",
+      "Preprint"
+    ]
+  },
+  "metadata": {
+    "entrez_date": "2026/12/04 11:32",
+    "fetched_at": "2026-12-06 10:03:13"
+  },
+  "links": {
+    "cites": [],
+    "refs": [],
+    "similar": [
+      "43134482",
+      "40738115",
+      "34303077",
+      "40463169",
+      "38109289",
+      "32553192",
+      "37116493",
+      "36938874",
+      "22174267",
+      "36322456",
+      "34179096",
+      "41702402",
+      "39984675",
+      "40631955",
+      "33414013",
+      "39888268",
+      "39933697",
+      "29588420",
+      "31441158",
+      "41855276",
+      "38908024",
+      "40650976",
+      "36648282",
+      "39253425",
+      "40533454",
+      "31742324",
+      "38264995",
+      "10652100",
+      "32128405",
+      "42926666",
+      "39413205",
+      "23629834",
+      "37037903",
+      "30395339",
+      "28924051",
+      "29759983",
+      "41469692",
+      "41372172",
+      "12732613",
+      "40848932",
+      "39796242",
+      "35410161",
+      "42244740",
+      "26291518",
+      "20838582",
+      "41659523",
+      "26490019",
+      "42595790",
+      "37214836",
+      "23812975",
+      "26285121",
+      "30802457",
+      "37615577",
+      "30878482",
+      "31358471",
+      "22189060",
+      "40149012",
+      "37087734",
+      "15470239",
+      "36851914",
+      "39605368",
+      "33340452",
+      "39829877",
+      "38966997",
+      "36774964",
+      "42585785",
+      "37805453",
+      "34506483",
+      "38866324",
+      "26149687",
+      "20121702",
+      "25775564",
+      "26160164",
+      "41159612",
+      "18793336",
+      "26661739",
+      "40914943",
+      "41536793",
+      "28924037",
+      "8650168",
+      "32824743",
+      "34825861",
+      "16697407",
+      "43113784",
+      "24115198",
+      "35290420",
+      "39187372",
+      "42057657",
+      "37527656",
+      "41599722",
+      "40693919",
+      "32043966",
+      "42475469",
+      "36043696",
+      "29326300",
+      "32804965",
+      "19158363",
+      "31341088",
+      "41025958",
+      "42598852"
+    ],
+    "review": [
+      "43134482",
+      "34303077",
+      "39984675",
+      "39888268",
+      "31441158",
+      "36648282",
+      "31742324",
+      "31358471",
+      "36851914"
+    ],
+    "pmc": [
+      "13826430"
+    ],
+    "entrez": {},
+    "external": [],
+    "text_mined": []
+  }
+}

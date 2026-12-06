@@ -1,0 +1,105 @@
+{
+  "source": "biorxiv",
+  "source_id": "10.64898/2026.12.02.770905",
+  "title": "AlphaFold Confidence Metrics Differentiate Homogeneous and Heterogeneous Dynamic and Multivalent Protein Complexes",
+  "doi": "10.64898/2026.12.02.770905",
+  "abstract": "The scope of AlphaFold applications continues to expand as efforts increasingly focus on identifying the physical and biological information that can be reliably extracted from its predictions. A particularly challenging problem is the characterization of ensembles of protein complexes involving intrinsically disordered regions, and the conformational heterogeneity underlying their biological function. Here, we demonstrate that AlphaFold can generate actionable insights into protein-protein interactions and ensemble behavior through systematic analysis of its predicted aligned error (PAE) values which measures confidence in predicted amino acid pairwise aligned positions. By tracking PAE values across an in-silico titration of two multivalent interacting proteins, we find that high-confidence predictions are maintained for binders forming homogeneous complexes, whereas confidences scale with complex size differently for heterogeneous binders than for non-binders. These results indicate that signatures of conformational heterogeneity are encoded in AlphaFold's confidence metrics, even when they are not readily apparent from the predicted structures themselves. Our findings establish a framework for leveraging AlphaFold confidence estimates to formulate testable hypotheses about the heterogeneity of protein-protein interaction ensembles and highlight the broader application of AlphaFold-derived metrics for investigating dynamic and multivalent protein interactions.",
+  "authors": [
+    "Walker DR",
+    "Zare A",
+    "Vanegas JM",
+    "Barbar EJ"
+  ],
+  "published_date": "2026-12-03",
+  "updated_date": "",
+  "journal": "bioRxiv",
+  "category": "",
+  "landing_url": "https://www.biorxiv.org/content/10.64898/2026.12.02.770905",
+  "pdf_url": "https://www.biorxiv.org/content/10.64898/2026.12.02.770905.full.pdf",
+  "pdf_path": "",
+  "pdf_downloaded": false,
+  "query": "(\"intrinsically disordered protein\" OR \"intrinsically disordered region\" OR \"intrinsically disordered\" OR \"disordered protein\" OR \"natively unfolded\" OR \"unstructured protein\" OR \"biomolecular condensate\") AND (\"protein-protein interaction\" OR interaction OR interact OR bind OR complex OR partner OR interface) AND (\"deep learning\" OR \"machine learning\" OR \"neural network\" OR \"graph neural network\" OR \"language model\" OR transformer OR \"diffusion model\" OR generative OR \"flow matching\" OR \"molecular dynamics\" OR simulation OR docking OR \"binding affinity\" OR prediction OR alphafold OR esmfold OR rosetta)",
+  "version": "",
+  "keywords": [],
+  "extra": {
+    "provider": "europepmc",
+    "epmc_id": "PPR1385085",
+    "raw_record": {
+      "id": "PPR1385085",
+      "source": "PPR",
+      "doi": "10.64898/2026.12.02.770905",
+      "title": "AlphaFold Confidence Metrics Differentiate Homogeneous and Heterogeneous Dynamic and Multivalent Protein Complexes",
+      "authorString": "Walker DR, Zare A, Vanegas JM, Barbar EJ.",
+      "authorList": {
+        "author": [
+          {
+            "fullName": "Walker DR",
+            "lastName": "Walker",
+            "firstName": "Douglas",
+            "initials": "DR"
+          },
+          {
+            "fullName": "Zare A",
+            "lastName": "Zare",
+            "firstName": "Azadeh",
+            "initials": "A"
+          },
+          {
+            "fullName": "Vanegas JM",
+            "lastName": "Vanegas",
+            "firstName": "Juan",
+            "initials": "JM"
+          },
+          {
+            "fullName": "Barbar EJ",
+            "lastName": "Barbar",
+            "firstName": "Elisar",
+            "initials": "EJ"
+          }
+        ]
+      },
+      "pubYear": "2026",
+      "abstractText": "The scope of AlphaFold applications continues to expand as efforts increasingly focus on identifying the physical and biological information that can be reliably extracted from its predictions. A particularly challenging problem is the characterization of ensembles of protein complexes involving intrinsically disordered regions, and the conformational heterogeneity underlying their biological function. Here, we demonstrate that AlphaFold can generate actionable insights into protein-protein interactions and ensemble behavior through systematic analysis of its predicted aligned error (PAE) values which measures confidence in predicted amino acid pairwise aligned positions. By tracking PAE values across an in-silico titration of two multivalent interacting proteins, we find that high-confidence predictions are maintained for binders forming homogeneous complexes, whereas confidences scale with complex size differently for heterogeneous binders than for non-binders. These results indicate that signatures of conformational heterogeneity are encoded in AlphaFold's confidence metrics, even when they are not readily apparent from the predicted structures themselves. Our findings establish a framework for leveraging AlphaFold confidence estimates to formulate testable hypotheses about the heterogeneity of protein-protein interaction ensembles and highlight the broader application of AlphaFold-derived metrics for investigating dynamic and multivalent protein interactions.",
+      "pubTypeList": {
+        "pubType": [
+          "Preprint"
+        ]
+      },
+      "bookOrReportDetails": {
+        "publisher": "bioRxiv",
+        "yearOfPublication": 2026
+      },
+      "fullTextUrlList": {
+        "fullTextUrl": [
+          {
+            "availability": "Free",
+            "availabilityCode": "F",
+            "documentStyle": "doi",
+            "site": "DOI",
+            "url": "https://doi.org/10.64898/2026.12.02.770905"
+          }
+        ]
+      },
+      "isOpenAccess": "N",
+      "inEPMC": "N",
+      "inPMC": "N",
+      "citedByCount": 0,
+      "hasReferences": "N",
+      "hasTextMinedTerms": "N",
+      "hasDbCrossReferences": "N",
+      "hasPDF": "N",
+      "hasBook": "N",
+      "hasSuppl": "N",
+      "hasLabsLinks": "N",
+      "hasData": "N",
+      "authMan": "N",
+      "epmcAuthMan": "N",
+      "nihAuthMan": "N",
+      "hasTMAccessionNumbers": "N",
+      "dateOfCreation": "2026-12-04",
+      "firstPublicationDate": "2026-12-03",
+      "firstIndexDate": "2026-12-04",
+      "hasEvaluations": "N"
+    }
+  }
+}
