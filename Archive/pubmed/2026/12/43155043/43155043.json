@@ -1,0 +1,111 @@
+{
+  "identity": {
+    "pmid": "43155043",
+    "doi": "10.1021/acs.jctc.6c01441",
+    "title": "Coarse-Grained Simulations of Long Intrinsically Disordered Proteins: A Benchmark of Martini 3 Force Fields."
+  },
+  "content": {
+    "abstract": "Martini 3 is a force field ideally suited to simulate long intrinsically disordered proteins (IDPs) in cell-like surroundings. So far, most Martini 3 variations intended for IDPs have been benchmarked only on shorter IDPs of up to 140 amino acids. In this paper, we present a comprehensive benchmark including IDPs up to 809 amino acids in length and compare the behavior of four well-known Martini 3 variations for the IDPs. Modifications to only the bonded parameters result in excessively compact conformations, thereby failing to reproduce the experimental radius of gyration observed for the large IDPs. In contrast, general rescaling of interaction parameters, including tuning electrostatic interactions in the case of highly charged long IDPs, yields acceptable levels of compaction at all tested length scales.",
+    "keywords": [],
+    "mesh_terms": [],
+    "pub_types": [
+      "Journal Article"
+    ]
+  },
+  "contributors": {
+    "medline": {
+      "full_names": [
+        "Goss, Christina",
+        "Aponte-Santamaria, Camilo",
+        "Grater, Frauke"
+      ],
+      "short_names": [
+        "Goss C",
+        "Aponte-Santamaria C",
+        "Grater F"
+      ],
+      "auids": [
+        "ORCID: 0000-0002-8427-6965",
+        "ORCID: 0000-0003-2891-3381"
+      ],
+      "affiliations": [
+        "Max Planck Institute for Polymer Research, Ackermannweg 10, 55128Mainz, Germany.",
+        "Max Planck School Matter to Life, Jahnstrasse 29, 69120Heidelberg, Germany.",
+        "Max Planck Institute for Polymer Research, Ackermannweg 10, 55128Mainz, Germany.",
+        "Max Planck Institute for Polymer Research, Ackermannweg 10, 55128Mainz, Germany.",
+        "Max Planck School Matter to Life, Jahnstrasse 29, 69120Heidelberg, Germany."
+      ]
+    },
+    "xml": [
+      {
+        "full_name": "Goss, Christina",
+        "short_name": "Goss C",
+        "identifiers": [],
+        "affiliations": [
+          "Max Planck Institute for Polymer Research, Ackermannweg 10, 55128Mainz, Germany.",
+          "Max Planck School Matter to Life, Jahnstraße 29, 69120Heidelberg, Germany."
+        ]
+      },
+      {
+        "full_name": "Aponte-Santamaría, Camilo",
+        "short_name": "Aponte-Santamaría C",
+        "identifiers": [
+          "0000-0002-8427-6965"
+        ],
+        "affiliations": [
+          "Max Planck Institute for Polymer Research, Ackermannweg 10, 55128Mainz, Germany."
+        ]
+      },
+      {
+        "full_name": "Gräter, Frauke",
+        "short_name": "Gräter F",
+        "identifiers": [
+          "0000-0003-2891-3381"
+        ],
+        "affiliations": [
+          "Max Planck Institute for Polymer Research, Ackermannweg 10, 55128Mainz, Germany.",
+          "Max Planck School Matter to Life, Jahnstraße 29, 69120Heidelberg, Germany."
+        ]
+      }
+    ]
+  },
+  "source": {
+    "journal_title": [
+      "Journal of chemical theory and computation"
+    ],
+    "journal_abbrev": [
+      "J Chem Theory Comput"
+    ],
+    "pub_date": "2026 Dec 9",
+    "pub_year": "2026",
+    "pub_types": [
+      "Journal Article"
+    ]
+  },
+  "metadata": {
+    "entrez_date": "2026/12/09 05:33",
+    "fetched_at": "2026-12-13 15:43:01"
+  },
+  "links": {
+    "cites": [],
+    "refs": [],
+    "similar": [
+      "43155043"
+    ],
+    "review": [
+      "43155043"
+    ],
+    "pmc": [],
+    "entrez": {},
+    "external": [
+      {
+        "url": "https://pubs.acs.org/jctcce/article-lookup/doi/10.1021/acs.jctc.6c01441",
+        "provider": "Silverchair Information Systems",
+        "category": "Full Text Sources",
+        "attribute": "subscription/membership/fee required",
+        "linkname": ""
+      }
+    ],
+    "text_mined": []
+  }
+}

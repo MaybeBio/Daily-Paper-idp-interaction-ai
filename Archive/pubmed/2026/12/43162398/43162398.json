@@ -1,0 +1,111 @@
+{
+  "identity": {
+    "pmid": "43162398",
+    "doi": "10.1021/acs.jpcb.6c05534",
+    "title": "Molecular Mechanism of Diphenylalanine Self-Assembly: From Aromatic Association to Hydrogen Bond Stabilization."
+  },
+  "content": {
+    "abstract": "Intrinsically disordered proteins (IDPs) often undergo biomolecular phase separation and condensation driven by short hydrophobic motifs. Here, all-atom molecular dynamics simulations elucidate the physical principles governing self-assembly of diphenylalanine (FF) horizontal line a benchmark motif for peptide nanotechnology and a minimalistic model for the central hydrophobic core (Phe19-Phe20) of the intrinsically disordered amyloid-beta peptide. We establish a distinct two-step aggregation pathway: an initial association into dense, peptide-rich nanoaggregates driven by hydrophobic collapse and pi-pi interactions, followed by structural reorganization into mature oligomers via intermolecular hydrogen bonding. Dilute conditions favor aromatic-driven nucleation, whereas higher concentrations yield accelerated growth through kinetic synergy between aromatic packing and hydrogen bonding. Comparative controls with dialanine demonstrate the strong contribution of side-chain aromaticity to compact core formation under the conditions investigated. Terminal protonation fine-tunes aggregate morphology, revealing a fundamental thermodynamic trade-off between charge-assisted, extended hydrogen-bonded networks and tightly packed hydrophobic cores. Furthermore, temperature modulates assembly nonmonotonically, bounded by cold denaturation at low temperatures and entropic dissolution at elevated extremes. These findings offer molecular-level insights into how short aromatic motifs drive early-stage peptide aggregation and amyloidogenesis, highlighting initial aromatic association as a potential target for aggregation inhibitors.",
+    "keywords": [],
+    "mesh_terms": [],
+    "pub_types": [
+      "Journal Article"
+    ]
+  },
+  "contributors": {
+    "medline": {
+      "full_names": [
+        "Uyaver, Sahin",
+        "Strodel, Birgit"
+      ],
+      "short_names": [
+        "Uyaver S",
+        "Strodel B"
+      ],
+      "auids": [
+        "ORCID: 0000-0002-8734-7765"
+      ],
+      "affiliations": [
+        "Department of Computer Engineering, Faculty of Technology, Marmara University, Maltepe, Istanbul34854, Turkiye.",
+        "Institute of Biological Information Processing: Structural Biochemistry (IBI-7), Forschungszentrum Julich, Julich52428, Germany.",
+        "Institute of Biological Information Processing: Structural Biochemistry (IBI-7), Forschungszentrum Julich, Julich52428, Germany.",
+        "Faculty of Mathematics and Natural Sciences, Heinrich Heine University Dusseldorf, Dusseldorf40225, Germany."
+      ]
+    },
+    "xml": [
+      {
+        "full_name": "Uyaver, Sahin",
+        "short_name": "Uyaver S",
+        "identifiers": [],
+        "affiliations": [
+          "Department of Computer Engineering, Faculty of Technology, Marmara University, Maltepe, Istanbul34854, Türkiye.",
+          "Institute of Biological Information Processing: Structural Biochemistry (IBI-7), Forschungszentrum Jülich, Jülich52428, Germany."
+        ]
+      },
+      {
+        "full_name": "Strodel, Birgit",
+        "short_name": "Strodel B",
+        "identifiers": [
+          "0000-0002-8734-7765"
+        ],
+        "affiliations": [
+          "Institute of Biological Information Processing: Structural Biochemistry (IBI-7), Forschungszentrum Jülich, Jülich52428, Germany.",
+          "Faculty of Mathematics and Natural Sciences, Heinrich Heine University Düsseldorf, Düsseldorf40225, Germany."
+        ]
+      }
+    ]
+  },
+  "source": {
+    "journal_title": [
+      "The journal of physical chemistry. B"
+    ],
+    "journal_abbrev": [
+      "J Phys Chem B"
+    ],
+    "pub_date": "2026 Dec 10",
+    "pub_year": "2026",
+    "pub_types": [
+      "Journal Article"
+    ]
+  },
+  "metadata": {
+    "entrez_date": "2026/12/10 05:36",
+    "fetched_at": "2026-12-13 15:43:01"
+  },
+  "links": {
+    "cites": [],
+    "refs": [],
+    "similar": [
+      "43162398"
+    ],
+    "review": [
+      "43162398"
+    ],
+    "pmc": [],
+    "entrez": {},
+    "external": [
+      {
+        "url": "https://antibodies.cancer.gov/detail/CPTC-GSTP1-1",
+        "provider": "NCI CPTC Antibody Characterization Program",
+        "category": "Research Materials",
+        "attribute": "free resource",
+        "linkname": ""
+      },
+      {
+        "url": "https://assays.cancer.gov/CPTAC-651",
+        "provider": "NCI CPTAC Assay Portal",
+        "category": "Miscellaneous",
+        "attribute": "free resource",
+        "linkname": ""
+      },
+      {
+        "url": "https://pubs.acs.org/jpcbfk/article-lookup/doi/10.1021/acs.jpcb.6c05534",
+        "provider": "Silverchair Information Systems",
+        "category": "Full Text Sources",
+        "attribute": "subscription/membership/fee required",
+        "linkname": ""
+      }
+    ],
+    "text_mined": []
+  }
+}

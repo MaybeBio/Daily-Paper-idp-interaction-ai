@@ -1,0 +1,456 @@
+{
+  "source": "biorxiv",
+  "source_id": "10.64898/2026.12.07.771889",
+  "title": "Characterizing the dynamics of an intrinsically disordered protein by NMR: the case of the proline rich C-terminal tail of ErbB2",
+  "doi": "10.64898/2026.12.07.771889",
+  "abstract": "NMR has proven to be the best technique for atomic-resolution study of disordered regions. It allows for both structural and dynamic description of such proteins, in conditions that are relatively close to physiological compared to other in vitro methods. In this chapter, we report material and methods for the various steps of a standard NMR study of an intrinsically disordered protein or protein fragment, with an emphasis on the specific characteristics resulting from disorder, from protein production and preparation of the NMR samples, the setup of NMR experiments, to the construction of the conformational ensembles compatible with experimental data. We take as a use case the long intrinsically disordered, proline rich, C-terminal domain of a tyrosine kinase receptor in its non phosphorylated form.",
+  "authors": [
+    "Louise Pinet",
+    "Leonardo Bartkevihi Di Piero",
+    "Carine van Heijenoort"
+  ],
+  "published_date": "2026-12-07",
+  "updated_date": "2026-12-08T04:15:11Z",
+  "journal": "bioRxiv",
+  "category": "Biophysics",
+  "landing_url": "https://www.biorxiv.org/content/10.64898/2026.12.07.771889",
+  "pdf_url": "https://www.biorxiv.org/content/10.64898/2026.12.07.771889.full.pdf",
+  "pdf_path": "",
+  "pdf_downloaded": false,
+  "query": "(\"intrinsically disordered protein\" OR \"intrinsically disordered region\" OR \"intrinsically disordered\" OR \"disordered protein\" OR \"natively unfolded\" OR \"unstructured protein\" OR \"biomolecular condensate\") AND (\"protein-protein interaction\" OR interaction OR interact OR bind OR complex OR partner OR interface) AND (\"deep learning\" OR \"machine learning\" OR \"neural network\" OR \"graph neural network\" OR \"language model\" OR transformer OR \"diffusion model\" OR generative OR \"flow matching\" OR \"molecular dynamics\" OR simulation OR docking OR \"binding affinity\" OR prediction OR alphafold OR esmfold OR rosetta)",
+  "version": "",
+  "keywords": [
+    "Biophysics"
+  ],
+  "extra": {
+    "publisher": "openRxiv",
+    "prefix": "10.64898",
+    "type": "posted-content",
+    "group_title": "Biophysics",
+    "raw_record": {
+      "institution": [
+        {
+          "name": "bioRxiv"
+        }
+      ],
+      "indexed": {
+        "date-parts": [
+          [
+            2026,
+            12,
+            11
+          ]
+        ],
+        "date-time": "2026-12-11T12:06:59Z",
+        "timestamp": 1796990819155,
+        "version": "4.11.3"
+      },
+      "posted": {
+        "date-parts": [
+          [
+            2026,
+            12,
+            7
+          ]
+        ]
+      },
+      "group-title": "Biophysics",
+      "reference-count": 39,
+      "publisher": "openRxiv",
+      "license": [
+        {
+          "start": {
+            "date-parts": [
+              [
+                2026,
+                12,
+                7
+              ]
+            ],
+            "date-time": "2026-12-07T00:00:00Z",
+            "timestamp": 1796601600000
+          },
+          "content-version": "vor",
+          "delay-in-days": 0,
+          "URL": "https://www.biorxiv.org/about/FAQ#license"
+        }
+      ],
+      "funder": [
+        {
+          "name": "Agence Nationale de la Recherche",
+          "award": [
+            "ANR-13-BSV8-0016"
+          ],
+          "award-info": [
+            {
+              "award-number": [
+                "ANR-13-BSV8-0016"
+              ]
+            }
+          ],
+          "id": [
+            {
+              "id": "https://ror.org/00rbzpz17",
+              "id-type": "ROR",
+              "asserted-by": "crossref"
+            }
+          ]
+        },
+        {
+          "id": [
+            {
+              "id": "https://ror.org/03xjwb503",
+              "id-type": "ROR",
+              "asserted-by": "publisher"
+            }
+          ]
+        }
+      ],
+      "content-domain": {
+        "domain": [],
+        "crossmark-restriction": false
+      },
+      "accepted": {
+        "date-parts": [
+          [
+            2026,
+            12,
+            7
+          ]
+        ]
+      },
+      "abstract": "<jats:title>Abstract</jats:title>\n                <jats:p>NMR has proven to be the best technique for atomic-resolution study of disordered regions. It allows for both structural and dynamic description of such proteins, in conditions that are relatively close to physiological compared to other in vitro methods. In this chapter, we report material and methods for the various steps of a standard NMR study of an intrinsically disordered protein or protein fragment, with an emphasis on the specific characteristics resulting from disorder, from protein production and preparation of the NMR samples, the setup of NMR experiments, to the construction of the conformational ensembles compatible with experimental data. We take as a use case the long intrinsically disordered, proline rich, C-terminal domain of a tyrosine kinase receptor in its non phosphorylated form.</jats:p>",
+      "DOI": "10.64898/2026.12.07.771889",
+      "type": "posted-content",
+      "created": {
+        "date-parts": [
+          [
+            2026,
+            12,
+            8
+          ]
+        ],
+        "date-time": "2026-12-08T04:15:11Z",
+        "timestamp": 1796703311000
+      },
+      "source": "Crossref",
+      "is-referenced-by-count": 0,
+      "title": [
+        "Characterizing the dynamics of an intrinsically disordered protein by NMR: the case of the proline rich C-terminal tail of ErbB2"
+      ],
+      "prefix": "10.64898",
+      "author": [
+        {
+          "ORCID": "https://orcid.org/0000-0001-5629-6187",
+          "authenticated-orcid": false,
+          "given": "Louise",
+          "family": "Pinet",
+          "sequence": "first",
+          "affiliation": [
+            {
+              "name": "ENS de Lyon, Université Lyon 1, CNRS, Centre de RMN à Très Hauts Champs de Lyon (CRMN) UMR5082, 5 rue de la Doua, Villeurbanne, 69100, France.E-mail: louise.pinet@ens-lyon.fr"
+            }
+          ],
+          "role": [
+            {
+              "vocabulary": "crossref",
+              "role": "author"
+            }
+          ]
+        },
+        {
+          "ORCID": "https://orcid.org/0000-0003-1551-8972",
+          "authenticated-orcid": false,
+          "given": "Leonardo",
+          "family": "Bartkevihi Di Piero",
+          "sequence": "additional",
+          "affiliation": [
+            {
+              "name": "ICSN, Université Paris-Saclay, Institut de Chimie des Substances Naturelles, CNRS UPR2301, 1 Avenue de la terrasse, Gif-sur-Yvette, 91190, France.e-mail: leonardo.bartkevihi-di-piero@ cnrs.fr"
+            }
+          ],
+          "role": [
+            {
+              "vocabulary": "crossref",
+              "role": "author"
+            }
+          ]
+        },
+        {
+          "ORCID": "https://orcid.org/0000-0002-2839-1037",
+          "authenticated-orcid": false,
+          "given": "Carine",
+          "family": "van Heijenoort",
+          "sequence": "additional",
+          "affiliation": [
+            {
+              "name": "ICSN, Université Paris-Saclay, Institut de Chimie des Substances Naturelles, CNRS UPR2301, 1 Avenue de la terrasse, Gif-sur-Yvette, 91190, France.E-mail: carine.van-heijenoort@cnrs.fr"
+            }
+          ],
+          "role": [
+            {
+              "vocabulary": "crossref",
+              "role": "author"
+            }
+          ]
+        }
+      ],
+      "member": "54368",
+      "reference": [
+        {
+          "key": "2026121103100705000_2026.12.07.771889v1.1",
+          "doi-asserted-by": "publisher",
+          "DOI": "10.1002/cbic.201700548"
+        },
+        {
+          "key": "2026121103100705000_2026.12.07.771889v1.2",
+          "doi-asserted-by": "publisher",
+          "DOI": "10.2144/btn-2019-0033"
+        },
+        {
+          "key": "2026121103100705000_2026.12.07.771889v1.3",
+          "doi-asserted-by": "publisher",
+          "DOI": "10.1021/acs.chemrev.1c01023"
+        },
+        {
+          "key": "2026121103100705000_2026.12.07.771889v1.4",
+          "doi-asserted-by": "publisher",
+          "DOI": "10.1023/A:1013336502594"
+        },
+        {
+          "key": "2026121103100705000_2026.12.07.771889v1.5",
+          "doi-asserted-by": "publisher",
+          "DOI": "10.1007/BF00197809"
+        },
+        {
+          "key": "2026121103100705000_2026.12.07.771889v1.6",
+          "doi-asserted-by": "publisher",
+          "DOI": "10.1007/s10858-019-00249-1"
+        },
+        {
+          "key": "2026121103100705000_2026.12.07.771889v1.7",
+          "doi-asserted-by": "publisher",
+          "DOI": "10.1021/acs.chemrev.1c00871"
+        },
+        {
+          "key": "2026121103100705000_2026.12.07.771889v1.8",
+          "doi-asserted-by": "publisher",
+          "DOI": "10.1002/pro.70725"
+        },
+        {
+          "issue": "45",
+          "key": "2026121103100705000_2026.12.07.771889v1.9",
+          "doi-asserted-by": "crossref",
+          "first-page": "11808",
+          "DOI": "10.1002/anie.201304272",
+          "article-title": "Nmr spectroscopic studies of intrinsically disordered proteins at near-physiological conditions",
+          "volume": "52",
+          "year": "2013",
+          "journal-title": "Angewandte Chemie International Edi-tion"
+        },
+        {
+          "key": "2026121103100705000_2026.12.07.771889v1.10",
+          "doi-asserted-by": "publisher",
+          "DOI": "10.1371/journal.pcbi.1008939"
+        },
+        {
+          "key": "2026121103100705000_2026.12.07.771889v1.11",
+          "doi-asserted-by": "publisher",
+          "DOI": "10.1063/1.1729860"
+        },
+        {
+          "key": "2026121103100705000_2026.12.07.771889v1.12",
+          "doi-asserted-by": "publisher",
+          "DOI": "10.1021/cr400525m"
+        },
+        {
+          "key": "2026121103100705000_2026.12.07.771889v1.13",
+          "doi-asserted-by": "publisher",
+          "DOI": "10.1016/j.jmr.2007.04.002"
+        },
+        {
+          "key": "2026121103100705000_2026.12.07.771889v1.14",
+          "doi-asserted-by": "publisher",
+          "DOI": "10.1021/ja800914h"
+        },
+        {
+          "key": "2026121103100705000_2026.12.07.771889v1.15",
+          "doi-asserted-by": "publisher",
+          "DOI": "10.1016/j.jmr.2009.12.001"
+        },
+        {
+          "key": "2026121103100705000_2026.12.07.771889v1.16",
+          "doi-asserted-by": "publisher",
+          "DOI": "10.1016/j.crstbi.2024.100138"
+        },
+        {
+          "key": "2026121103100705000_2026.12.07.771889v1.17",
+          "doi-asserted-by": "publisher",
+          "DOI": "10.1110/ps.062465306"
+        },
+        {
+          "key": "2026121103100705000_2026.12.07.771889v1.18",
+          "doi-asserted-by": "publisher",
+          "DOI": "10.1016/j.jmb.2024.168587"
+        },
+        {
+          "key": "2026121103100705000_2026.12.07.771889v1.19",
+          "doi-asserted-by": "publisher",
+          "DOI": "10.1042/EBC20220060"
+        },
+        {
+          "key": "2026121103100705000_2026.12.07.771889v1.20",
+          "doi-asserted-by": "publisher",
+          "DOI": "10.1007/s10858-018-0166-5"
+        },
+        {
+          "key": "2026121103100705000_2026.12.07.771889v1.21",
+          "doi-asserted-by": "publisher",
+          "DOI": "10.1007/s10858-021-00374-w"
+        },
+        {
+          "key": "2026121103100705000_2026.12.07.771889v1.22",
+          "doi-asserted-by": "publisher",
+          "DOI": "10.1093/bioinformatics/bts172"
+        },
+        {
+          "key": "2026121103100705000_2026.12.07.771889v1.23",
+          "doi-asserted-by": "publisher",
+          "DOI": "10.70675/475c3429zc6c3z40ffz8928zcf02d751d48d"
+        },
+        {
+          "key": "2026121103100705000_2026.12.07.771889v1.24",
+          "doi-asserted-by": "publisher",
+          "DOI": "10.1016/j.bpj.2021.03.005"
+        },
+        {
+          "key": "2026121103100705000_2026.12.07.771889v1.25",
+          "doi-asserted-by": "publisher",
+          "DOI": "10.1021/ja101645g"
+        },
+        {
+          "issue": "45",
+          "key": "2026121103100705000_2026.12.07.771889v1.26",
+          "doi-asserted-by": "crossref",
+          "first-page": "14020",
+          "DOI": "10.1002/anie.201706740",
+          "article-title": "Analytical description of nmr relaxation highlights correlated dynamics in intrinsically disor-dered proteins",
+          "volume": "56",
+          "year": "2017",
+          "journal-title": "Angewandte Chemie International Edition"
+        },
+        {
+          "key": "2026121103100705000_2026.12.07.771889v1.27",
+          "doi-asserted-by": "publisher",
+          "DOI": "10.1007/s10858-005-4425-x"
+        },
+        {
+          "key": "2026121103100705000_2026.12.07.771889v1.28",
+          "doi-asserted-by": "publisher",
+          "DOI": "10.1016/j.jmr.2023.107539"
+        },
+        {
+          "key": "2026121103100705000_2026.12.07.771889v1.29",
+          "doi-asserted-by": "publisher",
+          "DOI": "10.1038/s41596-023-00921-9"
+        },
+        {
+          "key": "2026121103100705000_2026.12.07.771889v1.30",
+          "doi-asserted-by": "publisher",
+          "DOI": "10.1021/bi970049q"
+        },
+        {
+          "key": "2026121103100705000_2026.12.07.771889v1.31",
+          "doi-asserted-by": "publisher",
+          "DOI": "10.1007/s10858-009-9395-y"
+        },
+        {
+          "key": "2026121103100705000_2026.12.07.771889v1.32",
+          "doi-asserted-by": "publisher",
+          "DOI": "10.1002/pro.3292"
+        },
+        {
+          "key": "2026121103100705000_2026.12.07.771889v1.33",
+          "doi-asserted-by": "publisher",
+          "DOI": "10.1126/sciadv.ado8915"
+        },
+        {
+          "key": "2026121103100705000_2026.12.07.771889v1.34",
+          "doi-asserted-by": "publisher",
+          "DOI": "10.1006/jmbi.1996.0041"
+        },
+        {
+          "key": "2026121103100705000_2026.12.07.771889v1.35",
+          "doi-asserted-by": "publisher",
+          "DOI": "10.1016/j.str.2020.04.008"
+        },
+        {
+          "key": "2026121103100705000_2026.12.07.771889v1.36",
+          "doi-asserted-by": "publisher",
+          "DOI": "10.1016/j.sbi.2023.102659"
+        },
+        {
+          "key": "2026121103100705000_2026.12.07.771889v1.37",
+          "doi-asserted-by": "publisher",
+          "DOI": "10.1002/prot.20449"
+        },
+        {
+          "key": "2026121103100705000_2026.12.07.771889v1.38",
+          "doi-asserted-by": "publisher",
+          "DOI": "10.1021/ja00070a024"
+        },
+        {
+          "key": "2026121103100705000_2026.12.07.771889v1.39",
+          "doi-asserted-by": "publisher",
+          "DOI": "10.1007/BF00175247"
+        }
+      ],
+      "link": [
+        {
+          "URL": "https://syndication.highwire.org/content/doi/10.64898/2026.12.07.771889",
+          "content-type": "unspecified",
+          "content-version": "vor",
+          "intended-application": "similarity-checking"
+        }
+      ],
+      "deposited": {
+        "date-parts": [
+          [
+            2026,
+            12,
+            11
+          ]
+        ],
+        "date-time": "2026-12-11T11:10:17Z",
+        "timestamp": 1796987417000
+      },
+      "score": 91.757355,
+      "resource": {
+        "primary": {
+          "URL": "http://biorxiv.org/lookup/doi/10.64898/2026.12.07.771889"
+        }
+      },
+      "issued": {
+        "date-parts": [
+          [
+            2026,
+            12,
+            7
+          ]
+        ]
+      },
+      "references-count": 39,
+      "URL": "https://doi.org/10.64898/2026.12.07.771889",
+      "published": {
+        "date-parts": [
+          [
+            2026,
+            12,
+            7
+          ]
+        ]
+      },
+      "subtype": "preprint"
+    }
+  }
+}

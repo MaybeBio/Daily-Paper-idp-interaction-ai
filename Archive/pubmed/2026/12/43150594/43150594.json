@@ -1,0 +1,212 @@
+{
+  "identity": {
+    "pmid": "43150594",
+    "doi": "10.1002/smll.76877",
+    "title": "Hydrophobic Nanoconfinement via Dual-Scale Phase Separation Enables Anti-Swelling Protein Hydrogels."
+  },
+  "content": {
+    "abstract": "The swelling instability of protein hydrogels fundamentally arises from the free-energy competition between their inherently hydrophilic networks and aqueous environments, severely limiting their long-term structural stability. Here, we report a hydrophobic nanoconfinement strategy enabled by dual-scale phase separation to decouple intrinsic hydrophilicity from macroscopic swelling behavior. By integrating micro/nanoscale ice-templating with solvent-induced dehydration and subsequent photopolymerization, we generate robust nanoconfined domains within the macroscopic protein matrix. This extreme spatial confinement orchestrates a dehydration-driven chain rearrangement, driving the assembly of ordered, low-free-energy molecular architectures that compress the interchain hydration space and effectively shield hydrophilic groups. Consequently, the engineered hydrogel exhibits a  approximately 5-fold reduction in volumetric swelling while preserving a highly interconnected porous architecture and exceptional mechanical robustness. Multiscale spectroscopic characterizations and molecular dynamics simulations reveal that this multiscale architecture profoundly reshapes the water-polymer coupling-restricting the mobility of free water while intensifying non-covalent interchain interaction potential fields. Notably, this strategy preserves the intrinsic biocompatibility of protein systems without introducing additional components. This work advances hydrogel design from conventional compositional reinforcement to free-energy modulation, establishing a generalizable nano-architectural paradigm for developing ultra-stable soft biomaterials for implantable bioelectronics and tissue engineering.",
+    "keywords": [
+      "anti-swelling",
+      "freeze casting",
+      "hydrogels",
+      "nanoconfinement",
+      "phase separation"
+    ],
+    "mesh_terms": [],
+    "pub_types": [
+      "Journal Article"
+    ]
+  },
+  "contributors": {
+    "medline": {
+      "full_names": [
+        "Wu, Qilin",
+        "Kong, Weicheng",
+        "Yang, Qixiang",
+        "He, Dingwen",
+        "Liu, Guofeng",
+        "Ding, Chenxuan",
+        "Wang, Kaiyang",
+        "Yuan, Ximin",
+        "He, Yong",
+        "Zhang, Jianhua"
+      ],
+      "short_names": [
+        "Wu Q",
+        "Kong W",
+        "Yang Q",
+        "He D",
+        "Liu G",
+        "Ding C",
+        "Wang K",
+        "Yuan X",
+        "He Y",
+        "Zhang J"
+      ],
+      "auids": [
+        "ORCID: 0009-0000-7427-1098",
+        "ORCID: 0000-0002-9099-0831"
+      ],
+      "affiliations": [
+        "State Key Laboratory of Fluid Power and Mechatronic Systems & Liangzhu Laboratory, School of Mechanical Engineering, Zhejiang University, Hangzhou, China.",
+        "Zhejiang Key Laboratory of Additive Manufacturing Technology and Equipment, College of Mechanical Engineering, Zhejiang University, Hangzhou, China.",
+        "State Key Laboratory of Fluid Power and Mechatronic Systems & Liangzhu Laboratory, School of Mechanical Engineering, Zhejiang University, Hangzhou, China.",
+        "Zhejiang Key Laboratory of Additive Manufacturing Technology and Equipment, College of Mechanical Engineering, Zhejiang University, Hangzhou, China.",
+        "State Key Laboratory of Fluid Power and Mechatronic Systems & Liangzhu Laboratory, School of Mechanical Engineering, Zhejiang University, Hangzhou, China.",
+        "Zhejiang Key Laboratory of Additive Manufacturing Technology and Equipment, College of Mechanical Engineering, Zhejiang University, Hangzhou, China.",
+        "Department of Medical Physics and Biomedical Engineering, University College London, London, UK.",
+        "State Key Laboratory of Fluid Power and Mechatronic Systems & Liangzhu Laboratory, School of Mechanical Engineering, Zhejiang University, Hangzhou, China.",
+        "Zhejiang Key Laboratory of Additive Manufacturing Technology and Equipment, College of Mechanical Engineering, Zhejiang University, Hangzhou, China.",
+        "Department of Biomedical Engineering King's College London, London, UK.",
+        "Xiang'an Hospital of Xiamen University, School of Medicine, Xiamen University, Xiamen, Fujian, China.",
+        "State Key Laboratory of Fluid Power and Mechatronic Systems & Liangzhu Laboratory, School of Mechanical Engineering, Zhejiang University, Hangzhou, China.",
+        "Zhejiang Key Laboratory of Additive Manufacturing Technology and Equipment, College of Mechanical Engineering, Zhejiang University, Hangzhou, China.",
+        "Dr. Li Dak Sum & Yip Yio chin Center for Stem Cell and Regenerative Medicine, Zhejiang University, Hangzhou, China.",
+        "State Key Laboratory of Fluid Power and Mechatronic Systems & Liangzhu Laboratory, School of Mechanical Engineering, Zhejiang University, Hangzhou, China.",
+        "The Second Affiliated Hospital of Zhejiang University, Zhejiang University, Hangzhou, China.",
+        "Zhejiang Key Laboratory of Additive Manufacturing Technology and Equipment, College of Mechanical Engineering, Zhejiang University, Hangzhou, China.",
+        "Dr. Li Dak Sum & Yip Yio chin Center for Stem Cell and Regenerative Medicine, Zhejiang University, Hangzhou, China.",
+        "State Key Laboratory of Fluid Power and Mechatronic Systems & Liangzhu Laboratory, School of Mechanical Engineering, Zhejiang University, Hangzhou, China.",
+        "Zhejiang Key Laboratory of Additive Manufacturing Technology and Equipment, College of Mechanical Engineering, Zhejiang University, Hangzhou, China.",
+        "Dr. Li Dak Sum & Yip Yio chin Center for Stem Cell and Regenerative Medicine, Zhejiang University, Hangzhou, China."
+      ]
+    },
+    "xml": [
+      {
+        "full_name": "Wu, Qilin",
+        "short_name": "Wu Q",
+        "identifiers": [],
+        "affiliations": [
+          "State Key Laboratory of Fluid Power and Mechatronic Systems & Liangzhu Laboratory, School of Mechanical Engineering, Zhejiang University, Hangzhou, China.",
+          "Zhejiang Key Laboratory of Additive Manufacturing Technology and Equipment, College of Mechanical Engineering, Zhejiang University, Hangzhou, China."
+        ]
+      },
+      {
+        "full_name": "Kong, Weicheng",
+        "short_name": "Kong W",
+        "identifiers": [],
+        "affiliations": [
+          "State Key Laboratory of Fluid Power and Mechatronic Systems & Liangzhu Laboratory, School of Mechanical Engineering, Zhejiang University, Hangzhou, China.",
+          "Zhejiang Key Laboratory of Additive Manufacturing Technology and Equipment, College of Mechanical Engineering, Zhejiang University, Hangzhou, China."
+        ]
+      },
+      {
+        "full_name": "Yang, Qixiang",
+        "short_name": "Yang Q",
+        "identifiers": [],
+        "affiliations": [
+          "State Key Laboratory of Fluid Power and Mechatronic Systems & Liangzhu Laboratory, School of Mechanical Engineering, Zhejiang University, Hangzhou, China.",
+          "Zhejiang Key Laboratory of Additive Manufacturing Technology and Equipment, College of Mechanical Engineering, Zhejiang University, Hangzhou, China."
+        ]
+      },
+      {
+        "full_name": "He, Dingwen",
+        "short_name": "He D",
+        "identifiers": [],
+        "affiliations": [
+          "Department of Medical Physics and Biomedical Engineering, University College London, London, UK."
+        ]
+      },
+      {
+        "full_name": "Liu, Guofeng",
+        "short_name": "Liu G",
+        "identifiers": [],
+        "affiliations": [
+          "State Key Laboratory of Fluid Power and Mechatronic Systems & Liangzhu Laboratory, School of Mechanical Engineering, Zhejiang University, Hangzhou, China.",
+          "Zhejiang Key Laboratory of Additive Manufacturing Technology and Equipment, College of Mechanical Engineering, Zhejiang University, Hangzhou, China."
+        ]
+      },
+      {
+        "full_name": "Ding, Chenxuan",
+        "short_name": "Ding C",
+        "identifiers": [],
+        "affiliations": [
+          "Department of Biomedical Engineering King's College London, London, UK."
+        ]
+      },
+      {
+        "full_name": "Wang, Kaiyang",
+        "short_name": "Wang K",
+        "identifiers": [],
+        "affiliations": [
+          "Xiang'an Hospital of Xiamen University, School of Medicine, Xiamen University, Xiamen, Fujian, China."
+        ]
+      },
+      {
+        "full_name": "Yuan, Ximin",
+        "short_name": "Yuan X",
+        "identifiers": [
+          "0009-0000-7427-1098"
+        ],
+        "affiliations": [
+          "State Key Laboratory of Fluid Power and Mechatronic Systems & Liangzhu Laboratory, School of Mechanical Engineering, Zhejiang University, Hangzhou, China.",
+          "Zhejiang Key Laboratory of Additive Manufacturing Technology and Equipment, College of Mechanical Engineering, Zhejiang University, Hangzhou, China.",
+          "Dr. Li Dak Sum & Yip Yio chin Center for Stem Cell and Regenerative Medicine, Zhejiang University, Hangzhou, China."
+        ]
+      },
+      {
+        "full_name": "He, Yong",
+        "short_name": "He Y",
+        "identifiers": [
+          "0000-0002-9099-0831"
+        ],
+        "affiliations": [
+          "State Key Laboratory of Fluid Power and Mechatronic Systems & Liangzhu Laboratory, School of Mechanical Engineering, Zhejiang University, Hangzhou, China.",
+          "The Second Affiliated Hospital of Zhejiang University, Zhejiang University, Hangzhou, China.",
+          "Zhejiang Key Laboratory of Additive Manufacturing Technology and Equipment, College of Mechanical Engineering, Zhejiang University, Hangzhou, China.",
+          "Dr. Li Dak Sum & Yip Yio chin Center for Stem Cell and Regenerative Medicine, Zhejiang University, Hangzhou, China."
+        ]
+      },
+      {
+        "full_name": "Zhang, Jianhua",
+        "short_name": "Zhang J",
+        "identifiers": [],
+        "affiliations": [
+          "State Key Laboratory of Fluid Power and Mechatronic Systems & Liangzhu Laboratory, School of Mechanical Engineering, Zhejiang University, Hangzhou, China.",
+          "Zhejiang Key Laboratory of Additive Manufacturing Technology and Equipment, College of Mechanical Engineering, Zhejiang University, Hangzhou, China.",
+          "Dr. Li Dak Sum & Yip Yio chin Center for Stem Cell and Regenerative Medicine, Zhejiang University, Hangzhou, China."
+        ]
+      }
+    ]
+  },
+  "source": {
+    "journal_title": [
+      "Small (Weinheim an der Bergstrasse, Germany)"
+    ],
+    "journal_abbrev": [
+      "Small"
+    ],
+    "pub_date": "2026 Dec 7",
+    "pub_year": "2026",
+    "pub_types": [
+      "Journal Article"
+    ]
+  },
+  "metadata": {
+    "entrez_date": "2026/12/08 05:34",
+    "fetched_at": "2026-12-13 15:43:01"
+  },
+  "links": {
+    "cites": [],
+    "refs": [],
+    "similar": [
+      "43150594"
+    ],
+    "review": [
+      "43150594"
+    ],
+    "pmc": [],
+    "entrez": {},
+    "external": [
+      {
+        "url": "https://doi.org/10.1002/smll.76877",
+        "provider": "Wiley",
+        "category": "Full Text Sources",
+        "attribute": "subscription/membership/fee required",
+        "linkname": ""
+      }
+    ],
+    "text_mined": []
+  }
+}

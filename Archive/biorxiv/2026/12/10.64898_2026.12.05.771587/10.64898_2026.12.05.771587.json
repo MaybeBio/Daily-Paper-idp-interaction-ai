@@ -1,0 +1,98 @@
+{
+  "source": "biorxiv",
+  "source_id": "10.64898/2026.12.05.771587",
+  "title": "Predicting the structure of proteins on the ribosome with RiBoltz2",
+  "doi": "10.64898/2026.12.05.771587",
+  "abstract": "The ribosome binds hundreds of proteins that regulate its function, yet the structural basis of many of these interactions remains inaccessible. Some ribosome-associated proteins are intrinsically disordered and many bind to the ribosome only transiently, frustrating both experimental imaging and computational prediction. The sheer size of the ribosome further complicates efforts to predict structures. Here we present RiBoltz2, a pipeline built on the Boltz-2 architecture that predicts the structures of proteins bound to the ribosome in under five minutes on a single Nvidia A100 GPU. RiBoltz2 simplifies the prediction task by folding a protein against a scaffold carved from a reference ribosome structure, rather than a complete ribosome. We predict structures of ribosome complexes containing several previously intractable proteins: the E3 ubiquitin ligase Hel2, the endonuclease Cue2, and the enigmatic eIF2A. These predictions reveal potential structural explanations for Hel2 collision sensing, the two functional modes of Cue2, and suggest a role for eIF2A as a 40S hibernation factor. Furthermore, we identify previously unknown ribosome binding proteins in E. coli and experimentally verify that YigA, one of the hits from the screen, associates with ribosomes on sucrose gradients. RiBoltz2 can be generalized to other megadalton-scale complexes, including those responsible for chromatin remodeling, transcription, splicing, and proteolysis.",
+  "authors": [
+    "Ouyang JR",
+    "Green R",
+    "Buskirk AR"
+  ],
+  "published_date": "2026-12-08",
+  "updated_date": "",
+  "journal": "bioRxiv",
+  "category": "",
+  "landing_url": "https://www.biorxiv.org/content/10.64898/2026.12.05.771587",
+  "pdf_url": "https://www.biorxiv.org/content/10.64898/2026.12.05.771587.full.pdf",
+  "pdf_path": "",
+  "pdf_downloaded": false,
+  "query": "(\"intrinsically disordered protein\" OR \"intrinsically disordered region\" OR \"intrinsically disordered\" OR \"disordered protein\" OR \"natively unfolded\" OR \"unstructured protein\" OR \"biomolecular condensate\") AND (\"protein-protein interaction\" OR interaction OR interact OR bind OR complex OR partner OR interface) AND (\"deep learning\" OR \"machine learning\" OR \"neural network\" OR \"graph neural network\" OR \"language model\" OR transformer OR \"diffusion model\" OR generative OR \"flow matching\" OR \"molecular dynamics\" OR simulation OR docking OR \"binding affinity\" OR prediction OR alphafold OR esmfold OR rosetta)",
+  "version": "",
+  "keywords": [],
+  "extra": {
+    "provider": "europepmc",
+    "epmc_id": "PPR1389158",
+    "raw_record": {
+      "id": "PPR1389158",
+      "source": "PPR",
+      "doi": "10.64898/2026.12.05.771587",
+      "title": "Predicting the structure of proteins on the ribosome with RiBoltz2",
+      "authorString": "Ouyang JR, Green R, Buskirk AR.",
+      "authorList": {
+        "author": [
+          {
+            "fullName": "Ouyang JR",
+            "lastName": "Ouyang",
+            "firstName": "Jonathan",
+            "initials": "JR"
+          },
+          {
+            "fullName": "Green R",
+            "lastName": "Green",
+            "firstName": "Rachel",
+            "initials": "R"
+          },
+          {
+            "fullName": "Buskirk AR",
+            "lastName": "Buskirk",
+            "firstName": "Allen",
+            "initials": "AR"
+          }
+        ]
+      },
+      "pubYear": "2026",
+      "abstractText": "The ribosome binds hundreds of proteins that regulate its function, yet the structural basis of many of these interactions remains inaccessible. Some ribosome-associated proteins are intrinsically disordered and many bind to the ribosome only transiently, frustrating both experimental imaging and computational prediction. The sheer size of the ribosome further complicates efforts to predict structures. Here we present RiBoltz2, a pipeline built on the Boltz-2 architecture that predicts the structures of proteins bound to the ribosome in under five minutes on a single Nvidia A100 GPU. RiBoltz2 simplifies the prediction task by folding a protein against a scaffold carved from a reference ribosome structure, rather than a complete ribosome. We predict structures of ribosome complexes containing several previously intractable proteins: the E3 ubiquitin ligase Hel2, the endonuclease Cue2, and the enigmatic eIF2A. These predictions reveal potential structural explanations for Hel2 collision sensing, the two functional modes of Cue2, and suggest a role for eIF2A as a 40S hibernation factor. Furthermore, we identify previously unknown ribosome binding proteins in E. coli and experimentally verify that YigA, one of the hits from the screen, associates with ribosomes on sucrose gradients. RiBoltz2 can be generalized to other megadalton-scale complexes, including those responsible for chromatin remodeling, transcription, splicing, and proteolysis.",
+      "pubTypeList": {
+        "pubType": [
+          "Preprint"
+        ]
+      },
+      "bookOrReportDetails": {
+        "publisher": "bioRxiv",
+        "yearOfPublication": 2026
+      },
+      "fullTextUrlList": {
+        "fullTextUrl": [
+          {
+            "availability": "Free",
+            "availabilityCode": "F",
+            "documentStyle": "doi",
+            "site": "DOI",
+            "url": "https://doi.org/10.64898/2026.12.05.771587"
+          }
+        ]
+      },
+      "isOpenAccess": "N",
+      "inEPMC": "N",
+      "inPMC": "N",
+      "citedByCount": 0,
+      "hasReferences": "N",
+      "hasTextMinedTerms": "N",
+      "hasDbCrossReferences": "N",
+      "hasPDF": "N",
+      "hasBook": "N",
+      "hasSuppl": "N",
+      "hasLabsLinks": "N",
+      "hasData": "N",
+      "authMan": "N",
+      "epmcAuthMan": "N",
+      "nihAuthMan": "N",
+      "hasTMAccessionNumbers": "N",
+      "dateOfCreation": "2026-12-10",
+      "firstPublicationDate": "2026-12-08",
+      "firstIndexDate": "2026-12-10",
+      "hasEvaluations": "N"
+    }
+  }
+}

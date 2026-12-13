@@ -1,0 +1,360 @@
+{
+  "identity": {
+    "pmid": "43146428",
+    "doi": "10.1177/10507256261511359",
+    "title": "Pathogenic THRB Splice Site Variants Lead to Exon 4 Skipping and TRbeta1 Gain of Function."
+  },
+  "content": {
+    "abstract": "BACKGROUND: Heterozygous c.283 + 1G>A and c.283G>A variants in the THRB gene, encoding for thyroid hormone receptor (TR) beta1 and beta2, lead to autosomal dominant macular dystrophy (ADMD). We report the detailed clinical characterization of two first-degree relatives with ADMD, heterozygous for THRB c.283 + 1G>A, and an unrelated ADMD patient with a novel variant, c.283G>C. The genomic and molecular consequences of both variants were studied. METHODS: Genomic DNA and messenger RNA were obtained from leukocytes. Clinical characterization included biochemistry, bone density and body composition, electrocardiography, echocardiography, ultrasound, audiometry, and color vision. In vitro assays investigated TR function and DNA binding. RESULTS: The patients manifested no resistance to thyroid hormone beta (RTHbeta) and had normal free T4 and thyrotropin. Detailed studies in two patients showed no goiter, tachycardia, hypercholesterolemia, or hepatic steatosis. Hearing was not impaired. Both had impaired color vision and reduced bone density. Reverse transcription-polymerase chain reaction from all three patients revealed skipping of exon 4 exclusive to TRbeta1, producing a deletion of 87 amino acids in the N-terminal domain (TRbeta1(DeltaE8_K94)). In vitro, DNA-binding affinity of TRbeta1(DeltaE8_K94) to DR4-TRE with or without RXRalpha was comparable to TRbeta1(WT). Remarkably, TRbeta1(DeltaE8_K94) was transcriptionally twice as active as TRbeta1(WT) with a similar EC(50) for T3, demonstrating gain of function of TRbeta1(DeltaE8_K94). THRA expression in leukocytes was increased 3-fold compared with unrelated controls and different from RTHbeta patients. CONCLUSIONS: These THRB splice site variants produce TRbeta1 exon 4 skipping, resulting in a gain-of-function mutant, TRbeta1(DeltaE8_K94). This explains the dominant ADMD phenotype devoid of RTHbeta and suggests a TRbeta1 gain-of-function syndrome.",
+    "keywords": [
+      "THRB",
+      "TRbeta1",
+      "color vision",
+      "exon 4 skipping",
+      "gain-of-function",
+      "intrinsically disordered region",
+      "macular degeneration",
+      "resistance to thyroid hormone (RTH)",
+      "thyroid hormone receptor"
+    ],
+    "mesh_terms": [],
+    "pub_types": [
+      "Journal Article"
+    ]
+  },
+  "contributors": {
+    "medline": {
+      "full_names": [
+        "Hones, Georg Sebastian",
+        "Liao, Xiao-Hui",
+        "Sevindik, Fatma Zehra",
+        "Mahler, Elisa Annabelle",
+        "Herrmann, Philipp",
+        "Eckstein, Anja",
+        "Fuhrer, Dagmar",
+        "Moreno, Jesus Francisco",
+        "Chiang, John",
+        "Vincent, Andrea Louise",
+        "Weiss, Roy E",
+        "Dumitrescu, Alexandra Mihaela",
+        "Refetoff, Samuel",
+        "Moeller, Lars Christian"
+      ],
+      "short_names": [
+        "Hones GS",
+        "Liao XH",
+        "Sevindik FZ",
+        "Mahler EA",
+        "Herrmann P",
+        "Eckstein A",
+        "Fuhrer D",
+        "Moreno JF",
+        "Chiang J",
+        "Vincent AL",
+        "Weiss RE",
+        "Dumitrescu AM",
+        "Refetoff S",
+        "Moeller LC"
+      ],
+      "auids": [
+        "ORCID: 0000-0002-5080-7166"
+      ],
+      "affiliations": [
+        "Department of Endocrinology, Diabetes and Metabolism and Division of Laboratory Research and Center for Rare Endocrine Diseases/Endo-ERN, University Hospital Essen, Essen, Germany.",
+        "Center Endocrine Medicine, University Hospital Essen, Essen, Germany.",
+        "Department of Medicine, The University of Chicago, Chicago, Illinois, USA.",
+        "Department of Endocrinology, Diabetes and Metabolism and Division of Laboratory Research and Center for Rare Endocrine Diseases/Endo-ERN, University Hospital Essen, Essen, Germany.",
+        "Center Endocrine Medicine, University Hospital Essen, Essen, Germany.",
+        "Department of Ophthalmology, University Hospital Bonn, Bonn, Germany.",
+        "Ophthalmology Department, Necker Enfants Malades University Hospital, Assistance Publique-Hopitaux de Paris (AP-HP), Paris Cite University, Paris, France.",
+        "Department of Ophthalmology, University Hospital Bonn, Bonn, Germany.",
+        "Center Endocrine Medicine, University Hospital Essen, Essen, Germany.",
+        "Department of Ophthalmology, University Hospital Essen, Essen, Germany.",
+        "Department of Endocrinology, Diabetes and Metabolism and Division of Laboratory Research and Center for Rare Endocrine Diseases/Endo-ERN, University Hospital Essen, Essen, Germany.",
+        "Center Endocrine Medicine, University Hospital Essen, Essen, Germany.",
+        "Department of Medicine, The University of Chicago, Chicago, Illinois, USA.",
+        "Molecular Vision Laboratory, Hillsboro, Oregon, USA.",
+        "Department of Ophthalmology, New Zealand National Eye Centre, Faculty of Medical and Health Science, University of Auckland, Auckland, New Zealand.",
+        "Eye Department Greenlane Clinical Centre, Te Toka Tumai, Te Whatu Ora Health New Zealand, Auckland, New Zealand.",
+        "Department of Medicine, University of Miami Miller School of Medicine, Miami, Florida, USA.",
+        "Department of Medicine, The University of Chicago, Chicago, Illinois, USA.",
+        "Committee on Molecular Metabolism and Nutrition, The University of Chicago, Chicago, Illinois, USA.",
+        "Department of Medicine, The University of Chicago, Chicago, Illinois, USA.",
+        "Department of Pediatrics and Committee on Genetics, The University of Chicago, Chicago, Illinois, USA.",
+        "Department of Endocrinology, Diabetes and Metabolism and Division of Laboratory Research and Center for Rare Endocrine Diseases/Endo-ERN, University Hospital Essen, Essen, Germany.",
+        "Center Endocrine Medicine, University Hospital Essen, Essen, Germany."
+      ]
+    },
+    "xml": [
+      {
+        "full_name": "Hönes, Georg Sebastian",
+        "short_name": "Hönes GS",
+        "identifiers": [
+          "0000-0002-5080-7166"
+        ],
+        "affiliations": [
+          "Department of Endocrinology, Diabetes and Metabolism and Division of Laboratory Research and Center for Rare Endocrine Diseases/Endo-ERN, University Hospital Essen, Essen, Germany.",
+          "Center Endocrine Medicine, University Hospital Essen, Essen, Germany."
+        ]
+      },
+      {
+        "full_name": "Liao, Xiao-Hui",
+        "short_name": "Liao XH",
+        "identifiers": [],
+        "affiliations": [
+          "Department of Medicine, The University of Chicago, Chicago, Illinois, USA."
+        ]
+      },
+      {
+        "full_name": "Sevindik, Fatma Zehra",
+        "short_name": "Sevindik FZ",
+        "identifiers": [],
+        "affiliations": [
+          "Department of Endocrinology, Diabetes and Metabolism and Division of Laboratory Research and Center for Rare Endocrine Diseases/Endo-ERN, University Hospital Essen, Essen, Germany.",
+          "Center Endocrine Medicine, University Hospital Essen, Essen, Germany."
+        ]
+      },
+      {
+        "full_name": "Mahler, Elisa Annabelle",
+        "short_name": "Mahler EA",
+        "identifiers": [],
+        "affiliations": [
+          "Department of Ophthalmology, University Hospital Bonn, Bonn, Germany.",
+          "Ophthalmology Department, Necker Enfants Malades University Hospital, Assistance Publique-Hôpitaux de Paris (AP-HP), Paris Cité University, Paris, France."
+        ]
+      },
+      {
+        "full_name": "Herrmann, Philipp",
+        "short_name": "Herrmann P",
+        "identifiers": [],
+        "affiliations": [
+          "Department of Ophthalmology, University Hospital Bonn, Bonn, Germany."
+        ]
+      },
+      {
+        "full_name": "Eckstein, Anja",
+        "short_name": "Eckstein A",
+        "identifiers": [],
+        "affiliations": [
+          "Center Endocrine Medicine, University Hospital Essen, Essen, Germany.",
+          "Department of Ophthalmology, University Hospital Essen, Essen, Germany."
+        ]
+      },
+      {
+        "full_name": "Führer, Dagmar",
+        "short_name": "Führer D",
+        "identifiers": [],
+        "affiliations": [
+          "Department of Endocrinology, Diabetes and Metabolism and Division of Laboratory Research and Center for Rare Endocrine Diseases/Endo-ERN, University Hospital Essen, Essen, Germany.",
+          "Center Endocrine Medicine, University Hospital Essen, Essen, Germany."
+        ]
+      },
+      {
+        "full_name": "Moreno, Jesus Francisco",
+        "short_name": "Moreno JF",
+        "identifiers": [],
+        "affiliations": [
+          "Department of Medicine, The University of Chicago, Chicago, Illinois, USA."
+        ]
+      },
+      {
+        "full_name": "Chiang, John",
+        "short_name": "Chiang J",
+        "identifiers": [],
+        "affiliations": [
+          "Molecular Vision Laboratory, Hillsboro, Oregon, USA."
+        ]
+      },
+      {
+        "full_name": "Vincent, Andrea Louise",
+        "short_name": "Vincent AL",
+        "identifiers": [],
+        "affiliations": [
+          "Department of Ophthalmology, New Zealand National Eye Centre, Faculty of Medical and Health Science, University of Auckland, Auckland, New Zealand.",
+          "Eye Department Greenlane Clinical Centre, Te Toka Tumai, Te Whatu Ora Health New Zealand, Auckland, New Zealand."
+        ]
+      },
+      {
+        "full_name": "Weiss, Roy E",
+        "short_name": "Weiss RE",
+        "identifiers": [],
+        "affiliations": [
+          "Department of Medicine, University of Miami Miller School of Medicine, Miami, Florida, USA."
+        ]
+      },
+      {
+        "full_name": "Dumitrescu, Alexandra Mihaela",
+        "short_name": "Dumitrescu AM",
+        "identifiers": [],
+        "affiliations": [
+          "Department of Medicine, The University of Chicago, Chicago, Illinois, USA.",
+          "Committee on Molecular Metabolism and Nutrition, The University of Chicago, Chicago, Illinois, USA."
+        ]
+      },
+      {
+        "full_name": "Refetoff, Samuel",
+        "short_name": "Refetoff S",
+        "identifiers": [],
+        "affiliations": [
+          "Department of Medicine, The University of Chicago, Chicago, Illinois, USA.",
+          "Department of Pediatrics and Committee on Genetics, The University of Chicago, Chicago, Illinois, USA."
+        ]
+      },
+      {
+        "full_name": "Moeller, Lars Christian",
+        "short_name": "Moeller LC",
+        "identifiers": [],
+        "affiliations": [
+          "Department of Endocrinology, Diabetes and Metabolism and Division of Laboratory Research and Center for Rare Endocrine Diseases/Endo-ERN, University Hospital Essen, Essen, Germany.",
+          "Center Endocrine Medicine, University Hospital Essen, Essen, Germany."
+        ]
+      }
+    ]
+  },
+  "source": {
+    "journal_title": [
+      "Thyroid : official journal of the American Thyroid Association"
+    ],
+    "journal_abbrev": [
+      "Thyroid"
+    ],
+    "pub_date": "2026 Dec 7",
+    "pub_year": "2026",
+    "pub_types": [
+      "Journal Article"
+    ]
+  },
+  "metadata": {
+    "entrez_date": "2026/12/07 05:32",
+    "fetched_at": "2026-12-13 15:43:01"
+  },
+  "links": {
+    "cites": [],
+    "refs": [],
+    "similar": [
+      "43146428",
+      "42078357",
+      "37547476",
+      "40295579",
+      "34956926",
+      "11726557",
+      "33333891",
+      "37992217",
+      "15233549",
+      "31934554",
+      "10401662",
+      "9827656",
+      "39091608",
+      "9140079",
+      "30027432",
+      "33353459",
+      "35689814",
+      "10566629",
+      "26241124",
+      "26820127",
+      "10090317",
+      "42874294",
+      "8674808",
+      "34069457",
+      "9624596",
+      "21871106",
+      "9685218",
+      "41153457",
+      "37033230",
+      "37587475",
+      "34727089",
+      "7491112",
+      "20691260",
+      "9100577",
+      "41267806",
+      "9605519",
+      "9141558",
+      "33960321",
+      "9348197",
+      "39713907",
+      "19268523",
+      "8594618",
+      "19378427",
+      "15802373",
+      "39476806",
+      "28471274",
+      "9041123",
+      "42936413",
+      "32635414",
+      "25633667",
+      "32153641",
+      "22696245",
+      "24031088",
+      "25063548",
+      "41997342",
+      "32581500",
+      "28257829",
+      "17218414",
+      "22319036",
+      "30497070",
+      "8701076",
+      "38877800",
+      "19171649",
+      "35864542",
+      "42620875",
+      "23806029",
+      "17177139",
+      "42319533",
+      "8040316",
+      "36506769",
+      "10691308",
+      "25135573",
+      "21703645",
+      "41923883",
+      "39541421",
+      "31902113",
+      "30693116",
+      "23621778",
+      "26527882",
+      "22919057",
+      "30595106",
+      "42935526",
+      "26802880",
+      "30458118",
+      "26754848",
+      "28527577",
+      "8175986",
+      "1563081",
+      "16357047",
+      "12382103",
+      "42099606",
+      "42901825",
+      "24847461",
+      "11061510",
+      "42231433",
+      "7796935",
+      "15186611",
+      "41800491",
+      "15105435",
+      "31590893"
+    ],
+    "review": [
+      "43146428",
+      "9827656",
+      "8594618",
+      "41997342",
+      "22319036",
+      "8701076",
+      "25135573",
+      "39541421",
+      "28527577"
+    ],
+    "pmc": [],
+    "entrez": {},
+    "external": [
+      {
+        "url": "https://journals.sagepub.com/doi/10.1177/10507256261511359?url_ver=Z39.88-2003&rfr_id=ori:rid:crossref.org&rfr_dat=cr_pub  0pubmed",
+        "provider": "Atypon",
+        "category": "Full Text Sources",
+        "attribute": "subscription/membership/fee required",
+        "linkname": ""
+      }
+    ],
+    "text_mined": []
+  }
+}

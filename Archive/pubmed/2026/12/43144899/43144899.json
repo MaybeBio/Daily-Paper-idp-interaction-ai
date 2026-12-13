@@ -1,0 +1,254 @@
+{
+  "identity": {
+    "pmid": "43144899",
+    "doi": "10.1134/S0006297926602959",
+    "title": "Drosophila melanogaster as a Genetic Model for Studying Biomolecular Condensates and Phase Separation in vivo."
+  },
+  "content": {
+    "abstract": "Drosophila melanogaster is a critically important model for studying liquid-liquid phase separation (LLPS) in vivo. This review systematizes the data on key Drosophila proteins that form biomolecular condensates in various cellular processes: in the germline (Oskar, Vasa, Tudor, Aubergine, Gcl), oogenesis and early embryogenesis (Cup, Trailer hitch), signaling pathways (Hedgehog, Ci/Gli), nuclear bodies (Polycomb), neurons (FUS/dFUS, ELAV), and stress responses (Hsp70, Rpb4). The key focus of the review is the germline-specific variant of the NAC chaperone complex, gNAC, discovered by Academician V. A. Gvozdev. According to bioinformatic predictions, gNAC possesses features characteristic of the LLPS drivers; yet direct biophysical evidence for its ability to undergo LLPS has not yet been obtained. We hypothesize that gNAC could participate in organization of the specialized ribosomal complexes in the germline, operating at the interface of translation and proteostasis; although this model remains hypothetical and requires experimental validation. Contemporary methods for studying LLPS in Drosophila (FRAP, super-resolution microscopy, optodroplets, models of neurodegenerative diseases) are discussed, as well as the unique contribution of this model to understanding the fundamental principles of LLPS and its role in development, tissue specificity, and human pathologies.",
+    "keywords": [
+      "biomolecular condensates",
+      "gNAC chaperone",
+      "germline",
+      "intrinsically disordered proteins"
+    ],
+    "mesh_terms": [
+      "Animals",
+      "*Drosophila melanogaster/genetics/metabolism",
+      "Phase Separation",
+      "*Drosophila Proteins/metabolism/genetics",
+      "*Biomolecular Condensates/metabolism/chemistry",
+      "*Models, Genetic"
+    ],
+    "pub_types": [
+      "Journal Article",
+      "Review"
+    ]
+  },
+  "contributors": {
+    "medline": {
+      "full_names": [
+        "Galzitskaya, Oxana V"
+      ],
+      "short_names": [
+        "Galzitskaya OV"
+      ],
+      "auids": [],
+      "affiliations": [
+        "Gamaleya Research Centre of Epidemiology and Microbiology, Ministry of Health of the Russian Federation, Moscow, 123098, Russia.",
+        "Institute of Protein Research, Russian Academy of Sciences, Pushchino, Moscow Region, 142290, Russia. ogalzit@vega.protres.ru.",
+        "Institute of Theoretical and Experimental Biophysics, Russian Academy of Sciences, Pushchino, Moscow Region, 142290, Russia."
+      ]
+    },
+    "xml": [
+      {
+        "full_name": "Galzitskaya, Oxana V",
+        "short_name": "Galzitskaya OV",
+        "identifiers": [],
+        "affiliations": [
+          "Gamaleya Research Centre of Epidemiology and Microbiology, Ministry of Health of the Russian Federation, Moscow, 123098, Russia.",
+          "Institute of Protein Research, Russian Academy of Sciences, Pushchino, Moscow Region, 142290, Russia. ogalzit@vega.protres.ru.",
+          "Institute of Theoretical and Experimental Biophysics, Russian Academy of Sciences, Pushchino, Moscow Region, 142290, Russia."
+        ]
+      }
+    ]
+  },
+  "source": {
+    "journal_title": [
+      "Biochemistry. Biokhimiia"
+    ],
+    "journal_abbrev": [
+      "Biochemistry (Mosc)"
+    ],
+    "pub_date": "2026 Nov",
+    "pub_year": "2026",
+    "pub_types": [
+      "Journal Article",
+      "Review"
+    ]
+  },
+  "metadata": {
+    "entrez_date": "2026/12/07 00:42",
+    "fetched_at": "2026-12-13 15:43:01"
+  },
+  "links": {
+    "cites": [],
+    "refs": [],
+    "similar": [
+      "43144899",
+      "41780630",
+      "42913489",
+      "38446061",
+      "41480717",
+      "40682822",
+      "32615218",
+      "42297563",
+      "40441156",
+      "43031504",
+      "39987501",
+      "39316611",
+      "35325593",
+      "39653851",
+      "42554499",
+      "41457474",
+      "42692763",
+      "40515902",
+      "41946638",
+      "41790295",
+      "40616404",
+      "41218708",
+      "43027909",
+      "42608397",
+      "39947751",
+      "43093510",
+      "42853069",
+      "40291420",
+      "43094351",
+      "42675502",
+      "42315359",
+      "33930220",
+      "40804711",
+      "40943143",
+      "42243951",
+      "41587927",
+      "41524628",
+      "42276972",
+      "37735903",
+      "39271704",
+      "42420726",
+      "42589422",
+      "42379163",
+      "37384531",
+      "40527409",
+      "34334791",
+      "42444402",
+      "38251748",
+      "41535729",
+      "42033523",
+      "20946872",
+      "39476948",
+      "41307542",
+      "34371110",
+      "40849651",
+      "41860722",
+      "43133490",
+      "36524527",
+      "43088403",
+      "39460625",
+      "36350034",
+      "39263986",
+      "43002834",
+      "42595027",
+      "42573943",
+      "31941785",
+      "42754322",
+      "43102932",
+      "39034215",
+      "41363845",
+      "37553798",
+      "41351836",
+      "42535885",
+      "36657879",
+      "31218815",
+      "34767801",
+      "40911418",
+      "37496271",
+      "43046224",
+      "41575805",
+      "37328094",
+      "40629388",
+      "34772789",
+      "39212966",
+      "34716273",
+      "40748104",
+      "39482532",
+      "41346115",
+      "39964249",
+      "40615422",
+      "41360394",
+      "36227471",
+      "34606793",
+      "38063081",
+      "41500492",
+      "42480425",
+      "38621751",
+      "21179512",
+      "40940766",
+      "28342748"
+    ],
+    "review": [
+      "43144899",
+      "42913489",
+      "41480717",
+      "43031504",
+      "42554499",
+      "41946638",
+      "41790295",
+      "40616404",
+      "43027909",
+      "42608397",
+      "39947751",
+      "43093510",
+      "43094351",
+      "42675502",
+      "33930220",
+      "40804711",
+      "40943143",
+      "42243951",
+      "41587927",
+      "42276972",
+      "37735903",
+      "42589422",
+      "42379163",
+      "40527409",
+      "34334791",
+      "42444402",
+      "42033523",
+      "41307542",
+      "34371110",
+      "40849651",
+      "41860722",
+      "43133490",
+      "36524527",
+      "43088403",
+      "36350034",
+      "39263986",
+      "43002834",
+      "42595027",
+      "42573943",
+      "42754322",
+      "39034215",
+      "31218815",
+      "34767801",
+      "37496271",
+      "43046224",
+      "41575805",
+      "34772789",
+      "39482532",
+      "41346115",
+      "39964249",
+      "41500492",
+      "42480425",
+      "38621751"
+    ],
+    "pmc": [],
+    "entrez": {},
+    "external": [
+      {
+        "url": "https://doi.org/10.1134/S0006297926602959",
+        "provider": "Biochemistry (Moscow)",
+        "category": "Full Text Sources",
+        "attribute": "subscription/membership/fee required",
+        "linkname": ""
+      },
+      {
+        "url": "https://assays.cancer.gov/CPTAC-1360",
+        "provider": "NCI CPTAC Assay Portal",
+        "category": "Miscellaneous",
+        "attribute": "free resource",
+        "linkname": ""
+      }
+    ],
+    "text_mined": []
+  }
+}

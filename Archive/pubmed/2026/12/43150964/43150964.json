@@ -1,0 +1,150 @@
+{
+  "identity": {
+    "pmid": "43150964",
+    "doi": "10.1016/j.isci.2026.118366",
+    "title": "Principles governing phase-separated protein nanoclusters revealed by quantitative modeling."
+  },
+  "content": {
+    "abstract": "Protein spatial organization via liquid-liquid phase separation (LLPS) is a fundamental mechanism regulating cellular biochemistry, governed by different intrinsic and extrinsic factors. Focusing on the postsynaptic density (PSD), a membraneless synaptic compartment characterized by plasticity-dependent PSD95 nanoclusters, we integrate in-cellulo MINFLUX microscopy with particle-based simulations to develop a computational framework for analyzing multi-factor regulation of protein organization. Moving beyond traditional mass-conserving models, we incorporate continuous PSD95 exchange between the PSD and cellular environment. This open-system approach reveals that nanocluster size and abundance are jointly governed by freely diffusible PSD95 availability and binding affinity, modulated by phosphorylation. We propose a well-controlled temporally ordered sequence of availability and affinity changes during long-term potentiation that qualitatively recapitulates PSD95 nanocluster remodeling. Disruption of this dynamic balance may impair synaptic architecture and contribute to neurological disease.",
+    "keywords": [
+      "MINFLUX microscopy",
+      "PSD95",
+      "liquid-liquid phase separation",
+      "nanoclusters",
+      "open-system modeling",
+      "postsynaptic density",
+      "synaptic plasticity"
+    ],
+    "mesh_terms": [],
+    "pub_types": [
+      "Journal Article"
+    ]
+  },
+  "contributors": {
+    "medline": {
+      "full_names": [
+        "Safari, Nahid",
+        "Augusta do Rego Barros Fernandes Lima, Maria",
+        "Rossetto, Riccardo",
+        "Zwicker, David",
+        "D'Este, Elisa",
+        "Tetzlaff, Christian"
+      ],
+      "short_names": [
+        "Safari N",
+        "Augusta do Rego Barros Fernandes Lima M",
+        "Rossetto R",
+        "Zwicker D",
+        "D'Este E",
+        "Tetzlaff C"
+      ],
+      "auids": [],
+      "affiliations": [
+        "Computational Synaptic Physiology, Department for Neuro- and Sensory Physiology, University Medical Center Gottingen, Humboldtallee 23, 37073 Gottingen, Germany.",
+        "Department of Optical Nanoscopy, Max Planck Institute for Medical Research, Jahnstrasse 29, 69120 Heidelberg, Germany.",
+        "Max Planck Institute for Dynamics and Self-Organization, Am Fassberg 17, 37077 Gottingen, Germany.",
+        "Institute for the Dynamics of Complex Systems, Friedrich-Hund-Platz 1, 37077 Gottingen, Germany.",
+        "Max Planck Institute for Dynamics and Self-Organization, Am Fassberg 17, 37077 Gottingen, Germany.",
+        "Optical Microscopy Facility, Max Planck Institute for Medical Research, Jahnstrasse 29, 69120 Heidelberg, Germany.",
+        "Computational Synaptic Physiology, Department for Neuro- and Sensory Physiology, University Medical Center Gottingen, Humboldtallee 23, 37073 Gottingen, Germany."
+      ]
+    },
+    "xml": [
+      {
+        "full_name": "Safari, Nahid",
+        "short_name": "Safari N",
+        "identifiers": [],
+        "affiliations": [
+          "Computational Synaptic Physiology, Department for Neuro- and Sensory Physiology, University Medical Center Göttingen, Humboldtallee 23, 37073 Göttingen, Germany."
+        ]
+      },
+      {
+        "full_name": "Augusta do Rego Barros Fernandes Lima, Maria",
+        "short_name": "Augusta do Rego Barros Fernandes Lima M",
+        "identifiers": [],
+        "affiliations": [
+          "Department of Optical Nanoscopy, Max Planck Institute for Medical Research, Jahnstraße 29, 69120 Heidelberg, Germany."
+        ]
+      },
+      {
+        "full_name": "Rossetto, Riccardo",
+        "short_name": "Rossetto R",
+        "identifiers": [],
+        "affiliations": [
+          "Max Planck Institute for Dynamics and Self-Organization, Am Faßberg 17, 37077 Göttingen, Germany.",
+          "Institute for the Dynamics of Complex Systems, Friedrich-Hund-Platz 1, 37077 Göttingen, Germany."
+        ]
+      },
+      {
+        "full_name": "Zwicker, David",
+        "short_name": "Zwicker D",
+        "identifiers": [],
+        "affiliations": [
+          "Max Planck Institute for Dynamics and Self-Organization, Am Faßberg 17, 37077 Göttingen, Germany."
+        ]
+      },
+      {
+        "full_name": "D'Este, Elisa",
+        "short_name": "D'Este E",
+        "identifiers": [],
+        "affiliations": [
+          "Optical Microscopy Facility, Max Planck Institute for Medical Research, Jahnstraße 29, 69120 Heidelberg, Germany."
+        ]
+      },
+      {
+        "full_name": "Tetzlaff, Christian",
+        "short_name": "Tetzlaff C",
+        "identifiers": [],
+        "affiliations": [
+          "Computational Synaptic Physiology, Department for Neuro- and Sensory Physiology, University Medical Center Göttingen, Humboldtallee 23, 37073 Göttingen, Germany."
+        ]
+      }
+    ]
+  },
+  "source": {
+    "journal_title": [
+      "iScience"
+    ],
+    "journal_abbrev": [
+      "iScience"
+    ],
+    "pub_date": "2026 Dec 22",
+    "pub_year": "2026",
+    "pub_types": [
+      "Journal Article"
+    ]
+  },
+  "metadata": {
+    "entrez_date": "2026/12/08 05:34",
+    "fetched_at": "2026-12-13 15:43:01"
+  },
+  "links": {
+    "cites": [],
+    "refs": [],
+    "similar": [
+      "43150964"
+    ],
+    "review": [
+      "43150964"
+    ],
+    "pmc": [],
+    "entrez": {},
+    "external": [
+      {
+        "url": "https://linkinghub.elsevier.com/retrieve/pii/S2589-0042(26)03749-1",
+        "provider": "Elsevier Science",
+        "category": "Full Text Sources",
+        "attribute": "free resource",
+        "linkname": ""
+      },
+      {
+        "url": "https://pmc.ncbi.nlm.nih.gov/articles/pmid/43150964/",
+        "provider": "PubMed Central",
+        "category": "Full Text Sources",
+        "attribute": "free resource",
+        "linkname": ""
+      }
+    ],
+    "text_mined": []
+  }
+}

@@ -1,0 +1,122 @@
+{
+  "identity": {
+    "pmid": "43166739",
+    "doi": "10.1016/j.jbc.2026.113835",
+    "title": "Membrane curvature sensing and induction by the N-terminal amphipathic helix alpha1 of a cyanobacterial CurT protein."
+  },
+  "content": {
+    "abstract": "The morphology of biological membranes is intimately linked to their functional performance. In the cyanobacterium Synechocystis sp. PCC 6803, the SynCurT protein, a homolog of the Arabidopsis CURT1 family proteins, constitutes a pivotal regulator of thylakoid architecture. SynCurT concentrates at thylakoid margin regions, where it is proposed to sense and induce curvature. Central to this activity potentially is the N-terminal amphipathic helix alpha1. A synthetic peptide encompassing alpha1 is intrinsically disordered in aqueous solution but adopts an alpha-helical conformation upon membrane binding, as demonstrated by fluorescence and circular-dichroism spectroscopy and corroborated by atomistic molecular-dynamics simulations that reveal membrane-dependent helix stability. alpha1 is intermediate between canonical ALPS motifs, which anchor via hydrophobic insertion into the lipid packing and lack charged residues, and helices that bind mainly electrostatically. Carrying charged residues on its polar face, it does not meet the strict criteria for a true ALPS motif. The peptide preferentially interacts with uncharged lipid surfaces and binds more avidly to highly curved liposomes, indicating both curvature-sensing and curvature-inducing properties. Coarse-grained simulations support these observations, showing enrichment of the helix at positively curved membrane regions; peptide flexibility proves essential for this curvature sensing. Collectively, this study delineates the molecular mechanism by which the SynCurT amphipathic helix detects and possibly induces membrane curvature, highlighting lipid charges and protein flexibility as critical determinants of thylakoid membrane remodeling.",
+    "keywords": [
+      "REEP",
+      "chloroplast",
+      "curvature",
+      "cyanobacteria",
+      "fluorescence",
+      "membrane biogenesis",
+      "membrane structure",
+      "molecular dynamics",
+      "reticulon",
+      "thylakoid membrane"
+    ],
+    "mesh_terms": [],
+    "pub_types": [
+      "Journal Article"
+    ]
+  },
+  "contributors": {
+    "medline": {
+      "full_names": [
+        "Briger, Pia",
+        "Buwa, Shivani",
+        "Sengupta, Durba",
+        "Schneider, Dirk"
+      ],
+      "short_names": [
+        "Briger P",
+        "Buwa S",
+        "Sengupta D",
+        "Schneider D"
+      ],
+      "auids": [],
+      "affiliations": [
+        "Department of Chemistry - Biochemistry, Johannes Gutenberg University, 55128 Mainz, Germany.",
+        "CSIR-National Chemical Laboratory, Pune, 411008, India; Academy of Scientific and Innovative Research (AcSIR), Ghaziabad, 201002, India.",
+        "CSIR-National Chemical Laboratory, Pune, 411008, India; Academy of Scientific and Innovative Research (AcSIR), Ghaziabad, 201002, India. Electronic address: d.sengupta.ncl@csir.res.in.",
+        "Department of Chemistry - Biochemistry, Johannes Gutenberg University, 55128 Mainz, Germany; Institute of Molecular Physiology, Johannes Gutenberg University, 55099 Mainz, Germany. Electronic address: Dirk.Schneider@uni-mainz.de."
+      ]
+    },
+    "xml": [
+      {
+        "full_name": "Briger, Pia",
+        "short_name": "Briger P",
+        "identifiers": [],
+        "affiliations": [
+          "Department of Chemistry - Biochemistry, Johannes Gutenberg University, 55128 Mainz, Germany."
+        ]
+      },
+      {
+        "full_name": "Buwa, Shivani",
+        "short_name": "Buwa S",
+        "identifiers": [],
+        "affiliations": [
+          "CSIR-National Chemical Laboratory, Pune, 411008, India; Academy of Scientific and Innovative Research (AcSIR), Ghaziabad, 201002, India."
+        ]
+      },
+      {
+        "full_name": "Sengupta, Durba",
+        "short_name": "Sengupta D",
+        "identifiers": [],
+        "affiliations": [
+          "CSIR-National Chemical Laboratory, Pune, 411008, India; Academy of Scientific and Innovative Research (AcSIR), Ghaziabad, 201002, India. Electronic address: d.sengupta.ncl@csir.res.in."
+        ]
+      },
+      {
+        "full_name": "Schneider, Dirk",
+        "short_name": "Schneider D",
+        "identifiers": [],
+        "affiliations": [
+          "Department of Chemistry - Biochemistry, Johannes Gutenberg University, 55128 Mainz, Germany; Institute of Molecular Physiology, Johannes Gutenberg University, 55099 Mainz, Germany. Electronic address: Dirk.Schneider@uni-mainz.de."
+        ]
+      }
+    ]
+  },
+  "source": {
+    "journal_title": [
+      "The Journal of biological chemistry"
+    ],
+    "journal_abbrev": [
+      "J Biol Chem"
+    ],
+    "pub_date": "2026 Dec 10",
+    "pub_year": "2026",
+    "pub_types": [
+      "Journal Article"
+    ]
+  },
+  "metadata": {
+    "entrez_date": "2026/12/10 23:32",
+    "fetched_at": "2026-12-13 15:43:01"
+  },
+  "links": {
+    "cites": [],
+    "refs": [],
+    "similar": [
+      "43166739"
+    ],
+    "review": [
+      "43166739"
+    ],
+    "pmc": [],
+    "entrez": {},
+    "external": [
+      {
+        "url": "https://linkinghub.elsevier.com/retrieve/pii/S0021-9258(26)02708-0",
+        "provider": "Elsevier Science",
+        "category": "Full Text Sources",
+        "attribute": "free resource",
+        "linkname": ""
+      }
+    ],
+    "text_mined": []
+  }
+}

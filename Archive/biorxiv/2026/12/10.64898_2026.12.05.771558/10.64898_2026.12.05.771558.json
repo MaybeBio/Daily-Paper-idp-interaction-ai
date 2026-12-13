@@ -1,0 +1,105 @@
+{
+  "source": "biorxiv",
+  "source_id": "10.64898/2026.12.05.771558",
+  "title": "Spatial distribution of FG repeats in the inner ring of the nuclear pore complex studied by molecular dynamics simulations",
+  "doi": "10.64898/2026.12.05.771558",
+  "abstract": "The nuclear pore complex (NPC) mediates selective transport between the nucleus and the cytoplasm. Intrinsically disordered chains containing phenylalanine glycine (FG) repeats extend into the central channel and contribute to its selective barrier. Some of the FG repeats are tethered to the inner ring of the NPC. Dilation of the ring increases the space available to the FG repeats and changes the spacing between their anchor sites. Although structural models of the NPC locate these sites, the flexibility of the FG repeats makes it difficult to resolve how they occupy the channel and contact each other. We used all-atom molecular dynamics simulations to compare the constricted and the dilated inner ring models of the human NPC, each containing 128 tethered chains representing four types of FG repeats: the N-terminus of Nup54 (Nup54N), Nup58 (Nup58N), and Nup62 (Nup62N), and the C-terminus of Nup58 (Nup58C). The dilated model exhibits a wider central low density region than the constricted model, while Nup58N and Nup62N together account for most residues near the pore axis in both models. Nup58N_Nup62N also forms the largest number of interchain contacts. These findings connect the inner ring geometry with the spatial distribution of the FG repeats, which provide a structural reference for further studies of the nuclear pore barrier.",
+  "authors": [
+    "Bao X",
+    "Chen G",
+    "Liu D",
+    "Zhang Z"
+  ],
+  "published_date": "2026-12-09",
+  "updated_date": "",
+  "journal": "bioRxiv",
+  "category": "",
+  "landing_url": "https://www.biorxiv.org/content/10.64898/2026.12.05.771558",
+  "pdf_url": "https://www.biorxiv.org/content/10.64898/2026.12.05.771558.full.pdf",
+  "pdf_path": "",
+  "pdf_downloaded": false,
+  "query": "(\"intrinsically disordered protein\" OR \"intrinsically disordered region\" OR \"intrinsically disordered\" OR \"disordered protein\" OR \"natively unfolded\" OR \"unstructured protein\" OR \"biomolecular condensate\") AND (\"protein-protein interaction\" OR interaction OR interact OR bind OR complex OR partner OR interface) AND (\"deep learning\" OR \"machine learning\" OR \"neural network\" OR \"graph neural network\" OR \"language model\" OR transformer OR \"diffusion model\" OR generative OR \"flow matching\" OR \"molecular dynamics\" OR simulation OR docking OR \"binding affinity\" OR prediction OR alphafold OR esmfold OR rosetta)",
+  "version": "",
+  "keywords": [],
+  "extra": {
+    "provider": "europepmc",
+    "epmc_id": "PPR1389073",
+    "raw_record": {
+      "id": "PPR1389073",
+      "source": "PPR",
+      "doi": "10.64898/2026.12.05.771558",
+      "title": "Spatial distribution of FG repeats in the inner ring of the nuclear pore complex studied by molecular dynamics simulations",
+      "authorString": "Bao X, Chen G, Liu D, Zhang Z.",
+      "authorList": {
+        "author": [
+          {
+            "fullName": "Bao X",
+            "lastName": "Bao",
+            "firstName": "Xuyuan",
+            "initials": "X"
+          },
+          {
+            "fullName": "Chen G",
+            "lastName": "Chen",
+            "firstName": "Guanglin",
+            "initials": "G"
+          },
+          {
+            "fullName": "Liu D",
+            "lastName": "Liu",
+            "firstName": "Ding",
+            "initials": "D"
+          },
+          {
+            "fullName": "Zhang Z",
+            "lastName": "Zhang",
+            "firstName": "Zhiyong",
+            "initials": "Z"
+          }
+        ]
+      },
+      "pubYear": "2026",
+      "abstractText": "The nuclear pore complex (NPC) mediates selective transport between the nucleus and the cytoplasm. Intrinsically disordered chains containing phenylalanine glycine (FG) repeats extend into the central channel and contribute to its selective barrier. Some of the FG repeats are tethered to the inner ring of the NPC. Dilation of the ring increases the space available to the FG repeats and changes the spacing between their anchor sites. Although structural models of the NPC locate these sites, the flexibility of the FG repeats makes it difficult to resolve how they occupy the channel and contact each other. We used all-atom molecular dynamics simulations to compare the constricted and the dilated inner ring models of the human NPC, each containing 128 tethered chains representing four types of FG repeats: the N-terminus of Nup54 (Nup54N), Nup58 (Nup58N), and Nup62 (Nup62N), and the C-terminus of Nup58 (Nup58C). The dilated model exhibits a wider central low density region than the constricted model, while Nup58N and Nup62N together account for most residues near the pore axis in both models. Nup58N_Nup62N also forms the largest number of interchain contacts. These findings connect the inner ring geometry with the spatial distribution of the FG repeats, which provide a structural reference for further studies of the nuclear pore barrier.",
+      "pubTypeList": {
+        "pubType": [
+          "Preprint"
+        ]
+      },
+      "bookOrReportDetails": {
+        "publisher": "bioRxiv",
+        "yearOfPublication": 2026
+      },
+      "fullTextUrlList": {
+        "fullTextUrl": [
+          {
+            "availability": "Free",
+            "availabilityCode": "F",
+            "documentStyle": "doi",
+            "site": "DOI",
+            "url": "https://doi.org/10.64898/2026.12.05.771558"
+          }
+        ]
+      },
+      "isOpenAccess": "N",
+      "inEPMC": "N",
+      "inPMC": "N",
+      "citedByCount": 0,
+      "hasReferences": "N",
+      "hasTextMinedTerms": "N",
+      "hasDbCrossReferences": "N",
+      "hasPDF": "N",
+      "hasBook": "N",
+      "hasSuppl": "N",
+      "hasLabsLinks": "N",
+      "hasData": "N",
+      "authMan": "N",
+      "epmcAuthMan": "N",
+      "nihAuthMan": "N",
+      "hasTMAccessionNumbers": "N",
+      "dateOfCreation": "2026-12-10",
+      "firstPublicationDate": "2026-12-09",
+      "firstIndexDate": "2026-12-10",
+      "hasEvaluations": "N"
+    }
+  }
+}

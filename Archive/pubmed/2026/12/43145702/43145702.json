@@ -1,0 +1,310 @@
+{
+  "identity": {
+    "pmid": "43145702",
+    "doi": "10.1002/prot.70202",
+    "title": "Artificial Intelligence-Based Modeling and Molecular Dynamics of 14-3-3 Interactions With Intrinsically Disordered Proteins."
+  },
+  "content": {
+    "abstract": "Intrinsically disordered proteins and regions (IDPs/IDRs) represent a broad class of proteins characterized by the absence of a stable, well-defined three-dimensional structure under physiological conditions. Due to their dynamic nature, IDPs pose a significant challenge for structural characterization, yet understanding their interactions is crucial for drug discovery and the development of targeted therapeutics. To address this challenge, we used computational approaches that combine AlphaFold2 (AF2) with all-atom molecular dynamics (MD) simulations to investigate hetero-tetramer complexes composed of ordered and disordered protein fragments. Specifically, we focused on the ordered scaffold protein 14-3-3 and three disease-associated IDR-containing interaction partners: SARS-CoV-2 nucleocapsid (N) protein, pyrin, and p53-all involved in various disease pathways. These partners interact with 14-3-3 via disordered regions, making them more challenging. We have modeled complete structures of the 14-3-3/N, 14-3-3/p53, and 14-3-3/pyrin complexes. While AlphaFold2 provided initial structures, subsequent refinement using both discrete MD and classical MD simulations significantly enhanced the structural accuracy and stability of the complexes. These simulations revealed distinct interaction dynamics between the ordered 14-3-3 protein and its disordered partners. By integrating AI-based modeling with MD refinements, our approach advances the understanding of the structural and functional roles of IDRs and opens new opportunities for targeting IDR-mediated interactions in drug discovery.",
+    "keywords": [
+      "AlphaFold2 modeling",
+      "CMD simulation",
+      "DMD simulation",
+      "IDR-containing proteins"
+    ],
+    "mesh_terms": [],
+    "pub_types": [
+      "Journal Article"
+    ]
+  },
+  "contributors": {
+    "medline": {
+      "full_names": [
+        "Muradyan, Nelli G",
+        "Paronyan, Adrine K",
+        "Sargsyan, Arsen A",
+        "Arakelov, Vahram G",
+        "Arakelov, Grigor G",
+        "Dokholyan, Nikolay V",
+        "Nazaryan, Karen B"
+      ],
+      "short_names": [
+        "Muradyan NG",
+        "Paronyan AK",
+        "Sargsyan AA",
+        "Arakelov VG",
+        "Arakelov GG",
+        "Dokholyan NV",
+        "Nazaryan KB"
+      ],
+      "auids": [
+        "ORCID: 0009-0005-4497-2084",
+        "ORCID: 0000-0003-3697-4512",
+        "ORCID: 0000-0002-8225-4025"
+      ],
+      "affiliations": [
+        "Laboratory of Computational Modeling of Biological Processes, Institute of Molecular Biology of the National Academy of Sciences of the Republic of Armenia (NAS RA), Yerevan, Armenia.",
+        "Laboratory of Computational Modeling of Biological Processes, Institute of Molecular Biology of the National Academy of Sciences of the Republic of Armenia (NAS RA), Yerevan, Armenia.",
+        "Russian-Armenian University, Yerevan, Armenia.",
+        "Laboratory of Computational Modeling of Biological Processes, Institute of Molecular Biology of the National Academy of Sciences of the Republic of Armenia (NAS RA), Yerevan, Armenia.",
+        "Russian-Armenian University, Yerevan, Armenia.",
+        "Laboratory of Computational Modeling of Biological Processes, Institute of Molecular Biology of the National Academy of Sciences of the Republic of Armenia (NAS RA), Yerevan, Armenia.",
+        "Laboratory of Computational Modeling of Biological Processes, Institute of Molecular Biology of the National Academy of Sciences of the Republic of Armenia (NAS RA), Yerevan, Armenia.",
+        "Russian-Armenian University, Yerevan, Armenia.",
+        "Department of Neurology, University of Virginia, School of Medicine, Charlottesville, Virginia, USA.",
+        "Departments of Neuroscience, Biomedical Engineering, Pharmacology, Microbiology, Immunology, & Cancer Biology, University of Virginia, School of Medicine, Charlottesville, Virginia, USA.",
+        "Laboratory of Computational Modeling of Biological Processes, Institute of Molecular Biology of the National Academy of Sciences of the Republic of Armenia (NAS RA), Yerevan, Armenia.",
+        "Russian-Armenian University, Yerevan, Armenia."
+      ]
+    },
+    "xml": [
+      {
+        "full_name": "Muradyan, Nelli G",
+        "short_name": "Muradyan NG",
+        "identifiers": [
+          "0009-0005-4497-2084"
+        ],
+        "affiliations": [
+          "Laboratory of Computational Modeling of Biological Processes, Institute of Molecular Biology of the National Academy of Sciences of the Republic of Armenia (NAS RA), Yerevan, Armenia."
+        ]
+      },
+      {
+        "full_name": "Paronyan, Adrine K",
+        "short_name": "Paronyan AK",
+        "identifiers": [],
+        "affiliations": [
+          "Laboratory of Computational Modeling of Biological Processes, Institute of Molecular Biology of the National Academy of Sciences of the Republic of Armenia (NAS RA), Yerevan, Armenia.",
+          "Russian-Armenian University, Yerevan, Armenia."
+        ]
+      },
+      {
+        "full_name": "Sargsyan, Arsen A",
+        "short_name": "Sargsyan AA",
+        "identifiers": [],
+        "affiliations": [
+          "Laboratory of Computational Modeling of Biological Processes, Institute of Molecular Biology of the National Academy of Sciences of the Republic of Armenia (NAS RA), Yerevan, Armenia.",
+          "Russian-Armenian University, Yerevan, Armenia."
+        ]
+      },
+      {
+        "full_name": "Arakelov, Vahram G",
+        "short_name": "Arakelov VG",
+        "identifiers": [],
+        "affiliations": [
+          "Laboratory of Computational Modeling of Biological Processes, Institute of Molecular Biology of the National Academy of Sciences of the Republic of Armenia (NAS RA), Yerevan, Armenia."
+        ]
+      },
+      {
+        "full_name": "Arakelov, Grigor G",
+        "short_name": "Arakelov GG",
+        "identifiers": [
+          "0000-0003-3697-4512"
+        ],
+        "affiliations": [
+          "Laboratory of Computational Modeling of Biological Processes, Institute of Molecular Biology of the National Academy of Sciences of the Republic of Armenia (NAS RA), Yerevan, Armenia.",
+          "Russian-Armenian University, Yerevan, Armenia."
+        ]
+      },
+      {
+        "full_name": "Dokholyan, Nikolay V",
+        "short_name": "Dokholyan NV",
+        "identifiers": [
+          "0000-0002-8225-4025"
+        ],
+        "affiliations": [
+          "Department of Neurology, University of Virginia, School of Medicine, Charlottesville, Virginia, USA.",
+          "Departments of Neuroscience, Biomedical Engineering, Pharmacology, Microbiology, Immunology, & Cancer Biology, University of Virginia, School of Medicine, Charlottesville, Virginia, USA."
+        ]
+      },
+      {
+        "full_name": "Nazaryan, Karen B",
+        "short_name": "Nazaryan KB",
+        "identifiers": [],
+        "affiliations": [
+          "Laboratory of Computational Modeling of Biological Processes, Institute of Molecular Biology of the National Academy of Sciences of the Republic of Armenia (NAS RA), Yerevan, Armenia.",
+          "Russian-Armenian University, Yerevan, Armenia."
+        ]
+      }
+    ]
+  },
+  "source": {
+    "journal_title": [
+      "Proteins"
+    ],
+    "journal_abbrev": [
+      "Proteins"
+    ],
+    "pub_date": "2026 Dec 6",
+    "pub_year": "2026",
+    "pub_types": [
+      "Journal Article"
+    ]
+  },
+  "metadata": {
+    "entrez_date": "2026/12/07 05:32",
+    "fetched_at": "2026-12-13 15:43:01"
+  },
+  "links": {
+    "cites": [],
+    "refs": [],
+    "similar": [
+      "43145702",
+      "40558039",
+      "42475469",
+      "23912807",
+      "37633550",
+      "31441158",
+      "38275091",
+      "38987470",
+      "38739602",
+      "39433443",
+      "32859072",
+      "38941236",
+      "35562983",
+      "41928988",
+      "23142703",
+      "38220424",
+      "35679397",
+      "28780862",
+      "30840442",
+      "32403216",
+      "37108059",
+      "31303975",
+      "35196007",
+      "43068874",
+      "34825861",
+      "39446390",
+      "33747706",
+      "21686180",
+      "34656327",
+      "42585785",
+      "26387110",
+      "42782706",
+      "40403066",
+      "26735936",
+      "33355572",
+      "31667555",
+      "33779503",
+      "30878482",
+      "40060049",
+      "38942776",
+      "41580895",
+      "38996889",
+      "34390736",
+      "38512660",
+      "33243935",
+      "31756456",
+      "28554553",
+      "34626492",
+      "40568634",
+      "24589355",
+      "24763499",
+      "42000821",
+      "33719450",
+      "42273644",
+      "42310771",
+      "31877033",
+      "40068541",
+      "37878721",
+      "25099811",
+      "32824743",
+      "40945576",
+      "40264953",
+      "38116756",
+      "31809054",
+      "33598107",
+      "34656328",
+      "27668217",
+      "34845619",
+      "35098694",
+      "34285781",
+      "42437078",
+      "21943426",
+      "38194282",
+      "39993015",
+      "36908253",
+      "32525675",
+      "39740355",
+      "25855872",
+      "23269364",
+      "37646172",
+      "38124369",
+      "30250773",
+      "42448413",
+      "38712287",
+      "41647538",
+      "41454828",
+      "30813315",
+      "26549326",
+      "42095372",
+      "39072126",
+      "37760106",
+      "35934194",
+      "39032884",
+      "36674958",
+      "40650026",
+      "29990433",
+      "18831774",
+      "26742101",
+      "30979035",
+      "23436397"
+    ],
+    "review": [
+      "43145702",
+      "31441158",
+      "38220424",
+      "30840442",
+      "32403216",
+      "31303975",
+      "43068874",
+      "21686180",
+      "26387110",
+      "33355572",
+      "31667555",
+      "34390736",
+      "33243935",
+      "28554553",
+      "40568634",
+      "42310771",
+      "40068541",
+      "40264953",
+      "27668217",
+      "35098694",
+      "34285781",
+      "42437078",
+      "39740355",
+      "23269364",
+      "38124369",
+      "42448413",
+      "41647538",
+      "26549326",
+      "40650026"
+    ],
+    "pmc": [],
+    "entrez": {},
+    "external": [
+      {
+        "url": "https://doi.org/10.1002/prot.70202",
+        "provider": "Wiley",
+        "category": "Full Text Sources",
+        "attribute": "subscription/membership/fee required",
+        "linkname": ""
+      },
+      {
+        "url": "https://antibodies.cancer.gov/detail/CPTC-TP53-2",
+        "provider": "NCI CPTC Antibody Characterization Program",
+        "category": "Research Materials",
+        "attribute": "free resource",
+        "linkname": ""
+      },
+      {
+        "url": "https://assays.cancer.gov/CPTAC-951",
+        "provider": "NCI CPTAC Assay Portal",
+        "category": "Miscellaneous",
+        "attribute": "free resource",
+        "linkname": ""
+      }
+    ],
+    "text_mined": []
+  }
+}

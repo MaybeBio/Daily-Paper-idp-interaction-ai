@@ -1,0 +1,155 @@
+{
+  "source": "biorxiv",
+  "source_id": "10.64898/2026.12.07.771924",
+  "title": "Phase Separation of Two Highly Charged Disordered Proteins Resolved at the Residue Level",
+  "doi": "10.64898/2026.12.07.771924",
+  "abstract": "Biomolecular condensate formation can be driven by various interactions, including electrostatics. A prominent example of such a charge-driven complex coacervate is that formed by the linker histone H1.0 and its chaperone prothymosin α - two oppositely, highly charged and disordered proteins. Despite high macroscopic viscosity of the condensate, the constituent proteins remain extremely dynamic at the molecular scale (Galvanetto et al ., 2023, Galvanetto et al ., 2025). Here, we use nuclear magnetic resonance (NMR) spectroscopy to obtain residue-specific information of interactions, local structure and backbone dynamics of the proteins in their coexisting dilute and dense phases. By exploiting pronounced differences in translational diffusivity between the dilute and dense phases, we selectively probe proteins within the dense phase in a biphasic sample. We observe that proteins in the dense phase interact across more extensive regions than those in the dilute phase, resulting in slowed backbone dynamics. All-atom molecular dynamics simulations are in good overall agreement with the NMR data, providing a stringent benchmark of the force field at a residue-resolved level. In addition, inductively coupled plasma mass spectrometry reveals the presence of protein-associated counterions and differential ion partitioning between the coexisting phases, with the former influencing ionic strength and thus phase populations. Together, the results bridge residue-level structure and dynamics with chain behaviour and previously characterized molecular and mesoscale condensate properties, additionally revealing how condensate formation impacts the ionic environment. Combining these complementary methods provides a multiscale understanding of the highly dynamic condensate and reveals properties that may support efficient biological reactions. <h4>Significance Statement</h4> Biomolecular condensates are increasingly recognised for their abundance and functional roles in cells. Determining the structural and dynamic properties of proteins within condensates and how condensate formation shapes the environment is essential for understanding their biological implications. Here we combine NMR and all-atom MD simulations to study the residue-level structure and dynamics of a condensate formed by two charged and disordered human proteins, along with ICP-MS to determine how condensate formation affects ion distribution. Despite the high protein concentrations and their decreased translational diffusion in the dense phase, the proteins retain structural disorder with moderately reduced backbone dynamics originating from an increased number of chain contacts. Condensate formation affects the ionic environment through differential ion partitioning between the phases.",
+  "authors": [
+    "Buus FS",
+    "Ivanović MT",
+    "Prestel A",
+    "Galvanetto N",
+    "Stürup S",
+    "Best RB",
+    "Schuler B",
+    "Kragelund BB"
+  ],
+  "published_date": "2026-12-08",
+  "updated_date": "",
+  "journal": "bioRxiv",
+  "category": "",
+  "landing_url": "https://www.biorxiv.org/content/10.64898/2026.12.07.771924",
+  "pdf_url": "https://www.biorxiv.org/content/10.64898/2026.12.07.771924.full.pdf",
+  "pdf_path": "",
+  "pdf_downloaded": false,
+  "query": "(\"intrinsically disordered protein\" OR \"intrinsically disordered region\" OR \"intrinsically disordered\" OR \"disordered protein\" OR \"natively unfolded\" OR \"unstructured protein\" OR \"biomolecular condensate\") AND (\"protein-protein interaction\" OR interaction OR interact OR bind OR complex OR partner OR interface) AND (\"deep learning\" OR \"machine learning\" OR \"neural network\" OR \"graph neural network\" OR \"language model\" OR transformer OR \"diffusion model\" OR generative OR \"flow matching\" OR \"molecular dynamics\" OR simulation OR docking OR \"binding affinity\" OR prediction OR alphafold OR esmfold OR rosetta)",
+  "version": "",
+  "keywords": [],
+  "extra": {
+    "provider": "europepmc",
+    "epmc_id": "PPR1387827",
+    "raw_record": {
+      "id": "PPR1387827",
+      "source": "PPR",
+      "doi": "10.64898/2026.12.07.771924",
+      "title": "Phase Separation of Two Highly Charged Disordered Proteins Resolved at the Residue Level",
+      "authorString": "Buus FS, Ivanović MT, Prestel A, Galvanetto N, Stürup S, Best RB, Schuler B, Kragelund BB.",
+      "authorList": {
+        "author": [
+          {
+            "fullName": "Buus FS",
+            "lastName": "Buus",
+            "firstName": "Freia",
+            "initials": "FS"
+          },
+          {
+            "fullName": "Ivanović MT",
+            "lastName": "Ivanović",
+            "firstName": "Miloš",
+            "initials": "MT"
+          },
+          {
+            "fullName": "Prestel A",
+            "lastName": "Prestel",
+            "firstName": "Andreas",
+            "initials": "A"
+          },
+          {
+            "fullName": "Galvanetto N",
+            "lastName": "Galvanetto",
+            "firstName": "Nicola",
+            "initials": "N"
+          },
+          {
+            "fullName": "Stürup S",
+            "lastName": "Stürup",
+            "firstName": "Stefan",
+            "initials": "S"
+          },
+          {
+            "fullName": "Best RB",
+            "lastName": "Best",
+            "firstName": "Robert",
+            "initials": "RB"
+          },
+          {
+            "fullName": "Schuler B",
+            "lastName": "Schuler",
+            "firstName": "Benjamin",
+            "initials": "B"
+          },
+          {
+            "fullName": "Kragelund BB",
+            "lastName": "Kragelund",
+            "firstName": "Birthe",
+            "initials": "BB",
+            "authorId": {
+              "type": "ORCID",
+              "value": "0000-0002-7454-1761"
+            }
+          }
+        ]
+      },
+      "authorIdList": {
+        "authorId": [
+          {
+            "type": "ORCID",
+            "value": "0000-0002-7454-1761"
+          },
+          {
+            "type": "ORCID",
+            "value": "0000-0003-3164-9411"
+          }
+        ]
+      },
+      "dataLinksTagsList": {
+        "dataLinkstag": [
+          "altmetrics"
+        ]
+      },
+      "pubYear": "2026",
+      "abstractText": "Biomolecular condensate formation can be driven by various interactions, including electrostatics. A prominent example of such a charge-driven complex coacervate is that formed by the linker histone H1.0 and its chaperone prothymosin α - two oppositely, highly charged and disordered proteins. Despite high macroscopic viscosity of the condensate, the constituent proteins remain extremely dynamic at the molecular scale (Galvanetto  et al ., 2023, Galvanetto  et al ., 2025). Here, we use nuclear magnetic resonance (NMR) spectroscopy to obtain residue-specific information of interactions, local structure and backbone dynamics of the proteins in their coexisting dilute and dense phases. By exploiting pronounced differences in translational diffusivity between the dilute and dense phases, we selectively probe proteins within the dense phase in a biphasic sample. We observe that proteins in the dense phase interact across more extensive regions than those in the dilute phase, resulting in slowed backbone dynamics. All-atom molecular dynamics simulations are in good overall agreement with the NMR data, providing a stringent benchmark of the force field at a residue-resolved level. In addition, inductively coupled plasma mass spectrometry reveals the presence of protein-associated counterions and differential ion partitioning between the coexisting phases, with the former influencing ionic strength and thus phase populations. Together, the results bridge residue-level structure and dynamics with chain behaviour and previously characterized molecular and mesoscale condensate properties, additionally revealing how condensate formation impacts the ionic environment. Combining these complementary methods provides a multiscale understanding of the highly dynamic condensate and reveals properties that may support efficient biological reactions.  <h4>Significance Statement</h4>  Biomolecular condensates are increasingly recognised for their abundance and functional roles in cells. Determining the structural and dynamic properties of proteins within condensates and how condensate formation shapes the environment is essential for understanding their biological implications. Here we combine NMR and all-atom MD simulations to study the residue-level structure and dynamics of a condensate formed by two charged and disordered human proteins, along with ICP-MS to determine how condensate formation affects ion distribution. Despite the high protein concentrations and their decreased translational diffusion in the dense phase, the proteins retain structural disorder with moderately reduced backbone dynamics originating from an increased number of chain contacts. Condensate formation affects the ionic environment through differential ion partitioning between the phases.",
+      "pubTypeList": {
+        "pubType": [
+          "Preprint"
+        ]
+      },
+      "bookOrReportDetails": {
+        "publisher": "bioRxiv",
+        "yearOfPublication": 2026
+      },
+      "fullTextUrlList": {
+        "fullTextUrl": [
+          {
+            "availability": "Free",
+            "availabilityCode": "F",
+            "documentStyle": "doi",
+            "site": "DOI",
+            "url": "https://doi.org/10.64898/2026.12.07.771924"
+          }
+        ]
+      },
+      "isOpenAccess": "N",
+      "inEPMC": "N",
+      "inPMC": "N",
+      "citedByCount": 0,
+      "hasReferences": "N",
+      "hasTextMinedTerms": "Y",
+      "hasDbCrossReferences": "N",
+      "hasPDF": "N",
+      "hasBook": "N",
+      "hasSuppl": "N",
+      "hasLabsLinks": "Y",
+      "hasData": "N",
+      "license": "cc by-nd",
+      "authMan": "N",
+      "epmcAuthMan": "N",
+      "nihAuthMan": "N",
+      "hasTMAccessionNumbers": "N",
+      "dateOfCreation": "2026-12-09",
+      "firstPublicationDate": "2026-12-08",
+      "firstIndexDate": "2026-12-09",
+      "hasEvaluations": "N"
+    }
+  }
+}

@@ -1,0 +1,85 @@
+{
+  "identity": {
+    "pmid": "43157468",
+    "doi": "10.1021/accountsmr.6c00147",
+    "title": "Determinants of Phase-Separation Propensities, Material States, and Material Properties of Biomolecular Condensates."
+  },
+  "content": {
+    "abstract": "Phase separation of various materials has been studied for one and a half centuries, laying foundational principles in materials science. In the last two decades, phase separation of proteins and nucleic acids has received enormous attention, due to its relevance to cellular functions. Despite this explosion of empirical data, many observations on the resulting biomolecular condensates lack a rigorous theoretical underpinning. The first goal of this Account is to put forward theoretical frameworks for the phase-separation propensities, material states, and material properties of biomolecular condensates. Using these frameworks, I rationalize mechanistic interpretations in our recent experimental and computational studies, and synthesize these studies with prior literature to draw novel, unifying conclusions. To evaluate phase-separation propensities, I establish a direct relation between the threshold (or saturation) concentration (Cth) and the excess chemical potential in the dense phase (muexII). muexII is fundamentally dictated by the collective strength and valency of intermolecular interactions. The relation between Cth and muexII readily rationalizes the effects of amino-acid composition and solvent conditions like temperature, pH, and salt on phase-separation propensities. Regarding material states, I posit that liquid droplets represent the completion of phase separation, whereas other states-including amorphous dense liquids, reversible aggregates, and gels-arise from premature termination of spinodal decomposition. Specifically, amorphous dense liquids occur near the critical point and early during spinodal decomposition, kinetically trapped as overly weak interactions prevent further condensation. Gels and aggregates are different forms of dynamically arrested states, one driven by directional interactions that favor tip growth, extending outward into system-spanning networks, the other driven by monomer addition at interior sites to maximize valency, producing densely packed, amorphous particles. For material properties, I highlight the crucial roles of the stress relaxation time (tau1), which is determined by the mean lifetime of intermolecular bonds in a condensate. This relaxation time dictates how the condensate manifests viscoelasticity, including shear thickening and shear thinning, and accounts for the wide variation in zero-shear viscosity (etaz) among different condensates. Indeed, I propose a correlation between etaz and tau1, which is supported by available data. I also devise a theoretical model to explain the relative constancy of surface tension. Given this constancy, the inverse fusion speed can be used as an indicator of viscosity. Validating and expanding these conclusions will further strengthen the theoretical foundations of the biomolecular condensate field. Looking forward, several high-impact opportunities emerge. First, it may be possible to bridge the persistent gap between all-atom molecular dynamics (MD) simulations and in vitro experiments, by extending the size and time limits of MD simulations via taking advantage of deep learning. Second, expanding the experimental toolkit, by borrowing techniques from materials research, will further push the study of biomolecular condensates from mesoscales to molecular scales. Finally, testing mechanistic hypotheses inside cells will connect the physics of phase separation to cellular functions.",
+    "keywords": [],
+    "mesh_terms": [],
+    "pub_types": [
+      "Journal Article"
+    ]
+  },
+  "contributors": {
+    "medline": {
+      "full_names": [
+        "Zhou, Huan-Xiang"
+      ],
+      "short_names": [
+        "Zhou HX"
+      ],
+      "auids": [],
+      "affiliations": [
+        "Department of Chemistry and Department of Physics, University of Illinois Chicago, Chicago, IL 60607, United States."
+      ]
+    },
+    "xml": [
+      {
+        "full_name": "Zhou, Huan-Xiang",
+        "short_name": "Zhou HX",
+        "identifiers": [],
+        "affiliations": [
+          "Department of Chemistry and Department of Physics, University of Illinois Chicago, Chicago, IL 60607, United States."
+        ]
+      }
+    ]
+  },
+  "source": {
+    "journal_title": [
+      "Accounts of materials research"
+    ],
+    "journal_abbrev": [
+      "Acc Mater Res"
+    ],
+    "pub_date": "2026 Nov 27",
+    "pub_year": "2026",
+    "pub_types": [
+      "Journal Article"
+    ]
+  },
+  "metadata": {
+    "entrez_date": "2026/12/09 11:31",
+    "fetched_at": "2026-12-13 15:43:01"
+  },
+  "links": {
+    "cites": [],
+    "refs": [],
+    "similar": [
+      "43157468"
+    ],
+    "review": [
+      "43157468"
+    ],
+    "pmc": [],
+    "entrez": {},
+    "external": [
+      {
+        "url": "https://pmc.ncbi.nlm.nih.gov/articles/pmid/43157468/",
+        "provider": "PubMed Central",
+        "category": "Full Text Sources",
+        "attribute": "free resource",
+        "linkname": ""
+      },
+      {
+        "url": "https://assays.cancer.gov/CPTAC-1548",
+        "provider": "NCI CPTAC Assay Portal",
+        "category": "Miscellaneous",
+        "attribute": "free resource",
+        "linkname": ""
+      }
+    ],
+    "text_mined": []
+  }
+}

@@ -1,0 +1,98 @@
+{
+  "source": "biorxiv",
+  "source_id": "10.64898/2026.12.03.771159",
+  "title": "Identification of Candidate Pockets at the MYC-MAX Interface for Protein-Protein Interaction Disruption",
+  "doi": "10.64898/2026.12.03.771159",
+  "abstract": "The MYC proto-oncogene is a critical cancer target, but its intrinsically disordered nature makes direct inhibition challenging. Given that MYC’s binding partner MAX induces structural order in the disordered bHLHLZ domain of MYC, the MYC:MAX interface offers a potential target for disrupting their protein-protein interaction. In this work, we performed 3.6 µ s of all-atom molecular dynamics simulations of an isolated c-MYC and of the c-MYC:MAX heterodimer in aqueous solution to characterize how MAX’s binding impacts on c-MYC’s dynamics and to map potential inhibitor-binding sites. Our simulations show that MAX’s binding stabilizes c-MYC, maintaining a stable interface supported by an average of 344 interchain atomic contacts. This interface is remarkably anchored by two interchain salt bridges: LYS256(MAX)-GLU957(MYC) (∼90% occupancy) and ARG970(MYC)-GLU275(MAX) ( ∼70% occupancy). To identify candidate drug pockets, we integrated MDpocket cavity detection, MM-GBSA per-residue energy decomposition, and salt bridge persistence analysis. MDpocket revealed six sub-pockets in the interface region, two of which (SP2 and SP3) span both chains and are lined by hydrophobic residues that contribute significantly to binding energetics. Per-residue decomposition further showed that binding is driven by van der Waals interactions, peaking in the leucine zipper region. By combining all three analytical criteria, six critical interfacial residues were flagged by multiple methods: LEU917, VAL940 and ARG970 in MYC, and ILE218, ARG254 and LYS256 in MAX. Based on these findings, we propose SP2 and SP3 as primary candidate pockets for future in silico small-molecule and peptide design targeting the MYC:MAX interface. <h4>TOC Graphic</h4>",
+  "authors": [
+    "Ortega MR",
+    "Marti J",
+    "Lu H"
+  ],
+  "published_date": "2026-12-07",
+  "updated_date": "",
+  "journal": "bioRxiv",
+  "category": "",
+  "landing_url": "https://www.biorxiv.org/content/10.64898/2026.12.03.771159",
+  "pdf_url": "https://www.biorxiv.org/content/10.64898/2026.12.03.771159.full.pdf",
+  "pdf_path": "",
+  "pdf_downloaded": false,
+  "query": "(\"intrinsically disordered protein\" OR \"intrinsically disordered region\" OR \"intrinsically disordered\" OR \"disordered protein\" OR \"natively unfolded\" OR \"unstructured protein\" OR \"biomolecular condensate\") AND (\"protein-protein interaction\" OR interaction OR interact OR bind OR complex OR partner OR interface) AND (\"deep learning\" OR \"machine learning\" OR \"neural network\" OR \"graph neural network\" OR \"language model\" OR transformer OR \"diffusion model\" OR generative OR \"flow matching\" OR \"molecular dynamics\" OR simulation OR docking OR \"binding affinity\" OR prediction OR alphafold OR esmfold OR rosetta)",
+  "version": "",
+  "keywords": [],
+  "extra": {
+    "provider": "europepmc",
+    "epmc_id": "PPR1386869",
+    "raw_record": {
+      "id": "PPR1386869",
+      "source": "PPR",
+      "doi": "10.64898/2026.12.03.771159",
+      "title": "Identification of Candidate Pockets at the MYC-MAX Interface for Protein-Protein Interaction Disruption",
+      "authorString": "Ortega MR, Marti J, Lu H.",
+      "authorList": {
+        "author": [
+          {
+            "fullName": "Ortega MR",
+            "lastName": "Ortega",
+            "firstName": "Marcel Rochera",
+            "initials": "MR"
+          },
+          {
+            "fullName": "Marti J",
+            "lastName": "Marti",
+            "firstName": "Jordi",
+            "initials": "J"
+          },
+          {
+            "fullName": "Lu H",
+            "lastName": "Lu",
+            "firstName": "Huixia",
+            "initials": "H"
+          }
+        ]
+      },
+      "pubYear": "2026",
+      "abstractText": "The MYC proto-oncogene is a critical cancer target, but its intrinsically disordered nature makes direct inhibition challenging. Given that MYC’s binding partner MAX induces structural order in the disordered bHLHLZ domain of MYC, the MYC:MAX interface offers a potential target for disrupting their protein-protein interaction. In this work, we performed 3.6  µ s of all-atom molecular dynamics simulations of an isolated c-MYC and of the c-MYC:MAX heterodimer in aqueous solution to characterize how MAX’s binding impacts on c-MYC’s dynamics and to map potential inhibitor-binding sites. Our simulations show that MAX’s binding stabilizes c-MYC, maintaining a stable interface supported by an average of 344 interchain atomic contacts. This interface is remarkably anchored by two interchain salt bridges: LYS256(MAX)-GLU957(MYC) (∼90% occupancy) and ARG970(MYC)-GLU275(MAX) ( ∼70% occupancy). To identify candidate drug pockets, we integrated MDpocket cavity detection, MM-GBSA per-residue energy decomposition, and salt bridge persistence analysis. MDpocket revealed six sub-pockets in the interface region, two of which (SP2 and SP3) span both chains and are lined by hydrophobic residues that contribute significantly to binding energetics. Per-residue decomposition further showed that binding is driven by van der Waals interactions, peaking in the leucine zipper region. By combining all three analytical criteria, six critical interfacial residues were flagged by multiple methods: LEU917, VAL940 and ARG970 in MYC, and ILE218, ARG254 and LYS256 in MAX. Based on these findings, we propose SP2 and SP3 as primary candidate pockets for future  in silico small-molecule and peptide design targeting the MYC:MAX interface.  <h4>TOC Graphic</h4>",
+      "pubTypeList": {
+        "pubType": [
+          "Preprint"
+        ]
+      },
+      "bookOrReportDetails": {
+        "publisher": "bioRxiv",
+        "yearOfPublication": 2026
+      },
+      "fullTextUrlList": {
+        "fullTextUrl": [
+          {
+            "availability": "Free",
+            "availabilityCode": "F",
+            "documentStyle": "doi",
+            "site": "DOI",
+            "url": "https://doi.org/10.64898/2026.12.03.771159"
+          }
+        ]
+      },
+      "isOpenAccess": "N",
+      "inEPMC": "N",
+      "inPMC": "N",
+      "citedByCount": 0,
+      "hasReferences": "N",
+      "hasTextMinedTerms": "Y",
+      "hasDbCrossReferences": "N",
+      "hasPDF": "N",
+      "hasBook": "N",
+      "hasSuppl": "N",
+      "hasLabsLinks": "N",
+      "hasData": "N",
+      "authMan": "N",
+      "epmcAuthMan": "N",
+      "nihAuthMan": "N",
+      "hasTMAccessionNumbers": "N",
+      "dateOfCreation": "2026-12-08",
+      "firstPublicationDate": "2026-12-07",
+      "firstIndexDate": "2026-12-08",
+      "hasEvaluations": "N"
+    }
+  }
+}
