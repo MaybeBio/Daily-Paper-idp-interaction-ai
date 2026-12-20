@@ -1,0 +1,208 @@
+{
+  "identity": {
+    "pmid": "43191761",
+    "doi": "10.1371/journal.pcbi.1015003",
+    "title": "Mutation-informed sequence learning reveals a proteome-scale grammar of molecular interactions."
+  },
+  "content": {
+    "abstract": "Understanding how mutations reshape protein interactions is essential for uncovering the evolutionary logic of molecular recognition, yet experimental characterization of binding effects remains limited. We present MuLAN, a mutation-informed deep learning framework trained on binding affinity changes (DeltaDeltaG). Crucially, MuLAN is supervised on one task-predicting mutation-induced binding-affinity changes-but its attention mechanism provides a residue-level signal for a distinct task: identifying molecular interaction sites directly from sequence. Across 224,888 protein chains from bacteria, archaea, eukaryotes, and viruses, MuLAN achieves stable interface-prediction accuracy over vast evolutionary distances, including rapidly evolving viral proteomes, indicating that the learned interaction signal reflects deeply conserved rules of molecular recognition. Although trained exclusively on protein-protein complexes, MuLAN identifies protein residues involved in nucleic-acid and small-molecule recognition, indicating that mutation-informed learning captures transferable sequence-encoded determinants shared across molecular recognition contexts. The model further highlights functional interface residues beyond classical conservation signals, including residues within flexible and intrinsically disordered regions. Unlike structure- or alignment-dependent approaches, MuLAN operates on single protein sequences at proteome scale within minutes to under an hour, while also enabling prediction of binding affinity changes and reconstruction of partner-specific mutational landscapes. We release MuLAN analyses of the human proteome and all chains in the Protein Data Bank, establishing MuLAN as a post-genomic framework for converting protein sequence variation into proteome-scale annotations of molecular interaction determinants, including structured domains, intrinsically disordered regions, isoforms, and small-molecule binding sites.",
+    "keywords": [],
+    "mesh_terms": [
+      "*Proteome/genetics/chemistry/metabolism",
+      "*Mutation/genetics",
+      "Computational Biology/methods",
+      "*Deep Learning",
+      "Binding Sites/genetics",
+      "Protein Binding/genetics",
+      "Humans",
+      "Proteins/chemistry/genetics/metabolism"
+    ],
+    "pub_types": [
+      "Journal Article"
+    ]
+  },
+  "contributors": {
+    "medline": {
+      "full_names": [
+        "Lombardi, Gianluca",
+        "Carbone, Alessandra"
+      ],
+      "short_names": [
+        "Lombardi G",
+        "Carbone A"
+      ],
+      "auids": [
+        "ORCID: 0000-0003-2098-5743"
+      ],
+      "affiliations": [
+        "Department of Computational, Quantitative and Synthetic Biology (CQSB), CNRS, IBPS, UMR, Sorbonne Universite, Paris, France.",
+        "Department of Computational, Quantitative and Synthetic Biology (CQSB), CNRS, IBPS, UMR, Sorbonne Universite, Paris, France.",
+        "Institut Universitaire de France, Paris, France."
+      ]
+    },
+    "xml": [
+      {
+        "full_name": "Lombardi, Gianluca",
+        "short_name": "Lombardi G",
+        "identifiers": [],
+        "affiliations": [
+          "Department of Computational, Quantitative and Synthetic Biology (CQSB), CNRS, IBPS, UMR, Sorbonne Université, Paris, France."
+        ]
+      },
+      {
+        "full_name": "Carbone, Alessandra",
+        "short_name": "Carbone A",
+        "identifiers": [
+          "0000-0003-2098-5743"
+        ],
+        "affiliations": [
+          "Department of Computational, Quantitative and Synthetic Biology (CQSB), CNRS, IBPS, UMR, Sorbonne Université, Paris, France.",
+          "Institut Universitaire de France, Paris, France."
+        ]
+      }
+    ]
+  },
+  "source": {
+    "journal_title": [
+      "PLoS computational biology"
+    ],
+    "journal_abbrev": [
+      "PLoS Comput Biol"
+    ],
+    "pub_date": "2026 Dec",
+    "pub_year": "2026",
+    "pub_types": [
+      "Journal Article"
+    ]
+  },
+  "metadata": {
+    "entrez_date": "2026/12/15 17:35",
+    "fetched_at": "2026-12-20 07:45:02"
+  },
+  "links": {
+    "cites": [],
+    "refs": [],
+    "similar": [
+      "43191761",
+      "42475469",
+      "40375059",
+      "34905768",
+      "42350672",
+      "43070959",
+      "18831774",
+      "28002650",
+      "41174305",
+      "41977286",
+      "42916609",
+      "42308045",
+      "28387819",
+      "26506533",
+      "39848140",
+      "43055515",
+      "23912807",
+      "43084595",
+      "42227990",
+      "15590941",
+      "19165315",
+      "30417935",
+      "43010092",
+      "43142659",
+      "42508035",
+      "28934129",
+      "23056474",
+      "31207240",
+      "42150060",
+      "27914049",
+      "41392472",
+      "28980349",
+      "38830995",
+      "25671604",
+      "43070972",
+      "41021316",
+      "41454719",
+      "29080786",
+      "33119734",
+      "28166227",
+      "42962663",
+      "23341186",
+      "42349588",
+      "42398071",
+      "39961524",
+      "38458968",
+      "27037624",
+      "41578956",
+      "41902842",
+      "22174268",
+      "43125000",
+      "42480528",
+      "40111004",
+      "19660471",
+      "16712732",
+      "10993732",
+      "41534519",
+      "26578815",
+      "31504193",
+      "28069340",
+      "29806170",
+      "16790841",
+      "40906828",
+      "30536635",
+      "27787830",
+      "41218076",
+      "42538434",
+      "41816949",
+      "38866950",
+      "23077539",
+      "41053545",
+      "34526500",
+      "26790343",
+      "40914361",
+      "40036514",
+      "42427316",
+      "41795656",
+      "43001926",
+      "20007707",
+      "40662779",
+      "39462102",
+      "42119874",
+      "22416277",
+      "42612610",
+      "40221640",
+      "21789034",
+      "24093637",
+      "42635213",
+      "42842425",
+      "24668165",
+      "38871095",
+      "38995072",
+      "42412784",
+      "29028926",
+      "41378882",
+      "25286318",
+      "42767002",
+      "40842437",
+      "43069579",
+      "42468752"
+    ],
+    "review": [
+      "43191761",
+      "39848140",
+      "28069340",
+      "42612610"
+    ],
+    "pmc": [
+      "13885736"
+    ],
+    "entrez": {},
+    "external": [
+      {
+        "url": "https://dx.plos.org/10.1371/journal.pcbi.1015003",
+        "provider": "Public Library of Science",
+        "category": "Full Text Sources",
+        "attribute": "free resource",
+        "linkname": ""
+      }
+    ],
+    "text_mined": []
+  }
+}

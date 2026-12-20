@@ -1,0 +1,253 @@
+{
+  "source": "chemrxiv",
+  "source_id": "10.26434/chemrxiv.15013879/v1",
+  "title": "Natural Product–Protein Interaction Prediction Using Bidirectional Residue–Atom Cross-Attention and Transfer Learning",
+  "doi": "10.26434/chemrxiv.15013879/v1",
+  "abstract": "Natural products (NPs) are a major source of drug leads, yet the targets of many NPs remain scarce, hindering their systematic characterization. Although numerous general compound–protein interaction prediction models have been developed, substantial differences between the chemical spaces of natural products and conventional drug-like compounds can limit their reliable transfer to natural product target prediction. We therefore developed TargetNP, a transfer learning framework for natural product–protein interaction prediction. TargetNP learns from large-scale general compound–protein data and adapts to natural products, combining protein and molecular representations with bidirectional residue–atom cross-attention. On a held-out natural product test set, TargetNP outperformed five representative baseline models. Ablation experiments identified transfer learning as the main source of performance gains, while attention analysis found that highly weighted residues were enriched in annotated binding pockets. TargetNP provides a general framework for prioritizing potential natural product targets and supporting bioactivity screening.",
+  "authors": [
+    "Junpeng Zhang",
+    "Congrui Yu",
+    "Tao Zeng",
+    "Ruibo Wu",
+    "军鹏 张"
+  ],
+  "published_date": "2026-12-14",
+  "updated_date": "2026-12-14T08:39:01Z",
+  "journal": "ChemRxiv",
+  "category": "",
+  "landing_url": "https://doi.org/10.26434/chemrxiv.15013879/v1",
+  "pdf_url": "https://chemrxiv.org/doi/pdf/10.26434/chemrxiv.15013879/v1",
+  "pdf_path": "",
+  "pdf_downloaded": false,
+  "query": "(\"intrinsically disordered protein\" OR \"intrinsically disordered region\" OR \"intrinsically disordered\" OR \"disordered protein\" OR \"natively unfolded\" OR \"unstructured protein\" OR \"biomolecular condensate\") AND (\"protein-protein interaction\" OR interaction OR interact OR bind OR complex OR partner OR interface) AND (\"deep learning\" OR \"machine learning\" OR \"neural network\" OR \"graph neural network\" OR \"language model\" OR transformer OR \"diffusion model\" OR generative OR \"flow matching\" OR \"molecular dynamics\" OR simulation OR docking OR \"binding affinity\" OR prediction OR alphafold OR esmfold OR rosetta)",
+  "version": "1",
+  "keywords": [],
+  "extra": {
+    "publisher": "American Chemical Society (ACS)",
+    "prefix": "10.26434",
+    "type": "posted-content",
+    "group_title": "",
+    "raw_record": {
+      "indexed": {
+        "date-parts": [
+          [
+            2026,
+            12,
+            14
+          ]
+        ],
+        "date-time": "2026-12-14T09:02:20Z",
+        "timestamp": 1797238940861,
+        "version": "4.11.3"
+      },
+      "posted": {
+        "date-parts": [
+          [
+            2026,
+            12,
+            14
+          ]
+        ]
+      },
+      "reference-count": 0,
+      "publisher": "American Chemical Society (ACS)",
+      "content-domain": {
+        "domain": [],
+        "crossmark-restriction": false
+      },
+      "abstract": "<jats:p>Natural products (NPs) are a major source of drug leads, yet the targets of many NPs remain scarce, hindering their systematic characterization. Although numerous general compound–protein interaction prediction models have been developed, substantial differences between the chemical spaces of natural products and conventional drug-like compounds can limit their reliable transfer to natural product target prediction. We therefore developed TargetNP, a transfer learning framework for natural product–protein interaction prediction. TargetNP learns from large-scale general compound–protein data and adapts to natural products, combining protein and molecular representations with bidirectional residue–atom cross-attention. On a held-out natural product test set, TargetNP outperformed five representative baseline models. Ablation experiments identified transfer learning as the main source of performance gains, while attention analysis found that highly weighted residues were enriched in annotated binding pockets. TargetNP provides a general framework for prioritizing potential natural product targets and supporting bioactivity screening.</jats:p>",
+      "DOI": "10.26434/chemrxiv.15013879/v1",
+      "type": "posted-content",
+      "created": {
+        "date-parts": [
+          [
+            2026,
+            12,
+            14
+          ]
+        ],
+        "date-time": "2026-12-14T08:39:01Z",
+        "timestamp": 1797237541000
+      },
+      "source": "Crossref",
+      "is-referenced-by-count": 0,
+      "title": [
+        "Natural Product–Protein Interaction Prediction Using Bidirectional Residue–Atom Cross-Attention and Transfer Learning"
+      ],
+      "prefix": "10.26434",
+      "author": [
+        {
+          "given": "Junpeng",
+          "family": "Zhang",
+          "sequence": "first",
+          "affiliation": [
+            {
+              "name": "School of Pharmaceutical Sciences",
+              "place": [
+                "Haikou, China"
+              ]
+            },
+            {
+              "name": "Hainan University",
+              "place": [
+                "Haikou, China"
+              ]
+            }
+          ],
+          "role": [
+            {
+              "vocabulary": "crossref",
+              "role": "author"
+            }
+          ]
+        },
+        {
+          "given": "Congrui",
+          "family": "Yu",
+          "sequence": "additional",
+          "affiliation": [
+            {
+              "name": "School of Pharmaceutical Sciences",
+              "place": [
+                "Haikou, China"
+              ]
+            },
+            {
+              "name": "Hainan University",
+              "place": [
+                "Haikou, China"
+              ]
+            }
+          ],
+          "role": [
+            {
+              "vocabulary": "crossref",
+              "role": "author"
+            }
+          ]
+        },
+        {
+          "given": "Tao",
+          "family": "Zeng",
+          "sequence": "additional",
+          "affiliation": [
+            {
+              "name": "School of Pharmaceutical Sciences",
+              "place": [
+                "Haikou, China"
+              ]
+            },
+            {
+              "name": "Hainan University",
+              "place": [
+                "Haikou, China"
+              ]
+            }
+          ],
+          "role": [
+            {
+              "vocabulary": "crossref",
+              "role": "author"
+            }
+          ]
+        },
+        {
+          "given": "Ruibo",
+          "family": "Wu",
+          "sequence": "additional",
+          "affiliation": [
+            {
+              "name": "School of Pharmaceutical Sciences",
+              "place": [
+                "Haikou, China"
+              ]
+            },
+            {
+              "name": "Hainan University",
+              "place": [
+                "Haikou, China"
+              ]
+            },
+            {
+              "name": "School of Pharmaceutical Sciences",
+              "place": [
+                "Guangzhou, China"
+              ]
+            },
+            {
+              "name": "Sun Yat-sen University",
+              "place": [
+                "Guangzhou, China"
+              ]
+            }
+          ],
+          "role": [
+            {
+              "vocabulary": "crossref",
+              "role": "author"
+            }
+          ]
+        },
+        {
+          "given": "军鹏",
+          "family": "张",
+          "sequence": "additional",
+          "affiliation": [],
+          "role": [
+            {
+              "vocabulary": "crossref",
+              "role": "author"
+            }
+          ]
+        }
+      ],
+      "member": "316",
+      "link": [
+        {
+          "URL": "https://chemrxiv.org/doi/pdf/10.26434/chemrxiv.15013879/v1",
+          "content-type": "unspecified",
+          "content-version": "vor",
+          "intended-application": "similarity-checking"
+        }
+      ],
+      "deposited": {
+        "date-parts": [
+          [
+            2026,
+            12,
+            14
+          ]
+        ],
+        "date-time": "2026-12-14T08:39:01Z",
+        "timestamp": 1797237541000
+      },
+      "score": 54.254215,
+      "resource": {
+        "primary": {
+          "URL": "https://chemrxiv.org/doi/full/10.26434/chemrxiv.15013879/v1"
+        }
+      },
+      "issued": {
+        "date-parts": [
+          [
+            2026,
+            12,
+            14
+          ]
+        ]
+      },
+      "references-count": 0,
+      "URL": "https://doi.org/10.26434/chemrxiv.15013879/v1",
+      "published": {
+        "date-parts": [
+          [
+            2026,
+            12,
+            14
+          ]
+        ]
+      },
+      "subtype": "preprint"
+    }
+  }
+}

@@ -1,0 +1,152 @@
+{
+  "source": "chemrxiv",
+  "source_id": "10.26434/chemrxiv.15014101/v1",
+  "title": "From Single-Molecule Recognition to Supramolecular Avidity: Concentration-and Copy-Number-Resolved Molecular Dynamics of FF Dipeptide Binding to the Intrinsically Disordered PHLDA1 Protein",
+  "doi": "10.26434/chemrxiv.15014101/v1",
+  "abstract": "Short self-assembling peptides can engage intrinsically disordered proteins (IDPs) through multivalent, aggregation-mediated contacts, yet how this supramolecular regime emerges from the single-molecule limit—and how bulk concentration and peptide copy number independently govern the transitionremains poorly defined. Here, we report a systematic all-atom CHARMM36m molecular dynamics (MD) investigation of the diphenylalanine (FF) dipeptide interacting with pleckstrin homology-like domain family A member 1 (PHLDA1/PEP), an intrinsically disordered regulator of cardiomyocyte apoptosis. Eleven production trajectories totaling 7.2 μs span three simulation box dimensions (18.1, 14.8, and 9.9 nm), 1–30 FF copies, and nominal concentrations from 0.28 to 51.3 mM, anchored by four independent 800 ns single-peptide replicates and an apo reference ensemble. At the single-molecule limit (0.28 mM), stable association occurred in only one of four replicates (bound fraction 0.64 vs. 0.05–0.32 in nonbinding runs), forming a specific Glu142-anchored pose supported by Glu89. In the intermediate 14.8 nm series (5.1–15.3 mM), binding was non-monotonic: the bound fraction rose from 0.28 (10 FF) to 0.41 (20 FF) before declining to 0.28 (30 FF) as nascent oligomers (up to 8 peptides) began to sequester ligands. Compressing the same copy numbers into a 9.9 nm box (17.1–51.3 mM) triggered monotonic aggregation-mediated avidity: the bound fraction saturated at 0.60–0.66, the mean largest cluster expanded from 1.7 to 12.4 peptides (maximum 17 peptides, with 38.0% of all peptides residing in >10mer aggregates), and interfacial hydrogen bonds tripled from 6.7 to 20.5 per frame. Crucially, at nearly matched concentrations, 10 nm/10 FF (17.1 mM) bound 0.60 of its peptides whereas 15 nm/30 FF (15.3 mM) bound only 0.28, demonstrating that copy number and box volume independently modulate aggregation-versus-binding competition. Residue-and domain-resolved contact mapping reveals a conserved Glu142 anchor (53–100% occupancy across all multi-peptide systems) surrounded by a concentration-expanding envelope—expanding from 16 engaged residues in the bound single-peptide replicate to 199 residues across all five PHLDA1 segments at 51.3 mM, with secondary recruitment of Glu89, Glu122, Gln109, Arg156, and the N-and C-terminal disordered regions. Multi-peptide engagement coincided with marked protein compaction (mean Rg decreasing from 3.55 nm in apo to 2.46–3.13 nm in holo; backbone RMSD from 3.68 nm to 0.79–1.88 nm; mean Cα RMSF from 1.82 nm to 0.43–0.51 nm). Together, these findings establish a quantitative, concentration-and copy-numberaware framework for designing aggregation-competent peptide ligands targeting intrinsically disordered proteins.",
+  "authors": [
+    "Wei Fu",
+    "Xu Wu"
+  ],
+  "published_date": "2026-12-16",
+  "updated_date": "2026-12-16T10:42:16Z",
+  "journal": "ChemRxiv",
+  "category": "",
+  "landing_url": "https://doi.org/10.26434/chemrxiv.15014101/v1",
+  "pdf_url": "https://chemrxiv.org/doi/pdf/10.26434/chemrxiv.15014101/v1",
+  "pdf_path": "",
+  "pdf_downloaded": false,
+  "query": "(\"intrinsically disordered protein\" OR \"intrinsically disordered region\" OR \"intrinsically disordered\" OR \"disordered protein\" OR \"natively unfolded\" OR \"unstructured protein\" OR \"biomolecular condensate\") AND (\"protein-protein interaction\" OR interaction OR interact OR bind OR complex OR partner OR interface) AND (\"deep learning\" OR \"machine learning\" OR \"neural network\" OR \"graph neural network\" OR \"language model\" OR transformer OR \"diffusion model\" OR generative OR \"flow matching\" OR \"molecular dynamics\" OR simulation OR docking OR \"binding affinity\" OR prediction OR alphafold OR esmfold OR rosetta)",
+  "version": "1",
+  "keywords": [],
+  "extra": {
+    "publisher": "American Chemical Society (ACS)",
+    "prefix": "10.26434",
+    "type": "posted-content",
+    "group_title": "",
+    "raw_record": {
+      "indexed": {
+        "date-parts": [
+          [
+            2026,
+            12,
+            16
+          ]
+        ],
+        "date-time": "2026-12-16T11:08:31Z",
+        "timestamp": 1797419311342,
+        "version": "4.11.3"
+      },
+      "posted": {
+        "date-parts": [
+          [
+            2026,
+            12,
+            16
+          ]
+        ]
+      },
+      "reference-count": 0,
+      "publisher": "American Chemical Society (ACS)",
+      "content-domain": {
+        "domain": [],
+        "crossmark-restriction": false
+      },
+      "abstract": "<jats:p>Short self-assembling peptides can engage intrinsically disordered proteins (IDPs) through multivalent, aggregation-mediated contacts, yet how this supramolecular regime emerges from the single-molecule limit—and how bulk concentration and peptide copy number independently govern the transitionremains poorly defined. Here, we report a systematic all-atom CHARMM36m molecular dynamics (MD) investigation of the diphenylalanine (FF) dipeptide interacting with pleckstrin homology-like domain family A member 1 (PHLDA1/PEP), an intrinsically disordered regulator of cardiomyocyte apoptosis. Eleven production trajectories totaling 7.2 μs span three simulation box dimensions (18.1, 14.8, and 9.9 nm), 1–30 FF copies, and nominal concentrations from 0.28 to 51.3 mM, anchored by four independent 800 ns single-peptide replicates and an apo reference ensemble. At the single-molecule limit (0.28 mM), stable association occurred in only one of four replicates (bound fraction 0.64 vs. 0.05–0.32 in nonbinding runs), forming a specific Glu142-anchored pose supported by Glu89. In the intermediate 14.8 nm series (5.1–15.3 mM), binding was non-monotonic: the bound fraction rose from 0.28 (10 FF) to 0.41 (20 FF) before declining to 0.28 (30 FF) as nascent oligomers (up to 8 peptides) began to sequester ligands. Compressing the same copy numbers into a 9.9 nm box (17.1–51.3 mM) triggered monotonic aggregation-mediated avidity: the bound fraction saturated at 0.60–0.66, the mean largest cluster expanded from 1.7 to 12.4 peptides (maximum 17 peptides, with 38.0% of all peptides residing in &gt;10mer aggregates), and interfacial hydrogen bonds tripled from 6.7 to 20.5 per frame. Crucially, at nearly matched concentrations, 10 nm/10 FF (17.1 mM) bound 0.60 of its peptides whereas 15 nm/30 FF (15.3 mM) bound only 0.28, demonstrating that copy number and box volume independently modulate aggregation-versus-binding competition. Residue-and domain-resolved contact mapping reveals a conserved Glu142 anchor (53–100% occupancy across all multi-peptide systems) surrounded by a concentration-expanding envelope—expanding from 16 engaged residues in the bound single-peptide replicate to 199 residues across all five PHLDA1 segments at 51.3 mM, with secondary recruitment of Glu89, Glu122, Gln109, Arg156, and the N-and C-terminal disordered regions. Multi-peptide engagement coincided with marked protein compaction (mean Rg decreasing from 3.55 nm in apo to 2.46–3.13 nm in holo; backbone RMSD from 3.68 nm to 0.79–1.88 nm; mean Cα RMSF from 1.82 nm to 0.43–0.51 nm). Together, these findings establish a quantitative, concentration-and copy-numberaware framework for designing aggregation-competent peptide ligands targeting intrinsically disordered proteins.</jats:p>",
+      "DOI": "10.26434/chemrxiv.15014101/v1",
+      "type": "posted-content",
+      "created": {
+        "date-parts": [
+          [
+            2026,
+            12,
+            16
+          ]
+        ],
+        "date-time": "2026-12-16T10:42:16Z",
+        "timestamp": 1797417736000
+      },
+      "source": "Crossref",
+      "is-referenced-by-count": 0,
+      "title": [
+        "From Single-Molecule Recognition to Supramolecular Avidity: Concentration-and Copy-Number-Resolved Molecular Dynamics of FF Dipeptide Binding to the Intrinsically Disordered PHLDA1 Protein"
+      ],
+      "prefix": "10.26434",
+      "author": [
+        {
+          "ORCID": "https://orcid.org/0009-0006-5412-5564",
+          "authenticated-orcid": true,
+          "given": "Wei",
+          "family": "Fu",
+          "sequence": "first",
+          "affiliation": [],
+          "role": [
+            {
+              "vocabulary": "crossref",
+              "role": "author"
+            }
+          ]
+        },
+        {
+          "given": "Xu",
+          "family": "Wu",
+          "sequence": "additional",
+          "affiliation": [],
+          "role": [
+            {
+              "vocabulary": "crossref",
+              "role": "author"
+            }
+          ]
+        }
+      ],
+      "member": "316",
+      "link": [
+        {
+          "URL": "https://chemrxiv.org/doi/pdf/10.26434/chemrxiv.15014101/v1",
+          "content-type": "unspecified",
+          "content-version": "vor",
+          "intended-application": "similarity-checking"
+        }
+      ],
+      "deposited": {
+        "date-parts": [
+          [
+            2026,
+            12,
+            16
+          ]
+        ],
+        "date-time": "2026-12-16T10:42:16Z",
+        "timestamp": 1797417736000
+      },
+      "score": 106.349815,
+      "resource": {
+        "primary": {
+          "URL": "https://chemrxiv.org/doi/full/10.26434/chemrxiv.15014101/v1"
+        }
+      },
+      "issued": {
+        "date-parts": [
+          [
+            2026,
+            12,
+            16
+          ]
+        ]
+      },
+      "references-count": 0,
+      "URL": "https://doi.org/10.26434/chemrxiv.15014101/v1",
+      "published": {
+        "date-parts": [
+          [
+            2026,
+            12,
+            16
+          ]
+        ]
+      },
+      "subtype": "preprint"
+    }
+  }
+}

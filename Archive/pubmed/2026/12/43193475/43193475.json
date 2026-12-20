@@ -1,0 +1,411 @@
+{
+  "identity": {
+    "pmid": "43193475",
+    "doi": "10.1038/s41467-026-78912-z",
+    "title": "A language model-informed minimalistic design of functional coacervate vesicles."
+  },
+  "content": {
+    "abstract": "Hierarchical biopolymer interactions in nature yield intricate architectures, while synthetic biomimetics adopt a reductionist approach to create scalable and tunable systems. Inspired by intracellular liquid-liquid phase separation into membraneless, vesicle-like condensates, synthetic coacervate vesicles (CVs) have emerged for drug delivery, protocell design, and catalysis. However, a general reductionist framework for rationally constructing CVs remains challenging due to insufficient understanding of the minimal motifs required to drive coacervates into stable vesicular topologies. Here, we present a protein language model-informed design of such minimal systems, where arginine-rich oligopeptides and competing anionic oligomers self-assemble into oligo-coacervate vesicles (OCVs) without any chemical modifications or external fuels. Combining experiments and molecular dynamics simulations, we demonstrate an assembly mechanism governed by an electrostatic-hydrophobic balance, which enables vesiculation across a broad range of oligomer pairs. This principle further permits de novo functionalization, exemplified by OCVs engineered to selectively recognize and encapsulate DNA G-quadruplex structures. Together, these findings establish sequence-encoded design rules for the predictable construction of vesicle-like compartments.",
+    "keywords": [],
+    "mesh_terms": [
+      "Molecular Dynamics Simulation",
+      "Hydrophobic and Hydrophilic Interactions",
+      "Oligopeptides/chemistry",
+      "Static Electricity",
+      "Phase Separation",
+      "Biomimetics/methods",
+      "Arginine/chemistry"
+    ],
+    "pub_types": [
+      "Journal Article"
+    ]
+  },
+  "contributors": {
+    "medline": {
+      "full_names": [
+        "Guo, Wei",
+        "Wang, Yuchao",
+        "Biswas, Subhadip",
+        "Zhong, Junnan",
+        "Chakraborty, Gurudas",
+        "Schadt, Melina",
+        "Wiertz, Fabian",
+        "Chen, Guobo",
+        "Liu, Sihan",
+        "Song, Yang",
+        "Li, Zida",
+        "Lin, Yuan",
+        "Herrmann, Andreas",
+        "Potoyan, Davit A",
+        "Shum, Ho Cheung"
+      ],
+      "short_names": [
+        "Guo W",
+        "Wang Y",
+        "Biswas S",
+        "Zhong J",
+        "Chakraborty G",
+        "Schadt M",
+        "Wiertz F",
+        "Chen G",
+        "Liu S",
+        "Song Y",
+        "Li Z",
+        "Lin Y",
+        "Herrmann A",
+        "Potoyan DA",
+        "Shum HC"
+      ],
+      "auids": [
+        "ORCID: 0000-0003-3184-5295",
+        "ORCID: 0009-0002-0044-5563",
+        "ORCID: 0000-0003-1477-2792",
+        "ORCID: 0000-0003-4626-4354",
+        "ORCID: 0000-0002-4914-8490",
+        "ORCID: 0000-0002-1353-9414",
+        "ORCID: 0000-0002-3882-174X",
+        "ORCID: 0000-0002-8886-0894",
+        "ORCID: 0000-0002-5860-1699",
+        "ORCID: 0000-0002-6365-8825"
+      ],
+      "affiliations": [
+        "Department of Biomedical Engineering, Medical School, Shenzhen University, Shenzhen, Guangdong, China.",
+        "Department of Mechanical Engineering, Faculty of Engineering, The University of Hong Kong, Hong Kong, (SAR), Hong Kong, China.",
+        "Advanced Biomedical Instrumentation Centre, Hong Kong Science Park, Shatin, New Territories, Hong Kong, (SAR), Hong Kong, China.",
+        "Department of Mechanical Engineering, Faculty of Engineering, The University of Hong Kong, Hong Kong, (SAR), Hong Kong, China.",
+        "Department of Chemistry, Iowa State University, Ames, IA, USA.",
+        "Institut Charles Sadron, Universite de Strasbourg & CNRS, 23 rue du Loess, Strasbourg, Cedex, France.",
+        "Department of Biomedical Engineering, Medical School, Shenzhen University, Shenzhen, Guangdong, China.",
+        "DWI-Leibniz Institute for Interactive Materials, Forckenbeckstr. 50, Aachen, Germany.",
+        "DWI-Leibniz Institute for Interactive Materials, Forckenbeckstr. 50, Aachen, Germany.",
+        "Institute of Technical and Macromolecular Chemistry, RWTH Aachen University, Worringerweg 2, Aachen, Germany.",
+        "DWI-Leibniz Institute for Interactive Materials, Forckenbeckstr. 50, Aachen, Germany.",
+        "Institute of Technical and Macromolecular Chemistry, RWTH Aachen University, Worringerweg 2, Aachen, Germany.",
+        "School of Material Science and Engineering, Shanghai Jiao Tong University, Shanghai, China.",
+        "Department of Mechanical Engineering, Faculty of Engineering, The University of Hong Kong, Hong Kong, (SAR), Hong Kong, China.",
+        "School of Material Science and Engineering, Shanghai Jiao Tong University, Shanghai, China.",
+        "Department of Biomedical Engineering, Medical School, Shenzhen University, Shenzhen, Guangdong, China.",
+        "Department of Mechanical Engineering, Faculty of Engineering, The University of Hong Kong, Hong Kong, (SAR), Hong Kong, China. ylin@hku.hk.",
+        "DWI-Leibniz Institute for Interactive Materials, Forckenbeckstr. 50, Aachen, Germany. herrmann@dwi.rwth-aachen.de.",
+        "Institute of Technical and Macromolecular Chemistry, RWTH Aachen University, Worringerweg 2, Aachen, Germany. herrmann@dwi.rwth-aachen.de.",
+        "Department of Chemistry, Iowa State University, Ames, IA, USA. potoyan@iastate.edu.",
+        "Department of Mechanical Engineering, Faculty of Engineering, The University of Hong Kong, Hong Kong, (SAR), Hong Kong, China. ashum@hku.hk.",
+        "Advanced Biomedical Instrumentation Centre, Hong Kong Science Park, Shatin, New Territories, Hong Kong, (SAR), Hong Kong, China. ashum@hku.hk.",
+        "Department of Chemistry and Department of Biomedical Engineering, City University of Hong Kong, Hong Kong, SAR, China. ashum@hku.hk."
+      ]
+    },
+    "xml": [
+      {
+        "full_name": "Guo, Wei",
+        "short_name": "Guo W",
+        "identifiers": [],
+        "affiliations": [
+          "Department of Biomedical Engineering, Medical School, Shenzhen University, Shenzhen, Guangdong, China.",
+          "Department of Mechanical Engineering, Faculty of Engineering, The University of Hong Kong, Hong Kong, (SAR), Hong Kong, China.",
+          "Advanced Biomedical Instrumentation Centre, Hong Kong Science Park, Shatin, New Territories, Hong Kong, (SAR), Hong Kong, China."
+        ]
+      },
+      {
+        "full_name": "Wang, Yuchao",
+        "short_name": "Wang Y",
+        "identifiers": [],
+        "affiliations": [
+          "Department of Mechanical Engineering, Faculty of Engineering, The University of Hong Kong, Hong Kong, (SAR), Hong Kong, China."
+        ]
+      },
+      {
+        "full_name": "Biswas, Subhadip",
+        "short_name": "Biswas S",
+        "identifiers": [
+          "0000-0003-3184-5295"
+        ],
+        "affiliations": [
+          "Department of Chemistry, Iowa State University, Ames, IA, USA.",
+          "Institut Charles Sadron, Université de Strasbourg & CNRS, 23 rue du Loess, Strasbourg, Cedex, France."
+        ]
+      },
+      {
+        "full_name": "Zhong, Junnan",
+        "short_name": "Zhong J",
+        "identifiers": [
+          "0009-0002-0044-5563"
+        ],
+        "affiliations": [
+          "Department of Biomedical Engineering, Medical School, Shenzhen University, Shenzhen, Guangdong, China."
+        ]
+      },
+      {
+        "full_name": "Chakraborty, Gurudas",
+        "short_name": "Chakraborty G",
+        "identifiers": [
+          "0000-0003-1477-2792"
+        ],
+        "affiliations": [
+          "DWI-Leibniz Institute for Interactive Materials, Forckenbeckstr. 50, Aachen, Germany."
+        ]
+      },
+      {
+        "full_name": "Schadt, Melina",
+        "short_name": "Schadt M",
+        "identifiers": [],
+        "affiliations": [
+          "DWI-Leibniz Institute for Interactive Materials, Forckenbeckstr. 50, Aachen, Germany.",
+          "Institute of Technical and Macromolecular Chemistry, RWTH Aachen University, Worringerweg 2, Aachen, Germany."
+        ]
+      },
+      {
+        "full_name": "Wiertz, Fabian",
+        "short_name": "Wiertz F",
+        "identifiers": [],
+        "affiliations": [
+          "DWI-Leibniz Institute for Interactive Materials, Forckenbeckstr. 50, Aachen, Germany.",
+          "Institute of Technical and Macromolecular Chemistry, RWTH Aachen University, Worringerweg 2, Aachen, Germany."
+        ]
+      },
+      {
+        "full_name": "Chen, Guobo",
+        "short_name": "Chen G",
+        "identifiers": [],
+        "affiliations": [
+          "School of Material Science and Engineering, Shanghai Jiao Tong University, Shanghai, China."
+        ]
+      },
+      {
+        "full_name": "Liu, Sihan",
+        "short_name": "Liu S",
+        "identifiers": [
+          "0000-0003-4626-4354"
+        ],
+        "affiliations": [
+          "Department of Mechanical Engineering, Faculty of Engineering, The University of Hong Kong, Hong Kong, (SAR), Hong Kong, China."
+        ]
+      },
+      {
+        "full_name": "Song, Yang",
+        "short_name": "Song Y",
+        "identifiers": [
+          "0000-0002-4914-8490"
+        ],
+        "affiliations": [
+          "School of Material Science and Engineering, Shanghai Jiao Tong University, Shanghai, China."
+        ]
+      },
+      {
+        "full_name": "Li, Zida",
+        "short_name": "Li Z",
+        "identifiers": [
+          "0000-0002-1353-9414"
+        ],
+        "affiliations": [
+          "Department of Biomedical Engineering, Medical School, Shenzhen University, Shenzhen, Guangdong, China."
+        ]
+      },
+      {
+        "full_name": "Lin, Yuan",
+        "short_name": "Lin Y",
+        "identifiers": [
+          "0000-0002-3882-174X"
+        ],
+        "affiliations": [
+          "Department of Mechanical Engineering, Faculty of Engineering, The University of Hong Kong, Hong Kong, (SAR), Hong Kong, China. ylin@hku.hk."
+        ]
+      },
+      {
+        "full_name": "Herrmann, Andreas",
+        "short_name": "Herrmann A",
+        "identifiers": [
+          "0000-0002-8886-0894"
+        ],
+        "affiliations": [
+          "DWI-Leibniz Institute for Interactive Materials, Forckenbeckstr. 50, Aachen, Germany. herrmann@dwi.rwth-aachen.de.",
+          "Institute of Technical and Macromolecular Chemistry, RWTH Aachen University, Worringerweg 2, Aachen, Germany. herrmann@dwi.rwth-aachen.de."
+        ]
+      },
+      {
+        "full_name": "Potoyan, Davit A",
+        "short_name": "Potoyan DA",
+        "identifiers": [
+          "0000-0002-5860-1699"
+        ],
+        "affiliations": [
+          "Department of Chemistry, Iowa State University, Ames, IA, USA. potoyan@iastate.edu."
+        ]
+      },
+      {
+        "full_name": "Shum, Ho Cheung",
+        "short_name": "Shum HC",
+        "identifiers": [
+          "0000-0002-6365-8825"
+        ],
+        "affiliations": [
+          "Department of Mechanical Engineering, Faculty of Engineering, The University of Hong Kong, Hong Kong, (SAR), Hong Kong, China. ashum@hku.hk.",
+          "Advanced Biomedical Instrumentation Centre, Hong Kong Science Park, Shatin, New Territories, Hong Kong, (SAR), Hong Kong, China. ashum@hku.hk.",
+          "Department of Chemistry and Department of Biomedical Engineering, City University of Hong Kong, Hong Kong, SAR, China. ashum@hku.hk."
+        ]
+      }
+    ]
+  },
+  "source": {
+    "journal_title": [
+      "Nature communications"
+    ],
+    "journal_abbrev": [
+      "Nat Commun"
+    ],
+    "pub_date": "2026 Nov 5",
+    "pub_year": "2026",
+    "pub_types": [
+      "Journal Article"
+    ]
+  },
+  "metadata": {
+    "entrez_date": "2026/12/16 05:31",
+    "fetched_at": "2026-12-20 07:45:02"
+  },
+  "links": {
+    "cites": [],
+    "refs": [],
+    "similar": [
+      "43193475",
+      "41387392",
+      "42417505",
+      "42475469",
+      "40260840",
+      "41703712",
+      "33823579",
+      "42288302",
+      "39178343",
+      "42975940",
+      "42403045",
+      "41151590",
+      "43130432",
+      "42706838",
+      "41504625",
+      "31460745",
+      "23912807",
+      "41365262",
+      "40069227",
+      "35549188",
+      "42979382",
+      "37462244",
+      "33052654",
+      "40089856",
+      "41848017",
+      "40411841",
+      "41615238",
+      "42556189",
+      "41575306",
+      "36625520",
+      "41867831",
+      "41755842",
+      "42478940",
+      "42018990",
+      "38847278",
+      "40985173",
+      "38063842",
+      "40547321",
+      "39588807",
+      "31091880",
+      "33597515",
+      "39423330",
+      "42133925",
+      "42504573",
+      "42126794",
+      "38862770",
+      "39439431",
+      "28191922",
+      "42917213",
+      "37337618",
+      "42486281",
+      "37935871",
+      "39066731",
+      "38624000",
+      "42231671",
+      "36254846",
+      "41433062",
+      "42935681",
+      "39806140",
+      "42732721",
+      "29134798",
+      "42517611",
+      "42734274",
+      "42446172",
+      "40159770",
+      "40886156",
+      "42043933",
+      "25207671",
+      "36168959",
+      "40293809",
+      "41834455",
+      "34645986",
+      "42466807",
+      "42283756",
+      "38252962",
+      "39402790",
+      "43035903",
+      "42165167",
+      "41442811",
+      "42430251",
+      "35138820",
+      "27677734",
+      "32393642",
+      "43137319",
+      "42696520",
+      "38968602",
+      "40135632",
+      "40782375",
+      "30384702",
+      "34856104",
+      "40249329",
+      "24740580",
+      "41565596",
+      "42438122",
+      "34106723",
+      "39971992",
+      "41887206",
+      "42954636",
+      "41700902",
+      "42165544"
+    ],
+    "review": [
+      "43193475",
+      "39178343",
+      "42979382",
+      "37462244",
+      "41848017",
+      "36625520",
+      "42018990",
+      "40547321",
+      "39588807",
+      "39423330",
+      "39439431",
+      "28191922",
+      "42486281",
+      "36254846",
+      "42517611",
+      "42466807",
+      "41442811"
+    ],
+    "pmc": [
+      "13873897"
+    ],
+    "entrez": {},
+    "external": [
+      {
+        "url": "https://doi.org/10.1038/s41467-026-78912-z",
+        "provider": "Nature Publishing Group",
+        "category": "Full Text Sources",
+        "attribute": "free resource",
+        "linkname": ""
+      },
+      {
+        "url": "https://pmc.ncbi.nlm.nih.gov/articles/pmid/43193475/",
+        "provider": "PubMed Central",
+        "category": "Full Text Sources",
+        "attribute": "free resource",
+        "linkname": ""
+      }
+    ],
+    "text_mined": []
+  }
+}

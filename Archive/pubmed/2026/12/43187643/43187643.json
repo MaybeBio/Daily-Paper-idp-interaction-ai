@@ -1,0 +1,359 @@
+{
+  "identity": {
+    "pmid": "43187643",
+    "doi": "10.1038/s41467-026-79838-2",
+    "title": "Systematic characterization of proteins binding to RNA G-quadruplex structures."
+  },
+  "content": {
+    "abstract": "G-quadruplexes (G4s) are stable nucleic acid structures formed by guanine-rich sequences. Although DNA G4s have been extensively studied, RNA G4s (rG4s) remain less understood, largely because limited information is available about their binding proteins. Here, we introduce HTRG4-SELEX, a high-throughput platform for profiling the rG4-binding specificities of proteins. By performing 6,408 parallel selection experiments across 267 human RNA-binding proteins, we identify 92 high-confidence human rG4-binding proteins (rG4BPs) and reveal their shared preference for particular rG4 variants. We locate a previously uncharacterized amino acid motif that contributes to rG4-binding specificity. Based on these findings, a convolutional neural network model, DeepScan-rG4BP, is developed to prioritize putative rG4BPs from amino acid sequences, with experimental validation of a few examples. Finally, we show that rG4BPs can mediate liquid-liquid phase separation, as exemplified by a newly identified rG4BP, TIA1. This study provides a resource and a candidate-prioritization framework for decoding rG4-protein networks.",
+    "keywords": [],
+    "mesh_terms": [
+      "*G-Quadruplexes",
+      "Humans",
+      "*RNA-Binding Proteins/metabolism/chemistry/genetics",
+      "*RNA/metabolism/chemistry",
+      "Protein Binding",
+      "SELEX Aptamer Technique",
+      "Amino Acid Sequence"
+    ],
+    "pub_types": [
+      "Journal Article"
+    ]
+  },
+  "contributors": {
+    "medline": {
+      "full_names": [
+        "Zhou, Xiaomin",
+        "Chen, Jie",
+        "Chi, Yongnan",
+        "Mou, Xi",
+        "Zhou, Yicen",
+        "Xie, Qianwen",
+        "Sun, Huanhuan",
+        "Taipale, Jussi",
+        "Kwok, Chun Kit",
+        "Zhang, Jilin",
+        "Yan, Jian"
+      ],
+      "short_names": [
+        "Zhou X",
+        "Chen J",
+        "Chi Y",
+        "Mou X",
+        "Zhou Y",
+        "Xie Q",
+        "Sun H",
+        "Taipale J",
+        "Kwok CK",
+        "Zhang J",
+        "Yan J"
+      ],
+      "auids": [
+        "ORCID: 0000-0002-0264-4702",
+        "ORCID: 0000-0003-3351-3227",
+        "ORCID: 0000-0003-4204-0951",
+        "ORCID: 0000-0001-9175-8543",
+        "ORCID: 0000-0002-9976-1605",
+        "ORCID: 0000-0002-1267-2870"
+      ],
+      "affiliations": [
+        "Department of Biomedical Sciences, College of Biomedicine, City University of Hong Kong, Hong Kong SAR, China.",
+        "Department of Biomedical Sciences, College of Biomedicine, City University of Hong Kong, Hong Kong SAR, China.",
+        "Department of Biomedical Sciences, College of Biomedicine, City University of Hong Kong, Hong Kong SAR, China.",
+        "Department of Chemistry and State Key Laboratory of Marine Environmental Health, City University of Hong Kong, Hong Kong SAR, China.",
+        "Department of Biomedical Sciences, College of Biomedicine, City University of Hong Kong, Hong Kong SAR, China.",
+        "The College of Life Sciences, Northwest University, Xi'an, China.",
+        "The City University of Hong Kong Shenzhen Research Institute, Shenzhen, China.",
+        "Department of Biomedical Sciences, College of Biomedicine, City University of Hong Kong, Hong Kong SAR, China.",
+        "Department of Medical Biochemistry and Biophysics, Karolinska Institutet, Solna, Sweden.",
+        "Generative and Synthetic Genomics Programme, Wellcome Sanger Institute, Hinxton, UK.",
+        "Department of Chemistry and State Key Laboratory of Marine Environmental Health, City University of Hong Kong, Hong Kong SAR, China. ckkwok42@cityu.edu.hk.",
+        "The City University of Hong Kong Shenzhen Research Institute, Shenzhen, China. ckkwok42@cityu.edu.hk.",
+        "Department of Biomedical Sciences, College of Biomedicine, City University of Hong Kong, Hong Kong SAR, China. jilin.zhang@cityu.edu.hk.",
+        "The City University of Hong Kong Shenzhen Research Institute, Shenzhen, China. jilin.zhang@cityu.edu.hk.",
+        "Department of Biomedical Sciences, College of Biomedicine, City University of Hong Kong, Hong Kong SAR, China. jian.yan@cityu.edu.hk.",
+        "The College of Life Sciences, Northwest University, Xi'an, China. jian.yan@cityu.edu.hk.",
+        "The City University of Hong Kong Shenzhen Research Institute, Shenzhen, China. jian.yan@cityu.edu.hk.",
+        "Department of Urology, The First Affiliated Hospital of Xi'an Jiaotong University, Xi'an, China. jian.yan@cityu.edu.hk."
+      ]
+    },
+    "xml": [
+      {
+        "full_name": "Zhou, Xiaomin",
+        "short_name": "Zhou X",
+        "identifiers": [],
+        "affiliations": [
+          "Department of Biomedical Sciences, College of Biomedicine, City University of Hong Kong, Hong Kong SAR, China."
+        ]
+      },
+      {
+        "full_name": "Chen, Jie",
+        "short_name": "Chen J",
+        "identifiers": [],
+        "affiliations": [
+          "Department of Biomedical Sciences, College of Biomedicine, City University of Hong Kong, Hong Kong SAR, China."
+        ]
+      },
+      {
+        "full_name": "Chi, Yongnan",
+        "short_name": "Chi Y",
+        "identifiers": [],
+        "affiliations": [
+          "Department of Biomedical Sciences, College of Biomedicine, City University of Hong Kong, Hong Kong SAR, China."
+        ]
+      },
+      {
+        "full_name": "Mou, Xi",
+        "short_name": "Mou X",
+        "identifiers": [
+          "0000-0002-0264-4702"
+        ],
+        "affiliations": [
+          "Department of Chemistry and State Key Laboratory of Marine Environmental Health, City University of Hong Kong, Hong Kong SAR, China."
+        ]
+      },
+      {
+        "full_name": "Zhou, Yicen",
+        "short_name": "Zhou Y",
+        "identifiers": [],
+        "affiliations": [
+          "Department of Biomedical Sciences, College of Biomedicine, City University of Hong Kong, Hong Kong SAR, China."
+        ]
+      },
+      {
+        "full_name": "Xie, Qianwen",
+        "short_name": "Xie Q",
+        "identifiers": [
+          "0000-0003-3351-3227"
+        ],
+        "affiliations": [
+          "The College of Life Sciences, Northwest University, Xi'an, China.",
+          "The City University of Hong Kong Shenzhen Research Institute, Shenzhen, China."
+        ]
+      },
+      {
+        "full_name": "Sun, Huanhuan",
+        "short_name": "Sun H",
+        "identifiers": [],
+        "affiliations": [
+          "Department of Biomedical Sciences, College of Biomedicine, City University of Hong Kong, Hong Kong SAR, China."
+        ]
+      },
+      {
+        "full_name": "Taipale, Jussi",
+        "short_name": "Taipale J",
+        "identifiers": [
+          "0000-0003-4204-0951"
+        ],
+        "affiliations": [
+          "Department of Medical Biochemistry and Biophysics, Karolinska Institutet, Solna, Sweden.",
+          "Generative and Synthetic Genomics Programme, Wellcome Sanger Institute, Hinxton, UK."
+        ]
+      },
+      {
+        "full_name": "Kwok, Chun Kit",
+        "short_name": "Kwok CK",
+        "identifiers": [
+          "0000-0001-9175-8543"
+        ],
+        "affiliations": [
+          "Department of Chemistry and State Key Laboratory of Marine Environmental Health, City University of Hong Kong, Hong Kong SAR, China. ckkwok42@cityu.edu.hk.",
+          "The City University of Hong Kong Shenzhen Research Institute, Shenzhen, China. ckkwok42@cityu.edu.hk."
+        ]
+      },
+      {
+        "full_name": "Zhang, Jilin",
+        "short_name": "Zhang J",
+        "identifiers": [
+          "0000-0002-9976-1605"
+        ],
+        "affiliations": [
+          "Department of Biomedical Sciences, College of Biomedicine, City University of Hong Kong, Hong Kong SAR, China. jilin.zhang@cityu.edu.hk.",
+          "The City University of Hong Kong Shenzhen Research Institute, Shenzhen, China. jilin.zhang@cityu.edu.hk."
+        ]
+      },
+      {
+        "full_name": "Yan, Jian",
+        "short_name": "Yan J",
+        "identifiers": [
+          "0000-0002-1267-2870"
+        ],
+        "affiliations": [
+          "Department of Biomedical Sciences, College of Biomedicine, City University of Hong Kong, Hong Kong SAR, China. jian.yan@cityu.edu.hk.",
+          "The College of Life Sciences, Northwest University, Xi'an, China. jian.yan@cityu.edu.hk.",
+          "The City University of Hong Kong Shenzhen Research Institute, Shenzhen, China. jian.yan@cityu.edu.hk.",
+          "Department of Urology, The First Affiliated Hospital of Xi'an Jiaotong University, Xi'an, China. jian.yan@cityu.edu.hk."
+        ]
+      }
+    ]
+  },
+  "source": {
+    "journal_title": [
+      "Nature communications"
+    ],
+    "journal_abbrev": [
+      "Nat Commun"
+    ],
+    "pub_date": "2026 Dec 14",
+    "pub_year": "2026",
+    "pub_types": [
+      "Journal Article"
+    ]
+  },
+  "metadata": {
+    "entrez_date": "2026/12/15 07:16",
+    "fetched_at": "2026-12-20 07:45:02"
+  },
+  "links": {
+    "cites": [],
+    "refs": [],
+    "similar": [
+      "43187643",
+      "38521588",
+      "32976590",
+      "41996289",
+      "36350614",
+      "43055515",
+      "42635121",
+      "39847338",
+      "31964733",
+      "41964251",
+      "42581007",
+      "35444329",
+      "41183740",
+      "41712756",
+      "39558155",
+      "36639366",
+      "39462761",
+      "31975549",
+      "32860827",
+      "43118636",
+      "37479077",
+      "34904666",
+      "41495908",
+      "43098244",
+      "39224911",
+      "33460627",
+      "36124670",
+      "42126415",
+      "36243987",
+      "19783816",
+      "34614161",
+      "31325486",
+      "23638046",
+      "42531076",
+      "33264409",
+      "33041003",
+      "41237312",
+      "41392711",
+      "33783224",
+      "26610452",
+      "29129743",
+      "32703884",
+      "36827365",
+      "41543171",
+      "35738400",
+      "42536048",
+      "27913192",
+      "36689740",
+      "32165252",
+      "28329689",
+      "40971668",
+      "39818384",
+      "32338139",
+      "40608121",
+      "38519458",
+      "41730904",
+      "25268620",
+      "40503845",
+      "40304181",
+      "42911490",
+      "34761272",
+      "43041063",
+      "30591072",
+      "35639772",
+      "40473419",
+      "27571552",
+      "23029506",
+      "41475447",
+      "23933583",
+      "29066746",
+      "24151078",
+      "40902005",
+      "33483368",
+      "11745112",
+      "39219982",
+      "40102453",
+      "30256975",
+      "37666291",
+      "41591846",
+      "41794289",
+      "39557413",
+      "33772593",
+      "39510192",
+      "32496517",
+      "39555660",
+      "41534480",
+      "23601641",
+      "25879384",
+      "36636928",
+      "36372875",
+      "35762921",
+      "30216987",
+      "33872156",
+      "34908152",
+      "37373425",
+      "36054116",
+      "35504902",
+      "41022793",
+      "27865995",
+      "39883012"
+    ],
+    "review": [
+      "43187643",
+      "41964251",
+      "35444329",
+      "43118636",
+      "43098244",
+      "39818384",
+      "40608121",
+      "25268620",
+      "43041063",
+      "40473419",
+      "41475447",
+      "33483368",
+      "11745112",
+      "33772593",
+      "25879384",
+      "36636928"
+    ],
+    "pmc": [
+      "13870270"
+    ],
+    "entrez": {},
+    "external": [
+      {
+        "url": "https://doi.org/10.1038/s41467-026-79838-2",
+        "provider": "Nature Publishing Group",
+        "category": "Full Text Sources",
+        "attribute": "free resource",
+        "linkname": ""
+      },
+      {
+        "url": "https://pmc.ncbi.nlm.nih.gov/articles/pmid/43187643/",
+        "provider": "PubMed Central",
+        "category": "Full Text Sources",
+        "attribute": "free resource",
+        "linkname": ""
+      },
+      {
+        "url": "https://assays.cancer.gov/CPTAC-1645",
+        "provider": "NCI CPTAC Assay Portal",
+        "category": "Miscellaneous",
+        "attribute": "free resource",
+        "linkname": ""
+      }
+    ],
+    "text_mined": []
+  }
+}

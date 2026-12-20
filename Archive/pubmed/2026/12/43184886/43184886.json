@@ -1,0 +1,295 @@
+{
+  "identity": {
+    "pmid": "43184886",
+    "doi": "10.1007/s12264-026-01767-3",
+    "title": "Liquid-Liquid Phase Separation in Synaptic Vesicle Exocytosis."
+  },
+  "content": {
+    "abstract": "Neurotransmitter release, a critical step in interneuronal signal transmission, depends on the precise fusion of synaptic vesicles with the presynaptic membrane. In recent years, liquid-liquid phase separation (LLPS) has emerged as a key biophysical mechanism governing this process. Biomacromolecular condensates formed by LLPS have been implicated in multiple regulatory steps of synaptic vesicle exocytosis. Accumulating evidence demonstrates that LLPS-mediated condensates can enrich active zone assembly proteins, the SNARE complex, and its core regulators Munc18 and Munc13, thereby dynamically orchestrating vesicle docking, priming, and membrane fusion via the reversible assembly and disassembly of these condensates. This review systematically summarizes the molecular mechanisms by which LLPS condensates regulate synaptic exocytosis, with an emphasis on the phase separation properties of the SNARE complex and the dynamic regulatory roles of exocytosis-related proteins within condensates. Furthermore, we discuss the pathological implications of LLPS-driven aberrant aggregation of synaptic proteins in the pathogenesis of neurological diseases.",
+    "keywords": [
+      "Liquid-liquid phase separation",
+      "SNARE proteins",
+      "Synapse",
+      "Synaptic exocytosis"
+    ],
+    "mesh_terms": [],
+    "pub_types": [
+      "Journal Article",
+      "Review"
+    ]
+  },
+  "contributors": {
+    "medline": {
+      "full_names": [
+        "Qiao, Yongjing",
+        "Gong, Jihong",
+        "Diao, Jiajie",
+        "Ma, Cong",
+        "Yang, Xiaofei"
+      ],
+      "short_names": [
+        "Qiao Y",
+        "Gong J",
+        "Diao J",
+        "Ma C",
+        "Yang X"
+      ],
+      "auids": [
+        "ORCID: 0009-0001-6865-9966",
+        "ORCID: 0000-0002-8128-8215",
+        "ORCID: 0000-0003-4288-3203",
+        "ORCID: 0000-0002-7814-0500",
+        "ORCID: 0000-0002-2121-8258"
+      ],
+      "affiliations": [
+        "Key Laboratory of Cognitive Science, Hubei Key Laboratory of Medical Information Analysis and Tumor Diagnosis and Treatment, Laboratory of Membrane Ion Channels and Medicine, College of Biomedical Engineering, College of Life Sciences, South-Central Minzu University, Wuhan, 430074, China.",
+        "Key Laboratory of Cognitive Science, Hubei Key Laboratory of Medical Information Analysis and Tumor Diagnosis and Treatment, Laboratory of Membrane Ion Channels and Medicine, College of Biomedical Engineering, College of Life Sciences, South-Central Minzu University, Wuhan, 430074, China.",
+        "Department of Cancer Biology, University of Cincinnati College of Medicine, Cincinnati, OH, USA. jiajie.diao@uc.edu.",
+        "School of Life Science and Technology, Huazhong University of Science and Technology, Wuhan, 430074, China. cong.ma@hust.edu.cn.",
+        "Key Laboratory of Cognitive Science, Hubei Key Laboratory of Medical Information Analysis and Tumor Diagnosis and Treatment, Laboratory of Membrane Ion Channels and Medicine, College of Biomedical Engineering, College of Life Sciences, South-Central Minzu University, Wuhan, 430074, China. sunlittlefly@hotmail.com."
+      ]
+    },
+    "xml": [
+      {
+        "full_name": "Qiao, Yongjing",
+        "short_name": "Qiao Y",
+        "identifiers": [
+          "0009-0001-6865-9966"
+        ],
+        "affiliations": [
+          "Key Laboratory of Cognitive Science, Hubei Key Laboratory of Medical Information Analysis and Tumor Diagnosis and Treatment, Laboratory of Membrane Ion Channels and Medicine, College of Biomedical Engineering, College of Life Sciences, South-Central Minzu University, Wuhan, 430074, China."
+        ]
+      },
+      {
+        "full_name": "Gong, Jihong",
+        "short_name": "Gong J",
+        "identifiers": [
+          "0000-0002-8128-8215"
+        ],
+        "affiliations": [
+          "Key Laboratory of Cognitive Science, Hubei Key Laboratory of Medical Information Analysis and Tumor Diagnosis and Treatment, Laboratory of Membrane Ion Channels and Medicine, College of Biomedical Engineering, College of Life Sciences, South-Central Minzu University, Wuhan, 430074, China."
+        ]
+      },
+      {
+        "full_name": "Diao, Jiajie",
+        "short_name": "Diao J",
+        "identifiers": [
+          "0000-0003-4288-3203"
+        ],
+        "affiliations": [
+          "Department of Cancer Biology, University of Cincinnati College of Medicine, Cincinnati, OH, USA. jiajie.diao@uc.edu."
+        ]
+      },
+      {
+        "full_name": "Ma, Cong",
+        "short_name": "Ma C",
+        "identifiers": [
+          "0000-0002-7814-0500"
+        ],
+        "affiliations": [
+          "School of Life Science and Technology, Huazhong University of Science and Technology, Wuhan, 430074, China. cong.ma@hust.edu.cn."
+        ]
+      },
+      {
+        "full_name": "Yang, Xiaofei",
+        "short_name": "Yang X",
+        "identifiers": [
+          "0000-0002-2121-8258"
+        ],
+        "affiliations": [
+          "Key Laboratory of Cognitive Science, Hubei Key Laboratory of Medical Information Analysis and Tumor Diagnosis and Treatment, Laboratory of Membrane Ion Channels and Medicine, College of Biomedical Engineering, College of Life Sciences, South-Central Minzu University, Wuhan, 430074, China. sunlittlefly@hotmail.com."
+        ]
+      }
+    ]
+  },
+  "source": {
+    "journal_title": [
+      "Neuroscience bulletin"
+    ],
+    "journal_abbrev": [
+      "Neurosci Bull"
+    ],
+    "pub_date": "2026 Dec 14",
+    "pub_year": "2026",
+    "pub_types": [
+      "Journal Article",
+      "Review"
+    ]
+  },
+  "metadata": {
+    "entrez_date": "2026/12/14 17:33",
+    "fetched_at": "2026-12-20 07:45:02"
+  },
+  "links": {
+    "cites": [],
+    "refs": [],
+    "similar": [
+      "43184886",
+      "41945433",
+      "41678336",
+      "35278279",
+      "21204515",
+      "28821673",
+      "37615870",
+      "31888993",
+      "37615868",
+      "43153176",
+      "28860966",
+      "38411501",
+      "42120374",
+      "12827282",
+      "32548680",
+      "43087004",
+      "35135293",
+      "37615869",
+      "38809756",
+      "33139401",
+      "41286451",
+      "32916768",
+      "35561017",
+      "39572583",
+      "38980206",
+      "18064413",
+      "35595170",
+      "28772123",
+      "43148603",
+      "37590407",
+      "22026965",
+      "27537483",
+      "43002834",
+      "37179554",
+      "41307542",
+      "36524527",
+      "40764329",
+      "20074062",
+      "37443000",
+      "29875634",
+      "37333317",
+      "22374089",
+      "34975543",
+      "40493522",
+      "27466336",
+      "25374362",
+      "41480717",
+      "24183019",
+      "29150433",
+      "41268679",
+      "42442913",
+      "15217342",
+      "39082978",
+      "41363845",
+      "40515902",
+      "29893445",
+      "40985478",
+      "23060190",
+      "30826343",
+      "17687045",
+      "39631678",
+      "41873070",
+      "12778801",
+      "24532794",
+      "15888532",
+      "34487789",
+      "42212534",
+      "40543808",
+      "37895097",
+      "33202250",
+      "30661983",
+      "28279363",
+      "28701482",
+      "40549157",
+      "34235141",
+      "41365436",
+      "37230179",
+      "26701912",
+      "28163686",
+      "33823650",
+      "30275014",
+      "25042638",
+      "42913489",
+      "40818561",
+      "19255244",
+      "32643828",
+      "28863864",
+      "28137749",
+      "31548544",
+      "37172719",
+      "18618940",
+      "39198083",
+      "26098518",
+      "10488439",
+      "43031504",
+      "30061813",
+      "10212473",
+      "35664678",
+      "19575641",
+      "42589422"
+    ],
+    "review": [
+      "43184886",
+      "35278279",
+      "21204515",
+      "37615868",
+      "43153176",
+      "42120374",
+      "12827282",
+      "32548680",
+      "43087004",
+      "32916768",
+      "18064413",
+      "35595170",
+      "22026965",
+      "43002834",
+      "37179554",
+      "41307542",
+      "36524527",
+      "22374089",
+      "34975543",
+      "41480717",
+      "24183019",
+      "42442913",
+      "15217342",
+      "39082978",
+      "29893445",
+      "40985478",
+      "23060190",
+      "30826343",
+      "39631678",
+      "41873070",
+      "12778801",
+      "34487789",
+      "42212534",
+      "40543808",
+      "37895097",
+      "28279363",
+      "34235141",
+      "41365436",
+      "37230179",
+      "28163686",
+      "33823650",
+      "25042638",
+      "42913489",
+      "40818561",
+      "18618940",
+      "39198083",
+      "26098518",
+      "10488439",
+      "43031504",
+      "10212473",
+      "35664678",
+      "19575641"
+    ],
+    "pmc": [],
+    "entrez": {},
+    "external": [
+      {
+        "url": "https://dx.doi.org/10.1007/s12264-026-01767-3",
+        "provider": "Springer",
+        "category": "Full Text Sources",
+        "attribute": "subscription/membership/fee required",
+        "linkname": ""
+      }
+    ],
+    "text_mined": []
+  }
+}
