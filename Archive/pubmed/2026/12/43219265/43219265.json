@@ -1,0 +1,220 @@
+{
+  "identity": {
+    "pmid": "43219265",
+    "doi": "10.1021/acs.jpclett.6c03701",
+    "title": "Adaptive Hydration-Shell ML/MM Simulations Recover Full ML Accuracy in Biomolecular Conformational Description."
+  },
+  "content": {
+    "abstract": "Residue-specific backbone conformational preferences govern the conformational ensembles of intrinsically disordered proteins, yet their accurate description using classical force fields is limited by prescribed functional forms that cannot fully represent environment-dependent many-body interactions. Machine-learned force fields (MLFFs) learn complex atomic interactions directly from quantum-mechanical reference data, providing a systematic alternative to classical parametrizations. Here, we employ a pretrained MLFF to simulate nine cationic Gly-x-Gly tripeptides in water and compare the resulting conformational ensembles against experimental NMR scalar J-couplings. To improve computational efficiency, we develop and assess hybrid Machine Learning/Molecular Mechanics (ML/MM) protocols as computationally tractable alternatives to full ML simulation. Mechanical-embedding ML/MM is found insufficient for accurate conformational sampling, as the classical treatment of peptide-solvent interactions fails to adequately represent solvation effects on backbone conformational preferences. We therefore implement an adaptive ML/MM scheme that incorporates the immediate solvation environment into the ML description and recovers near-full-ML accuracy at a reduced computational cost.",
+    "keywords": [],
+    "mesh_terms": [],
+    "pub_types": [
+      "Journal Article"
+    ]
+  },
+  "contributors": {
+    "medline": {
+      "full_names": [
+        "Pande, Harshvardhan",
+        "Zhu, Qiang",
+        "Yu, Haibo"
+      ],
+      "short_names": [
+        "Pande H",
+        "Zhu Q",
+        "Yu H"
+      ],
+      "auids": [
+        "ORCID: 0009-0009-5661-9340",
+        "ORCID: 0000-0002-5612-0728",
+        "ORCID: 0000-0002-1099-2803"
+      ],
+      "affiliations": [
+        "School of Science and Molecular Horizons, ARC Centre of Excellence in Quantum Biotechnology, University of Wollongong, Wollongong, NSW2522, Australia.",
+        "School of Science and Molecular Horizons, ARC Centre of Excellence in Quantum Biotechnology, University of Wollongong, Wollongong, NSW2522, Australia.",
+        "School of Science and Molecular Horizons, ARC Centre of Excellence in Quantum Biotechnology, University of Wollongong, Wollongong, NSW2522, Australia."
+      ]
+    },
+    "xml": [
+      {
+        "full_name": "Pande, Harshvardhan",
+        "short_name": "Pande H",
+        "identifiers": [
+          "0009-0009-5661-9340"
+        ],
+        "affiliations": [
+          "School of Science and Molecular Horizons, ARC Centre of Excellence in Quantum Biotechnology, University of Wollongong, Wollongong, NSW2522, Australia."
+        ]
+      },
+      {
+        "full_name": "Zhu, Qiang",
+        "short_name": "Zhu Q",
+        "identifiers": [
+          "0000-0002-5612-0728"
+        ],
+        "affiliations": [
+          "School of Science and Molecular Horizons, ARC Centre of Excellence in Quantum Biotechnology, University of Wollongong, Wollongong, NSW2522, Australia."
+        ]
+      },
+      {
+        "full_name": "Yu, Haibo",
+        "short_name": "Yu H",
+        "identifiers": [
+          "0000-0002-1099-2803"
+        ],
+        "affiliations": [
+          "School of Science and Molecular Horizons, ARC Centre of Excellence in Quantum Biotechnology, University of Wollongong, Wollongong, NSW2522, Australia."
+        ]
+      }
+    ]
+  },
+  "source": {
+    "journal_title": [
+      "The journal of physical chemistry letters"
+    ],
+    "journal_abbrev": [
+      "J Phys Chem Lett"
+    ],
+    "pub_date": "2026 Dec 21",
+    "pub_year": "2026",
+    "pub_types": [
+      "Journal Article"
+    ]
+  },
+  "metadata": {
+    "entrez_date": "2026/12/21 05:38",
+    "fetched_at": "2026-12-27 08:27:39"
+  },
+  "links": {
+    "cites": [],
+    "refs": [],
+    "similar": [
+      "43219265",
+      "42915327",
+      "30840442",
+      "41851056",
+      "43219119",
+      "26606367",
+      "19754142",
+      "41073429",
+      "41851975",
+      "40397856",
+      "27878168",
+      "42475469",
+      "39651234",
+      "25098651",
+      "42670850",
+      "43052270",
+      "37556237",
+      "33444020",
+      "20825228",
+      "41706900",
+      "42734554",
+      "41273961",
+      "37431910",
+      "41939387",
+      "42917450",
+      "42014948",
+      "30514082",
+      "33382616",
+      "41613879",
+      "42327097",
+      "41427731",
+      "31265293",
+      "15185334",
+      "30620582",
+      "32859072",
+      "10903873",
+      "36373847",
+      "36934808",
+      "42299722",
+      "32282198",
+      "26574339",
+      "39027274",
+      "43161947",
+      "37746887",
+      "33818085",
+      "41467309",
+      "29864281",
+      "42146795",
+      "41803440",
+      "23341755",
+      "30347691",
+      "40264953",
+      "30204435",
+      "28397268",
+      "38053335",
+      "19456096",
+      "33078950",
+      "41778402",
+      "30876367",
+      "41802206",
+      "40907012",
+      "36987865",
+      "38370653",
+      "20499974",
+      "36774359",
+      "32816485",
+      "38781245",
+      "43170441",
+      "39822899",
+      "38173298",
+      "27346493",
+      "41104727",
+      "19908838",
+      "38018910",
+      "23575975",
+      "34252246",
+      "35968960",
+      "18205486",
+      "22857380",
+      "23448349",
+      "24748852",
+      "37241789",
+      "35920605",
+      "34986640",
+      "33459730",
+      "30811210",
+      "30878202",
+      "27300587",
+      "37856313",
+      "24937206",
+      "25897952",
+      "38086742",
+      "18183310",
+      "19045282",
+      "35950933",
+      "38514234",
+      "42300168",
+      "42708670",
+      "29548755",
+      "42370432"
+    ],
+    "review": [
+      "43219265",
+      "30840442",
+      "41273961",
+      "42014948",
+      "41613879",
+      "30620582",
+      "41467309",
+      "41803440",
+      "40264953",
+      "41778402",
+      "38173298",
+      "37241789"
+    ],
+    "pmc": [],
+    "entrez": {},
+    "external": [
+      {
+        "url": "https://pubs.acs.org/jpclcd/article-lookup/doi/10.1021/acs.jpclett.6c03701",
+        "provider": "Silverchair Information Systems",
+        "category": "Full Text Sources",
+        "attribute": "subscription/membership/fee required",
+        "linkname": ""
+      }
+    ],
+    "text_mined": []
+  }
+}

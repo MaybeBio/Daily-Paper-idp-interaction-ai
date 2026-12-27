@@ -1,0 +1,276 @@
+{
+  "identity": {
+    "pmid": "43241661",
+    "doi": "10.1016/j.jmr.2026.108235",
+    "title": "Solid-state NMR studies of aggregated forms of the T-cell intracellular Antigen-1 (TIA-1)."
+  },
+  "content": {
+    "abstract": "The T-cell intracellular antigen-1 (TIA-1) is a multifunctional RNA-binding protein that regulates alternative pre-mRNA splicing in the nucleus, is involved in apoptosis, controls mRNA translation and stability in the cytoplasm, and acts as a core nucleating factor for stress granule assembly during cellular adversity. Mutations in the glutamine-rich domain (QRD) of TIA-1 can lead to amyotrophic lateral sclerosis (ALS) and frontotemporal dementia (FTD), promoting phase separation and altering stress granule (SG) dynamics. As model for full-length TIA-1, a construct containing the three RNA recognition motifs RRM1, RRM2 and RRM3, as well as the first 44 residues of the QRD, referred to as RRM123-Q44, is employed. We find that RRM123-Q44 aggregates in a concentration-independent manner, while the aggregation for the QRD peptide Q44 follows the expected concentration dependent primary nucleation behaviour. EM images of Q44 and RRM123-Q44 aggregates yield both droplet-like structures and amyloid fibrils. We employ MAS solid-state NMR to identify the rigid core of these TIA-1 aggregates. By comparison of NMR spectra obtained for RRM123-Q44 and Q44, we find that only very few additional side-chain resonances, in particular serine specific correlations, are observed for RRM123-Q44 in the PDSD experiment. We show by mutation that the linker connecting RRM1 and RRM2 is immobilized and rigid in the solid-state. We further demonstrate that this linker affects the aggregation kinetics of RRM123-Q44. INEPT based experiments suggest that the RRM domains remain folded in the aggregated state. Motivated by this observation, we employ a recently published cryo-EM structure of the QRD to investigate the spatial organization of the RRM domains around a TIA-1 fibril core. Our MD simulations show that the conformational flexibility of the connecting loops allows the folded RRM domains to be accommodated around the densely packed amyloid core. We employ a combination of MAS solid-state NMR, Differential Interference Contrast (DIC) microscopy, Electron Microscopy (EM), Thioflavin T (ThT) aggregation assays and Molecular Dynamics simulations to support our findings.",
+    "keywords": [
+      "Fibrils",
+      "Glutamine-rich domain (QRD)",
+      "Magic angle spinning (MAS) solid-state NMR (ssNMR)",
+      "RNA recognition motif (RRM)"
+    ],
+    "mesh_terms": [],
+    "pub_types": [
+      "Journal Article"
+    ]
+  },
+  "contributors": {
+    "medline": {
+      "full_names": [
+        "Pradhan, Tejaswini",
+        "Sarkar, Riddhiman",
+        "Kachariya, Nitin",
+        "Meighen-Berger, Kevin M",
+        "Daripa, Purba",
+        "Haupl, Magdalena",
+        "Schwierz, Nadine",
+        "Feige, Matthias J",
+        "Sattler, Michael",
+        "Reif, Bernd"
+      ],
+      "short_names": [
+        "Pradhan T",
+        "Sarkar R",
+        "Kachariya N",
+        "Meighen-Berger KM",
+        "Daripa P",
+        "Haupl M",
+        "Schwierz N",
+        "Feige MJ",
+        "Sattler M",
+        "Reif B"
+      ],
+      "auids": [],
+      "affiliations": [
+        "Bayerisches NMR Zentrum (BNMRZ) at Department of Bioscience, TUM School of Natural Sciences, Technische Universitat Munchen, Lichtenbergstr. 4, 85747 Garching, Germany; Helmholtz-Zentrum Munchen (HMGU), Deutsches Forschungszentrum fur Gesundheit und Umwelt, Institute of Structural Biology (STB), Ingolstadter Landstr. 1, 85764 Neuherberg, Germany; Centre of Biomedical Research (CBMR), Sanjay Gandhi Post Graduate Institute of Medical Sciences (SGPGIMS) campus, Raebareli Road, Lucknow, Uttar Pradesh 226014, India; Academy of Scientific and Innovative Research (AcSIR), Ghaziabad, Uttar Pradesh 201002, India. Electronic address: tejaswini.pradhan@cbmr.res.in.",
+        "Bayerisches NMR Zentrum (BNMRZ) at Department of Bioscience, TUM School of Natural Sciences, Technische Universitat Munchen, Lichtenbergstr. 4, 85747 Garching, Germany; Helmholtz-Zentrum Munchen (HMGU), Deutsches Forschungszentrum fur Gesundheit und Umwelt, Institute of Structural Biology (STB), Ingolstadter Landstr. 1, 85764 Neuherberg, Germany.",
+        "Bayerisches NMR Zentrum (BNMRZ) at Department of Bioscience, TUM School of Natural Sciences, Technische Universitat Munchen, Lichtenbergstr. 4, 85747 Garching, Germany; Helmholtz-Zentrum Munchen (HMGU), Deutsches Forschungszentrum fur Gesundheit und Umwelt, Institute of Structural Biology (STB), Ingolstadter Landstr. 1, 85764 Neuherberg, Germany.",
+        "Bayerisches NMR Zentrum (BNMRZ) at Department of Bioscience, TUM School of Natural Sciences, Technische Universitat Munchen, Lichtenbergstr. 4, 85747 Garching, Germany.",
+        "Bayerisches NMR Zentrum (BNMRZ) at Department of Bioscience, TUM School of Natural Sciences, Technische Universitat Munchen, Lichtenbergstr. 4, 85747 Garching, Germany; Helmholtz-Zentrum Munchen (HMGU), Deutsches Forschungszentrum fur Gesundheit und Umwelt, Institute of Structural Biology (STB), Ingolstadter Landstr. 1, 85764 Neuherberg, Germany.",
+        "Institute of Physics, Computational Biology, University of Augsburg, Universitatsstrasse 1b, 86159 Augsburg, Germany.",
+        "Institute of Physics, Computational Biology, University of Augsburg, Universitatsstrasse 1b, 86159 Augsburg, Germany.",
+        "Bayerisches NMR Zentrum (BNMRZ) at Department of Bioscience, TUM School of Natural Sciences, Technische Universitat Munchen, Lichtenbergstr. 4, 85747 Garching, Germany.",
+        "Bayerisches NMR Zentrum (BNMRZ) at Department of Bioscience, TUM School of Natural Sciences, Technische Universitat Munchen, Lichtenbergstr. 4, 85747 Garching, Germany; Helmholtz-Zentrum Munchen (HMGU), Deutsches Forschungszentrum fur Gesundheit und Umwelt, Institute of Structural Biology (STB), Ingolstadter Landstr. 1, 85764 Neuherberg, Germany.",
+        "Bayerisches NMR Zentrum (BNMRZ) at Department of Bioscience, TUM School of Natural Sciences, Technische Universitat Munchen, Lichtenbergstr. 4, 85747 Garching, Germany; Helmholtz-Zentrum Munchen (HMGU), Deutsches Forschungszentrum fur Gesundheit und Umwelt, Institute of Structural Biology (STB), Ingolstadter Landstr. 1, 85764 Neuherberg, Germany. Electronic address: reif@tum.de."
+      ]
+    },
+    "xml": [
+      {
+        "full_name": "Pradhan, Tejaswini",
+        "short_name": "Pradhan T",
+        "identifiers": [],
+        "affiliations": [
+          "Bayerisches NMR Zentrum (BNMRZ) at Department of Bioscience, TUM School of Natural Sciences, Technische Universität München, Lichtenbergstr. 4, 85747 Garching, Germany; Helmholtz-Zentrum München (HMGU), Deutsches Forschungszentrum für Gesundheit und Umwelt, Institute of Structural Biology (STB), Ingolstädter Landstr. 1, 85764 Neuherberg, Germany; Centre of Biomedical Research (CBMR), Sanjay Gandhi Post Graduate Institute of Medical Sciences (SGPGIMS) campus, Raebareli Road, Lucknow, Uttar Pradesh 226014, India; Academy of Scientific and Innovative Research (AcSIR), Ghaziabad, Uttar Pradesh 201002, India. Electronic address: tejaswini.pradhan@cbmr.res.in."
+        ]
+      },
+      {
+        "full_name": "Sarkar, Riddhiman",
+        "short_name": "Sarkar R",
+        "identifiers": [],
+        "affiliations": [
+          "Bayerisches NMR Zentrum (BNMRZ) at Department of Bioscience, TUM School of Natural Sciences, Technische Universität München, Lichtenbergstr. 4, 85747 Garching, Germany; Helmholtz-Zentrum München (HMGU), Deutsches Forschungszentrum für Gesundheit und Umwelt, Institute of Structural Biology (STB), Ingolstädter Landstr. 1, 85764 Neuherberg, Germany."
+        ]
+      },
+      {
+        "full_name": "Kachariya, Nitin",
+        "short_name": "Kachariya N",
+        "identifiers": [],
+        "affiliations": [
+          "Bayerisches NMR Zentrum (BNMRZ) at Department of Bioscience, TUM School of Natural Sciences, Technische Universität München, Lichtenbergstr. 4, 85747 Garching, Germany; Helmholtz-Zentrum München (HMGU), Deutsches Forschungszentrum für Gesundheit und Umwelt, Institute of Structural Biology (STB), Ingolstädter Landstr. 1, 85764 Neuherberg, Germany."
+        ]
+      },
+      {
+        "full_name": "Meighen-Berger, Kevin M",
+        "short_name": "Meighen-Berger KM",
+        "identifiers": [],
+        "affiliations": [
+          "Bayerisches NMR Zentrum (BNMRZ) at Department of Bioscience, TUM School of Natural Sciences, Technische Universität München, Lichtenbergstr. 4, 85747 Garching, Germany."
+        ]
+      },
+      {
+        "full_name": "Daripa, Purba",
+        "short_name": "Daripa P",
+        "identifiers": [],
+        "affiliations": [
+          "Bayerisches NMR Zentrum (BNMRZ) at Department of Bioscience, TUM School of Natural Sciences, Technische Universität München, Lichtenbergstr. 4, 85747 Garching, Germany; Helmholtz-Zentrum München (HMGU), Deutsches Forschungszentrum für Gesundheit und Umwelt, Institute of Structural Biology (STB), Ingolstädter Landstr. 1, 85764 Neuherberg, Germany."
+        ]
+      },
+      {
+        "full_name": "Häupl, Magdalena",
+        "short_name": "Häupl M",
+        "identifiers": [],
+        "affiliations": [
+          "Institute of Physics, Computational Biology, University of Augsburg, Universitätsstraße 1b, 86159 Augsburg, Germany."
+        ]
+      },
+      {
+        "full_name": "Schwierz, Nadine",
+        "short_name": "Schwierz N",
+        "identifiers": [],
+        "affiliations": [
+          "Institute of Physics, Computational Biology, University of Augsburg, Universitätsstraße 1b, 86159 Augsburg, Germany."
+        ]
+      },
+      {
+        "full_name": "Feige, Matthias J",
+        "short_name": "Feige MJ",
+        "identifiers": [],
+        "affiliations": [
+          "Bayerisches NMR Zentrum (BNMRZ) at Department of Bioscience, TUM School of Natural Sciences, Technische Universität München, Lichtenbergstr. 4, 85747 Garching, Germany."
+        ]
+      },
+      {
+        "full_name": "Sattler, Michael",
+        "short_name": "Sattler M",
+        "identifiers": [],
+        "affiliations": [
+          "Bayerisches NMR Zentrum (BNMRZ) at Department of Bioscience, TUM School of Natural Sciences, Technische Universität München, Lichtenbergstr. 4, 85747 Garching, Germany; Helmholtz-Zentrum München (HMGU), Deutsches Forschungszentrum für Gesundheit und Umwelt, Institute of Structural Biology (STB), Ingolstädter Landstr. 1, 85764 Neuherberg, Germany."
+        ]
+      },
+      {
+        "full_name": "Reif, Bernd",
+        "short_name": "Reif B",
+        "identifiers": [],
+        "affiliations": [
+          "Bayerisches NMR Zentrum (BNMRZ) at Department of Bioscience, TUM School of Natural Sciences, Technische Universität München, Lichtenbergstr. 4, 85747 Garching, Germany; Helmholtz-Zentrum München (HMGU), Deutsches Forschungszentrum für Gesundheit und Umwelt, Institute of Structural Biology (STB), Ingolstädter Landstr. 1, 85764 Neuherberg, Germany. Electronic address: reif@tum.de."
+        ]
+      }
+    ]
+  },
+  "source": {
+    "journal_title": [
+      "Journal of magnetic resonance (San Diego, Calif. : 1997)"
+    ],
+    "journal_abbrev": [
+      "J Magn Reson"
+    ],
+    "pub_date": "2026 Dec 22",
+    "pub_year": "2026",
+    "pub_types": [
+      "Journal Article"
+    ]
+  },
+  "metadata": {
+    "entrez_date": "2026/12/25 23:30",
+    "fetched_at": "2026-12-27 08:27:39"
+  },
+  "links": {
+    "cites": [],
+    "refs": [],
+    "similar": [
+      "43241661",
+      "36419510",
+      "24824036",
+      "22154808",
+      "35924280",
+      "18500819",
+      "24682828",
+      "38046811",
+      "23902765",
+      "23912807",
+      "24497641",
+      "33093170",
+      "18201561",
+      "33441818",
+      "29279008",
+      "31782904",
+      "35911965",
+      "42283695",
+      "42136125",
+      "20121096",
+      "25584704",
+      "23558684",
+      "40933733",
+      "42938021",
+      "34750982",
+      "28432364",
+      "36112647",
+      "23294335",
+      "35500664",
+      "42475469",
+      "30315897",
+      "33257579",
+      "21846467",
+      "39122006",
+      "41428870",
+      "8576255",
+      "28184449",
+      "38212334",
+      "32907712",
+      "12484785",
+      "38193795",
+      "34310938",
+      "37481159",
+      "36747652",
+      "33621982",
+      "9115444",
+      "25625571",
+      "36454680",
+      "42335378",
+      "11076514",
+      "33184287",
+      "41446360",
+      "34783967",
+      "34044018",
+      "23603827",
+      "21931728",
+      "42802700",
+      "34390468",
+      "20707313",
+      "39558635",
+      "37502911",
+      "16278295",
+      "37065450",
+      "37853696",
+      "28817800",
+      "38160320",
+      "35237664",
+      "32291951",
+      "42383738",
+      "29502224",
+      "31626953",
+      "34457335",
+      "39392708",
+      "40021051",
+      "19504509",
+      "36660422",
+      "39737997",
+      "30535889",
+      "23519412",
+      "34081983",
+      "42892517",
+      "35377792",
+      "15371533",
+      "30309612",
+      "38072051",
+      "23999926",
+      "27064654",
+      "12044172",
+      "28566288",
+      "28353338",
+      "28746363",
+      "33273615",
+      "28942918",
+      "42102650",
+      "26735904",
+      "38915526",
+      "25081215",
+      "30824544",
+      "33025330",
+      "31605140"
+    ],
+    "review": [
+      "43241661",
+      "23294335",
+      "31626953",
+      "42892517"
+    ],
+    "pmc": [],
+    "entrez": {},
+    "external": [],
+    "text_mined": []
+  }
+}

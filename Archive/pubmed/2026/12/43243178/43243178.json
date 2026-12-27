@@ -1,0 +1,133 @@
+{
+  "identity": {
+    "pmid": "43243178",
+    "doi": "10.1016/j.pbiomolbio.2026.101978",
+    "title": "Nuclear Nanoreactors: Can Biomolecular Condensates Shape Metabolic Control of the Epigenome."
+  },
+  "content": {
+    "abstract": "Inside the cell nucleus, thousands of proteins must rapidly locate their molecular targets within a crowded environment, yet classical models based on diffusion and binding affinity cannot fully explain the efficiency and specificity of this process. Recent studies have revealed that nuclear organization involves diverse membraneless biomolecular condensates, some formed through liquid-liquid phase separation (LLPS) and others through alternative multivalent interactions. These dynamic compartments selectively concentrate proteins and nucleic acids, contributing to the organization of transcription, chromatin regulation, and RNA processing. Recent findings also show that condensates recruit metabolic enzymes, suggesting that nuclear metabolism may be spatially organized rather than uniformly distributed. These observations motivate investigation of kinetic funneling, a proposed mechanism in which spatially organized metabolic enzymes may increase local metabolite capture and utilization before diffusive escape. Whether this mechanism can sustain metabolite gradients sufficient to influence chromatin-modifying reactions under physiological conditions remains unresolved. We assess what would have to be measured for kinetic funneling to be evaluated as a physical mechanism, and define the parameter regimes in which it could operate. Specifically, we distinguish metabolite accumulation from preferential local utilization, examine how production, consumption, partitioning, and exchange constrain possible outcomes, and identify the measurements required to test condensate-dependent nuclear metabolic regulation. We integrate existing evidence into a conceptual and quantitative framework linking biomolecular condensates, phase separation, metabolism, and epigenetic regulation in nuclear nanoreactors.",
+    "keywords": [
+      "Biomolecular condensates",
+      "Epigenetic regulation.",
+      "Kinetic funneling",
+      "Liquid-liquid phase separation (LLPS)",
+      "nuclear metabolism"
+    ],
+    "mesh_terms": [],
+    "pub_types": [
+      "Journal Article",
+      "Review"
+    ]
+  },
+  "contributors": {
+    "medline": {
+      "full_names": [
+        "Elkhouly, Mohammed",
+        "Ismail, Jomana",
+        "Elsafty, Rewan",
+        "Bahgat, Gehad",
+        "Estfanous, Shady",
+        "Eladl, Omar"
+      ],
+      "short_names": [
+        "Elkhouly M",
+        "Ismail J",
+        "Elsafty R",
+        "Bahgat G",
+        "Estfanous S",
+        "Eladl O"
+      ],
+      "auids": [],
+      "affiliations": [
+        "Faculty of Pharmacy, Egypt-Japan University of Science and Technology (E-JUST), Alexandria, Egypt.",
+        "Faculty of Pharmacy, Egypt-Japan University of Science and Technology (E-JUST), Alexandria, Egypt.",
+        "Faculty of Pharmacy, Egypt-Japan University of Science and Technology (E-JUST), Alexandria, Egypt.",
+        "Faculty of Pharmacy, Egypt-Japan University of Science and Technology (E-JUST), Alexandria, Egypt.",
+        "Faculty of Pharmacy, Egypt-Japan University of Science and Technology (E-JUST), Alexandria, Egypt; Department of Biochemistry and Molecular Biology, Faculty of Pharmacy, Capital University (formerly Helwan), Ain Helwan, Helwan, Cairo 11795, Egypt; Department of Microbial Infection and Immunity, College of Medicine, The Ohio State University, United States.",
+        "Faculty of Pharmacy, Egypt-Japan University of Science and Technology (E-JUST), Alexandria, Egypt; Department of Chemistry, New York University, 31 Washington Place, NY 10003, United States; Institute of Advanced Energy, Kyoto University, Kyoto 611-0011, Japan; Graduate School of Energy Science, Kyoto University, Kyoto 606-8501, Japan. Electronic address: omar.eladl@ejust.edu.eg."
+      ]
+    },
+    "xml": [
+      {
+        "full_name": "Elkhouly, Mohammed",
+        "short_name": "Elkhouly M",
+        "identifiers": [],
+        "affiliations": [
+          "Faculty of Pharmacy, Egypt-Japan University of Science and Technology (E-JUST), Alexandria, Egypt."
+        ]
+      },
+      {
+        "full_name": "Ismail, Jomana",
+        "short_name": "Ismail J",
+        "identifiers": [],
+        "affiliations": [
+          "Faculty of Pharmacy, Egypt-Japan University of Science and Technology (E-JUST), Alexandria, Egypt."
+        ]
+      },
+      {
+        "full_name": "Elsafty, Rewan",
+        "short_name": "Elsafty R",
+        "identifiers": [],
+        "affiliations": [
+          "Faculty of Pharmacy, Egypt-Japan University of Science and Technology (E-JUST), Alexandria, Egypt."
+        ]
+      },
+      {
+        "full_name": "Bahgat, Gehad",
+        "short_name": "Bahgat G",
+        "identifiers": [],
+        "affiliations": [
+          "Faculty of Pharmacy, Egypt-Japan University of Science and Technology (E-JUST), Alexandria, Egypt."
+        ]
+      },
+      {
+        "full_name": "Estfanous, Shady",
+        "short_name": "Estfanous S",
+        "identifiers": [],
+        "affiliations": [
+          "Faculty of Pharmacy, Egypt-Japan University of Science and Technology (E-JUST), Alexandria, Egypt; Department of Biochemistry and Molecular Biology, Faculty of Pharmacy, Capital University (formerly Helwan), Ain Helwan, Helwan, Cairo 11795, Egypt; Department of Microbial Infection and Immunity, College of Medicine, The Ohio State University, United States."
+        ]
+      },
+      {
+        "full_name": "Eladl, Omar",
+        "short_name": "Eladl O",
+        "identifiers": [],
+        "affiliations": [
+          "Faculty of Pharmacy, Egypt-Japan University of Science and Technology (E-JUST), Alexandria, Egypt; Department of Chemistry, New York University, 31 Washington Place, NY 10003, United States; Institute of Advanced Energy, Kyoto University, Kyoto 611-0011, Japan; Graduate School of Energy Science, Kyoto University, Kyoto 606-8501, Japan. Electronic address: omar.eladl@ejust.edu.eg."
+        ]
+      }
+    ]
+  },
+  "source": {
+    "journal_title": [
+      "Progress in biophysics and molecular biology"
+    ],
+    "journal_abbrev": [
+      "Prog Biophys Mol Biol"
+    ],
+    "pub_date": "2026 Dec 26",
+    "pub_year": "2026",
+    "pub_types": [
+      "Journal Article",
+      "Review"
+    ]
+  },
+  "metadata": {
+    "entrez_date": "2026/12/26 23:30",
+    "fetched_at": "2026-12-27 08:27:39"
+  },
+  "links": {
+    "cites": [],
+    "refs": [],
+    "similar": [
+      "43243178"
+    ],
+    "review": [
+      "43243178"
+    ],
+    "pmc": [],
+    "entrez": {},
+    "external": [],
+    "text_mined": []
+  }
+}

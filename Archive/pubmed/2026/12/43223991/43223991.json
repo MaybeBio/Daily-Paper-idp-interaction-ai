@@ -1,0 +1,327 @@
+{
+  "identity": {
+    "pmid": "43223991",
+    "doi": "10.1038/s42003-026-11280-y",
+    "title": "A cell surface condensate module of Annexin A2 and S100A10 organizes extracellular signaling."
+  },
+  "content": {
+    "abstract": "The spatial organization of signaling proteins at the cell surface is essential for extracellular communication, yet the mechanisms governing their dynamic assembly remain poorly understood. Here we show that the annexin A2-S100A10 complex forms a cell-surface condensate through heparan sulfate proteoglycan-mediated extracellular assembly and multivalent interactions. Calcium ions and glycosaminoglycans promote annexin A2 condensation, which is further stabilized by its binding partner S100A10 through enhanced multivalent interactions. Using phosphorylation-mimicking and phosphorylation-deficient variants, we demonstrate that phosphorylation of annexin A2 at tyrosine 24 modulates condensate properties, increases molecular dynamics, and promotes surface enrichment. Furthermore, these condensates potentiate extracellular signal-regulated kinase signaling and endothelial cell migration, suggesting roles in angiogenesis and inflammatory responses. Together, these findings identify the annexin A2-S100A10 complex as a regulated cell-surface condensate and support a role for cell-surface phase separation in organizing membrane-associated signaling.",
+    "keywords": [],
+    "mesh_terms": [
+      "*Annexin A2/metabolism/genetics/chemistry",
+      "S100 Calcium Binding Protein A10",
+      "*S100 Proteins/metabolism/genetics/chemistry",
+      "*Signal Transduction",
+      "Phosphorylation",
+      "Humans",
+      "*Cell Membrane/metabolism",
+      "Protein Binding",
+      "Cell Movement",
+      "Calcium/metabolism"
+    ],
+    "pub_types": [
+      "Journal Article"
+    ]
+  },
+  "contributors": {
+    "medline": {
+      "full_names": [
+        "Peng, Kaihui",
+        "Zhu, Xinyi",
+        "Ye, Meimei",
+        "Xie, Jiazhi",
+        "Yu, Zhenning",
+        "Wang, Ting",
+        "Fonin, Alexander V",
+        "Pei, Pengfei",
+        "Chen, Long",
+        "Luo, Shi-Zhong"
+      ],
+      "short_names": [
+        "Peng K",
+        "Zhu X",
+        "Ye M",
+        "Xie J",
+        "Yu Z",
+        "Wang T",
+        "Fonin AV",
+        "Pei P",
+        "Chen L",
+        "Luo SZ"
+      ],
+      "auids": [
+        "ORCID: 0000-0003-4469-2531",
+        "ORCID: 0000-0002-3812-1815",
+        "ORCID: 0000-0002-4880-5962"
+      ],
+      "affiliations": [
+        "State Key Laboratory of Green Biomanufacturing, Beijing Key Laboratory of Green Chemicals Biomanufacturing, College of Life Science and Technology, Beijing University of Chemical Technology, Beijing, China.",
+        "State Key Laboratory of Green Biomanufacturing, Beijing Key Laboratory of Green Chemicals Biomanufacturing, College of Life Science and Technology, Beijing University of Chemical Technology, Beijing, China.",
+        "State Key Laboratory of Green Biomanufacturing, Beijing Key Laboratory of Green Chemicals Biomanufacturing, College of Life Science and Technology, Beijing University of Chemical Technology, Beijing, China.",
+        "State Key Laboratory of Green Biomanufacturing, Beijing Key Laboratory of Green Chemicals Biomanufacturing, College of Life Science and Technology, Beijing University of Chemical Technology, Beijing, China.",
+        "State Key Laboratory of Green Biomanufacturing, Beijing Key Laboratory of Green Chemicals Biomanufacturing, College of Life Science and Technology, Beijing University of Chemical Technology, Beijing, China.",
+        "State Key Laboratory of Green Biomanufacturing, Beijing Key Laboratory of Green Chemicals Biomanufacturing, College of Life Science and Technology, Beijing University of Chemical Technology, Beijing, China.",
+        "Laboratory of Structural Dynamics, Stability and Folding of Proteins, Institute of Cytology, Russian Academy of Sciences, St. Petersburg, Russia.",
+        "State Key Laboratory of Green Biomanufacturing, Beijing Key Laboratory of Green Chemicals Biomanufacturing, College of Life Science and Technology, Beijing University of Chemical Technology, Beijing, China.",
+        "State Key Laboratory of Green Biomanufacturing, Beijing Key Laboratory of Green Chemicals Biomanufacturing, College of Life Science and Technology, Beijing University of Chemical Technology, Beijing, China.",
+        "State Key Laboratory of Green Biomanufacturing, Beijing Key Laboratory of Green Chemicals Biomanufacturing, College of Life Science and Technology, Beijing University of Chemical Technology, Beijing, China. luosz@mail.buct.edu.cn."
+      ]
+    },
+    "xml": [
+      {
+        "full_name": "Peng, Kaihui",
+        "short_name": "Peng K",
+        "identifiers": [],
+        "affiliations": [
+          "State Key Laboratory of Green Biomanufacturing, Beijing Key Laboratory of Green Chemicals Biomanufacturing, College of Life Science and Technology, Beijing University of Chemical Technology, Beijing, China."
+        ]
+      },
+      {
+        "full_name": "Zhu, Xinyi",
+        "short_name": "Zhu X",
+        "identifiers": [],
+        "affiliations": [
+          "State Key Laboratory of Green Biomanufacturing, Beijing Key Laboratory of Green Chemicals Biomanufacturing, College of Life Science and Technology, Beijing University of Chemical Technology, Beijing, China."
+        ]
+      },
+      {
+        "full_name": "Ye, Meimei",
+        "short_name": "Ye M",
+        "identifiers": [],
+        "affiliations": [
+          "State Key Laboratory of Green Biomanufacturing, Beijing Key Laboratory of Green Chemicals Biomanufacturing, College of Life Science and Technology, Beijing University of Chemical Technology, Beijing, China."
+        ]
+      },
+      {
+        "full_name": "Xie, Jiazhi",
+        "short_name": "Xie J",
+        "identifiers": [],
+        "affiliations": [
+          "State Key Laboratory of Green Biomanufacturing, Beijing Key Laboratory of Green Chemicals Biomanufacturing, College of Life Science and Technology, Beijing University of Chemical Technology, Beijing, China."
+        ]
+      },
+      {
+        "full_name": "Yu, Zhenning",
+        "short_name": "Yu Z",
+        "identifiers": [],
+        "affiliations": [
+          "State Key Laboratory of Green Biomanufacturing, Beijing Key Laboratory of Green Chemicals Biomanufacturing, College of Life Science and Technology, Beijing University of Chemical Technology, Beijing, China."
+        ]
+      },
+      {
+        "full_name": "Wang, Ting",
+        "short_name": "Wang T",
+        "identifiers": [],
+        "affiliations": [
+          "State Key Laboratory of Green Biomanufacturing, Beijing Key Laboratory of Green Chemicals Biomanufacturing, College of Life Science and Technology, Beijing University of Chemical Technology, Beijing, China."
+        ]
+      },
+      {
+        "full_name": "Fonin, Alexander V",
+        "short_name": "Fonin AV",
+        "identifiers": [
+          "0000-0003-4469-2531"
+        ],
+        "affiliations": [
+          "Laboratory of Structural Dynamics, Stability and Folding of Proteins, Institute of Cytology, Russian Academy of Sciences, St. Petersburg, Russia."
+        ]
+      },
+      {
+        "full_name": "Pei, Pengfei",
+        "short_name": "Pei P",
+        "identifiers": [],
+        "affiliations": [
+          "State Key Laboratory of Green Biomanufacturing, Beijing Key Laboratory of Green Chemicals Biomanufacturing, College of Life Science and Technology, Beijing University of Chemical Technology, Beijing, China."
+        ]
+      },
+      {
+        "full_name": "Chen, Long",
+        "short_name": "Chen L",
+        "identifiers": [
+          "0000-0002-3812-1815"
+        ],
+        "affiliations": [
+          "State Key Laboratory of Green Biomanufacturing, Beijing Key Laboratory of Green Chemicals Biomanufacturing, College of Life Science and Technology, Beijing University of Chemical Technology, Beijing, China."
+        ]
+      },
+      {
+        "full_name": "Luo, Shi-Zhong",
+        "short_name": "Luo SZ",
+        "identifiers": [
+          "0000-0002-4880-5962"
+        ],
+        "affiliations": [
+          "State Key Laboratory of Green Biomanufacturing, Beijing Key Laboratory of Green Chemicals Biomanufacturing, College of Life Science and Technology, Beijing University of Chemical Technology, Beijing, China. luosz@mail.buct.edu.cn."
+        ]
+      }
+    ]
+  },
+  "source": {
+    "journal_title": [
+      "Communications biology"
+    ],
+    "journal_abbrev": [
+      "Commun Biol"
+    ],
+    "pub_date": "2026 Dec 2",
+    "pub_year": "2026",
+    "pub_types": [
+      "Journal Article"
+    ]
+  },
+  "metadata": {
+    "entrez_date": "2026/12/22 05:33",
+    "fetched_at": "2026-12-27 08:27:39"
+  },
+  "links": {
+    "cites": [],
+    "refs": [],
+    "similar": [
+      "43223991",
+      "21949189",
+      "15574370",
+      "18434302",
+      "23129259",
+      "21269277",
+      "42732672",
+      "23091277",
+      "12730231",
+      "42107207",
+      "24465474",
+      "32442363",
+      "20093721",
+      "23994525",
+      "36965169",
+      "16373665",
+      "26272794",
+      "17638009",
+      "22927980",
+      "20374557",
+      "30572596",
+      "29491166",
+      "17144662",
+      "17971878",
+      "23861394",
+      "28761153",
+      "18990701",
+      "37705315",
+      "15302870",
+      "32128852",
+      "26925708",
+      "18187190",
+      "42112904",
+      "21375334",
+      "17824845",
+      "35579448",
+      "34944495",
+      "32418644",
+      "14699089",
+      "21928315",
+      "23275167",
+      "20093725",
+      "27351226",
+      "11445072",
+      "19827097",
+      "23334362",
+      "30394687",
+      "11801727",
+      "26716413",
+      "21768297",
+      "23696646",
+      "31612598",
+      "22940583",
+      "23193360",
+      "25303710",
+      "23757730",
+      "21908427",
+      "8898866",
+      "30884242",
+      "25418092",
+      "14570893",
+      "31467414",
+      "9886297",
+      "34331392",
+      "28867585",
+      "37589135",
+      "28382372",
+      "41026238",
+      "21572519",
+      "28669632",
+      "23118506",
+      "23637395",
+      "31585940",
+      "1478969",
+      "28450451",
+      "32835655",
+      "25565331",
+      "20085458",
+      "25712672",
+      "23483454",
+      "40415288",
+      "16230353",
+      "13679511",
+      "15574423",
+      "28130864",
+      "16989986",
+      "17413040",
+      "20471359",
+      "34944416",
+      "18565825",
+      "12704215",
+      "32976661",
+      "41265636",
+      "37097149",
+      "29567212",
+      "30771901",
+      "17581860",
+      "12724354",
+      "31728728",
+      "40171808"
+    ],
+    "review": [
+      "43223991",
+      "15574370",
+      "20093721",
+      "17638009",
+      "30572596",
+      "34944495",
+      "32418644",
+      "20093725",
+      "31612598",
+      "23193360",
+      "25303710",
+      "21908427",
+      "28867585",
+      "23118506",
+      "23483454"
+    ],
+    "pmc": [
+      "13893698"
+    ],
+    "entrez": {},
+    "external": [
+      {
+        "url": "https://doi.org/10.1038/s42003-026-11280-y",
+        "provider": "Nature Publishing Group",
+        "category": "Full Text Sources",
+        "attribute": "free resource",
+        "linkname": ""
+      },
+      {
+        "url": "https://pmc.ncbi.nlm.nih.gov/articles/pmid/43223991/",
+        "provider": "PubMed Central",
+        "category": "Full Text Sources",
+        "attribute": "free resource",
+        "linkname": ""
+      },
+      {
+        "url": "https://assays.cancer.gov/CPTAC-462",
+        "provider": "NCI CPTAC Assay Portal",
+        "category": "Miscellaneous",
+        "attribute": "free resource",
+        "linkname": ""
+      }
+    ],
+    "text_mined": []
+  }
+}

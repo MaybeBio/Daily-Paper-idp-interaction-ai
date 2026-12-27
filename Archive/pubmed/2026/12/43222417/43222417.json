@@ -1,0 +1,225 @@
+{
+  "identity": {
+    "pmid": "43222417",
+    "doi": "10.1371/journal.pcbi.1015012",
+    "title": "Evaluating generative structural models for intrinsically disordered proteins: Lessons from the first transactivation domain of p53."
+  },
+  "content": {
+    "abstract": "Intrinsically disordered proteins (IDPs), including the N-terminal transactivation region of p53, function through heterogeneous conformational ensembles rather than a single stable tertiary structure. Generative structural models (GSMs) offer rapid conformation generation, but their ability to represent flexible, unbound states requires assessment against complementary experimental observables. Here, we benchmark six GSM architectures (AlphaFold3, Boltz-2x, AlphaFlow, BioEmu, idpSAM, and IDPFold) against all-atom molecular dynamics (MD) ensembles comprising five independent 1 mus trajectories per evaluated short-construct condition and a single 1 mus a99SB-disp trajectory for the extended 1-94 residue construct, together with coarse-grained simulations, temperature replica-exchange MD, and available nuclear magnetic resonance (NMR), small-angle X-ray scattering (SAXS), circular dichroism (CD), and Forster resonance energy transfer (FRET) measurements. Model performance depended on the structural observable and construct length. AlphaFold3 and Boltz-2x exhibited restricted conformational sampling and elevated helical populations, although their global dimensions differed substantially. MD-trained and IDP-focused models reproduced selected properties of the reference ensembles, but no single generative model consistently matched all evaluated observables under the generation and processing protocols used here. Chemical-shift agreement also varied across nuclei and models, highlighting limitations in the representation and reconstruction of local atomic environments. The disorder-optimized a99SB-disp ensemble provided a useful simulation reference, while finite sampling and differences among replicas limited claims of thermodynamic convergence. Simulations of phosphorylated states showed a lower mean end-to-end distance following dual phosphorylation at serine 15 and threonine 18, accompanied by a non-uniform redistribution of local helical propensity. These observations generate hypotheses about phosphorylation-dependent partner recognition, but do not establish changes in binding affinity, association kinetics, or binding mechanism. Overall, the results support evaluating GSM ensembles using multiple experimental observables and explicitly accounting for sampling and structural-processing limitations.",
+    "keywords": [],
+    "mesh_terms": [],
+    "pub_types": [
+      "Journal Article"
+    ]
+  },
+  "contributors": {
+    "medline": {
+      "full_names": [
+        "Bakker, Michael",
+        "Svensson, Oskar",
+        "Skepo, Marie"
+      ],
+      "short_names": [
+        "Bakker M",
+        "Svensson O",
+        "Skepo M"
+      ],
+      "auids": [
+        "ORCID: 0000-0002-8639-9993"
+      ],
+      "affiliations": [
+        "Department of Biophysics and Physical Chemistry, Faculty of Pharmacy, Charles University, Hradec Kralove, Czechia.",
+        "Division of Computational Chemistry, Department of Chemistry, Science for Life Laboratory, Lund University, Lund, Sweden.",
+        "Division of Computational Chemistry, Department of Chemistry, Science for Life Laboratory, Lund University, Lund, Sweden."
+      ]
+    },
+    "xml": [
+      {
+        "full_name": "Bakker, Michael",
+        "short_name": "Bakker M",
+        "identifiers": [],
+        "affiliations": [
+          "Department of Biophysics and Physical Chemistry, Faculty of Pharmacy, Charles University, Hradec Králové, Czechia."
+        ]
+      },
+      {
+        "full_name": "Svensson, Oskar",
+        "short_name": "Svensson O",
+        "identifiers": [],
+        "affiliations": [
+          "Division of Computational Chemistry, Department of Chemistry, Science for Life Laboratory, Lund University, Lund, Sweden."
+        ]
+      },
+      {
+        "full_name": "Skepö, Marie",
+        "short_name": "Skepö M",
+        "identifiers": [
+          "0000-0002-8639-9993"
+        ],
+        "affiliations": [
+          "Division of Computational Chemistry, Department of Chemistry, Science for Life Laboratory, Lund University, Lund, Sweden."
+        ]
+      }
+    ]
+  },
+  "source": {
+    "journal_title": [
+      "PLoS computational biology"
+    ],
+    "journal_abbrev": [
+      "PLoS Comput Biol"
+    ],
+    "pub_date": "2026 Dec 21",
+    "pub_year": "2026",
+    "pub_types": [
+      "Journal Article"
+    ]
+  },
+  "metadata": {
+    "entrez_date": "2026/12/21 17:38",
+    "fetched_at": "2026-12-27 08:27:39"
+  },
+  "links": {
+    "cites": [],
+    "refs": [],
+    "similar": [
+      "43222417",
+      "43161947",
+      "30840442",
+      "31241933",
+      "32840111",
+      "42014948",
+      "33382616",
+      "21943426",
+      "36641212",
+      "40907012",
+      "30979035",
+      "41082321",
+      "42475469",
+      "31797597",
+      "42129207",
+      "30878202",
+      "41073429",
+      "31548393",
+      "36084124",
+      "42178622",
+      "41676592",
+      "23912807",
+      "33623120",
+      "25897952",
+      "37646172",
+      "39651234",
+      "30204435",
+      "40095314",
+      "42299722",
+      "39735932",
+      "31248328",
+      "34252246",
+      "31809054",
+      "39642200",
+      "27844185",
+      "42905560",
+      "35950933",
+      "35923464",
+      "28232883",
+      "34817999",
+      "32816485",
+      "38018910",
+      "37133846",
+      "42332380",
+      "30876367",
+      "37108059",
+      "32859072",
+      "42622275",
+      "36387274",
+      "30617833",
+      "39340152",
+      "40960922",
+      "41102979",
+      "39588651",
+      "26742101",
+      "36674958",
+      "38707546",
+      "33945530",
+      "31402649",
+      "21819149",
+      "43113686",
+      "43099112",
+      "42670842",
+      "22829760",
+      "34845619",
+      "42268730",
+      "36934808",
+      "40264953",
+      "24174539",
+      "36291634",
+      "37990496",
+      "26574339",
+      "23205890",
+      "28597880",
+      "25816771",
+      "26195786",
+      "42599200",
+      "27566405",
+      "42710762",
+      "32050065",
+      "25591003",
+      "26030674",
+      "34150843",
+      "29573987",
+      "40101966",
+      "38996889",
+      "42147780",
+      "30865820",
+      "39186607",
+      "26807783",
+      "23794453",
+      "22253588",
+      "41755733",
+      "23811057",
+      "39499823",
+      "19933326",
+      "22613562",
+      "35129612",
+      "25099811",
+      "35725761"
+    ],
+    "review": [
+      "43222417",
+      "30840442",
+      "42014948",
+      "30979035",
+      "30617833",
+      "38707546",
+      "40264953",
+      "26807783",
+      "23794453"
+    ],
+    "pmc": [],
+    "entrez": {},
+    "external": [
+      {
+        "url": "https://dx.plos.org/10.1371/journal.pcbi.1015012",
+        "provider": "Public Library of Science",
+        "category": "Full Text Sources",
+        "attribute": "free resource",
+        "linkname": ""
+      },
+      {
+        "url": "https://antibodies.cancer.gov/detail/CPTC-TP53-2",
+        "provider": "NCI CPTC Antibody Characterization Program",
+        "category": "Research Materials",
+        "attribute": "free resource",
+        "linkname": ""
+      },
+      {
+        "url": "https://assays.cancer.gov/CPTAC-951",
+        "provider": "NCI CPTAC Assay Portal",
+        "category": "Miscellaneous",
+        "attribute": "free resource",
+        "linkname": ""
+      }
+    ],
+    "text_mined": []
+  }
+}
